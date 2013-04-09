@@ -1,6 +1,3 @@
-QuTiP Roadmap
-=============
-
 Version 3.0
 ***********
 
