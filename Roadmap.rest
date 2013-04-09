@@ -1,0 +1,9 @@
+QuTiP Roadmap
+=============
+
+Version 3.0
+***********
+
+- Full support for stochastic master equations.
+
+- Integrated picloud functionality.
