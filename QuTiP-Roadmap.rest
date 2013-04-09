@@ -10,9 +10,9 @@ Version 3.0 (fall 2013)
 
 - Expanded functionality for quantum computation / information calculations.
 
+- Hilbert spaces do not need to include the ground state when possible.
 
 Possible API changes
 --------------------
 
 - Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems.
-
