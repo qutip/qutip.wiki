@@ -14,6 +14,19 @@ Version 3.0 (fall 2013)
 
 - Extended support for distribution functions (qutip.distributions), with a base class that encapsulates the basic properties of spatial (and perhaps temporal) distribution functions. Look into the possibly of Fokker-Planck type of evolution solvers for these distributions.
 
+Unified API for utilities
+-------------------------
+
+Utilities such as ProgressBar and parfor (should perhaps be ParallelMap?) should use unified API for different implementation:
+
+- ProgressBar: TextProgressBar, HTMLProgressBar (for IPython notebooks), QTProgressBar.
+
+- parfor: Pythons multiprocessing (qutip.parfor), IPython.parallel (qutip.ipynbtools.parfor), PICloud version?
+
+*Difficulty: * Medium
+*Status: * in-progress
+
+
 Stochastic quantum evolution
 ----------------------------
 
