@@ -17,11 +17,11 @@ Version 3.0 (fall 2013)
 Unified API for utilities
 -------------------------
 
-Utilities such as ProgressBar and parfor (should perhaps be ParallelMap?) should use unified API for different implementation:
+Utilities such as ProgressBar and parfor (should perhaps be called ParallelMap instead?) should use unified API for different implementations. Solvers and other time-consuming functions should use these utilities so that they can be swapped out depending on the use case.
 
 - ProgressBar: TextProgressBar, HTMLProgressBar (for IPython notebooks), QTProgressBar.
 
-- parfor: Pythons multiprocessing (qutip.parfor), IPython.parallel (qutip.ipynbtools.parfor), PICloud version?
+- parfor: Pythons multiprocessing (qutip.parfor), IPython.parallel (qutip.ipynbtools.parfor), PICloud version? 
 
 **Difficulty:** Medium
 
@@ -50,7 +50,6 @@ Possible API changes
 
 - Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems. (**Difficulty:** Easy, **Status:** in-preparation)
 
+- A unified solver API: Instead of `res = mesolve(...)` could be `res = Solver(method='me', ...)` or something similar. (**Difficulty:** Medium, **Status:** not-started)
 
-- A unified solver API: Instead of `res = mesolve(...)` could be `res = Solver(method='me', ...)` or something similar. 
-
-- Replace Ode with Solver in many parts of the API. Classes like Odeoptions, Odedata, etc would be more accurately called SolverOptions, SolverData, since they contains lot of information that is not related to an "ODE" solver (and some of the qutip solvers do not even use ODEs).
+- Replace Ode with Solver in many parts of the API. Classes like Odeoptions, Odedata, etc would be more accurately called SolverOptions, SolverData, since they contains lot of information that is not related to an "ODE" solver (and some of the qutip solvers do not even use ODEs). (**Difficulty:** Easy, **Status:** not-started)
