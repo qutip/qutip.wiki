@@ -1,11 +1,18 @@
 QuTiP Roadmap
 =============
 
-Version 3.0
-***********
+Version 3.0 (fall 2013)
+***********************
 
 - Full support for stochastic master equations.
 
 - Integrated picloud functionality.
 
 - Expanded functionality for quantum computation / information calculations.
+
+
+Possible API changes
+--------------------
+
+- Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems.
+
