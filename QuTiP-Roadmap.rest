@@ -12,16 +12,6 @@ Version 3.0 (fall 2013)
 
 - Hilbert spaces do not need to include the ground state when possible.
 
-QuTiP Roadmap
-=============
-
-Version 3.0 (fall 2013)
-***********************
-
-- Integrated picloud functionality.
-
-- Expanded functionality for quantum computation / information calculations.
-
 Stochastic quantum evolution
 ----------------------------
 
