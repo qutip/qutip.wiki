@@ -23,8 +23,9 @@ Utilities such as ProgressBar and parfor (should perhaps be ParallelMap?) should
 
 - parfor: Pythons multiprocessing (qutip.parfor), IPython.parallel (qutip.ipynbtools.parfor), PICloud version?
 
-*Difficulty: * Medium
-*Status: * in-progress
+**Difficulty:** Medium
+
+**Status:** in-progress
 
 
 Stochastic quantum evolution
@@ -39,10 +40,16 @@ Full support for stochastic master and Schrödinger equations. A family of solve
    - PDP: `smepdpsolve`
    - SDE: `smesolve`
 
+**Difficulty:** Hard/Extensive
+
+**Status:** in-progress
+
+
 Possible API changes
 --------------------
 
-- Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems.
+- Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems. (**Difficulty:** Easy, **Status:** in-preparation)
+
 
 - A unified solver API: Instead of `res = mesolve(...)` could be `res = Solver(method='me', ...)` or something similar. 
 
