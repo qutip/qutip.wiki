@@ -7,3 +7,5 @@ Version 3.0
 - Full support for stochastic master equations.
 
 - Integrated picloud functionality.
+
+- Expanded functionality for quantum computation / information calculations.
