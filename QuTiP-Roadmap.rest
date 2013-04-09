@@ -12,17 +12,19 @@ Version 3.0 (fall 2013)
 
 - Hilbert spaces do not need to include the ground state when possible.
 
+- Extended support for distribution functions (qutip.distributions), with a base class that encapsulates the basic properties of spatial (and perhaps temporal) distribution functions. Look into the possibly of Fokker-Planck type of evolution solvers for these distributions.
+
 Stochastic quantum evolution
 ----------------------------
 
 Full support for stochastic master and Schrödinger equations. A family of solvers for the many different solvers for PDP and SDE problems for wave functions and density matrices
 
-* State vector evolution
- - PDP: `sepdpsolve`
- - SDE: `sesolve`
-* Density matrix evolution
- - PDP: `smepdpsolve`
- - SDE: `smesolve`
+- State vector evolution
+   - PDP: `sepdpsolve`
+   - SDE: `sesolve`
+- Density matrix evolution
+   - PDP: `smepdpsolve`
+   - SDE: `smesolve`
 
 Possible API changes
 --------------------
