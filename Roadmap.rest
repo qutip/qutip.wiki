@@ -27,6 +27,17 @@ Utilities such as ProgressBar and parfor (should perhaps be called ParallelMap i
 
 **Status:** in-progress
 
+Quantum models
+--------------
+
+* A submodule (qutip.models) with a collection of problem-specific classes for commonly used quantum systems: For example, Jaynes-Cummings model (qutip.models.jc), charge qubit (qutip.models.charge_qubit), etc.
+* The qutip module qutip.three_level_atom should be moved to qutip.models.three_level_atom.
+* A module should implement a class that extends a common class for each models, QuantumSystemModel, and implement a shared set of methods. For example, model.hamiltonian, model.system_operators, model.energy_level_diagram, etc.
+* These models could be used instead of repeating a lot of code in demos and examples.
+
+**Difficulty:** Medium/Extensive
+
+**Status:** in-preparation
 
 Stochastic quantum evolution
 ----------------------------
@@ -48,7 +59,7 @@ Full support for stochastic master and Schrödinger equations. A family of solve
 Possible API changes
 --------------------
 
-- Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems. (**Difficulty:** Easy, **Status:** in-preparation)
+- Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems. (**Difficulty:** Easy, **Status:** in-progress)
 
 - A unified solver API: Instead of `res = mesolve(...)` could be `res = Solver(method='me', ...)` or something similar. (**Difficulty:** Medium, **Status:** not-started)
 
