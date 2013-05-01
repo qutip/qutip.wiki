@@ -64,3 +64,9 @@ Possible API changes
 - A unified solver API: Instead of `res = mesolve(...)` could be `res = Solver(method='me', ...)` or something similar. (**Difficulty:** Medium, **Status:** not-started)
 
 - Replace Ode with Solver in many parts of the API. Classes like Odeoptions, Odedata, etc would be more accurately called SolverOptions, SolverData, since they contains lot of information that is not related to an "ODE" solver (and some of the qutip solvers do not even use ODEs). (**Difficulty:** Easy, **Status:** not-started)
+
+
+Possible deletions
+------------------
+
+- The text-based demos function is out-dated and probably not used much. The demos feature makes more sense in the QT based GUI, and to reduce double maintenance and possible inconsistency I think it would be a good idea to drop the text-based demo function alltogether. (**Difficulty:** Easy, **Status:** not-started)
