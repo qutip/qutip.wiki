@@ -70,3 +70,5 @@ Possible deletions
 ------------------
 
 - The text-based demos function is out-dated and probably not used much. The demos feature makes more sense in the QT based GUI, and to reduce double maintenance and possible inconsistency I think it would be a good idea to drop the text-based demo function alltogether. (**Difficulty:** Easy, **Status:** not-started)
+
+- Possibly remove QT based GUI from qutip. This affect about(), demos() and the progressbar. Perhaps we could leave about() and demos() in the code for next release, but with a deprecation warning. Qt progressbar needs to be removed or reworked (see Unified API for utilities  above)
