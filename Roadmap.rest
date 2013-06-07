@@ -39,6 +39,15 @@ Quantum models
 
 **Status:** in-preparation
 
+Support for dense matrix representation in Qobj
+-----------------------------------------------
+
+Tracked by issue #26. 
+
+**Difficulty:** Medium
+
+**Status:** not-started
+
 Stochastic quantum evolution
 ----------------------------
 
