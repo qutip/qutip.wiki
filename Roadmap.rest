@@ -42,7 +42,7 @@ Quantum models
 Support for dense matrix representation in Qobj
 -----------------------------------------------
 
-Tracked by issue #26. 
+Tracked by issue #26 https://github.com/qutip/qutip/issues/26 
 
 **Difficulty:** Medium
 
