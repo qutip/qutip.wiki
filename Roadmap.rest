@@ -1,31 +1,39 @@
 QuTiP Roadmap
 =============
 
-Version 3.0 (fall 2013)
+Version 3.1 (Fall 2014 or 2015 ?)
+*********************************
+
+- Look into the possibly of Fokker-Planck type of evolution solvers for pseudo-probability distributions.
+
+- A unified solver API: Instead of `res = mesolve(...)` could be `res = Solver(method='me', ...)` or something similar. (**Difficulty:** Easy, **Status:** not-started)
+
+- parfor: Pythons multiprocessing (qutip.parfor), IPython.parallel (qutip.ipynbtools.parfor), PICloud version, should all have a common API. 
+
+Version 3.0 (Summer 2014)
 ***********************
 
-- Full support for stochastic master equations.
+- Support for stochastic master equations - Done.
 
-- Integrated picloud functionality.
+- Integrated picloud functionality - Done.
 
-- Expanded functionality for quantum computation / information calculations.
+- Expanded functionality for quantum computation / information calculations - Done.
 
-- Hilbert spaces do not need to include the ground state when possible.
+- Hilbert spaces do not need to include the ground state when possible - Done.
 
-- Extended support for distribution functions (qutip.distributions), with a base class that encapsulates the basic properties of spatial (and perhaps temporal) distribution functions. Look into the possibly of Fokker-Planck type of evolution solvers for these distributions.
+- Extended support for distribution functions (qutip.distributions), with a base class that encapsulates the basic properties of spatial (and perhaps temporal) distribution functions - Done.
+
 
 Unified API for utilities
 -------------------------
 
 Utilities such as ProgressBar and parfor (should perhaps be called ParallelMap instead?) should use unified API for different implementations. Solvers and other time-consuming functions should use these utilities so that they can be swapped out depending on the use case.
 
-- ProgressBar: TextProgressBar, HTMLProgressBar (for IPython notebooks), QTProgressBar.
-
-- parfor: Pythons multiprocessing (qutip.parfor), IPython.parallel (qutip.ipynbtools.parfor), PICloud version? 
+- ProgressBar: TextProgressBar, HTMLProgressBar (for IPython notebooks) - Done.
 
 **Difficulty:** Medium
 
-**Status:** in-progress
+**Status:** Done
 
 Quantum models
 --------------
@@ -51,33 +59,31 @@ Tracked by issue #26 https://github.com/qutip/qutip/issues/26
 Stochastic quantum evolution
 ----------------------------
 
-Full support for stochastic master and Schrödinger equations. A family of solvers for the many different solvers for PDP and SDE problems for wave functions and density matrices
+Support for stochastic master and Schrödinger equations. A family of solvers for the many different solvers for PDP and SDE problems for wave functions and density matrices
 
 - State vector evolution
-   - PDP: `sepdpsolve`
-   - SDE: `sesolve`
+   - PDP: `ssepdpsolve`
+   - SDE: `ssesolve`
 - Density matrix evolution
    - PDP: `smepdpsolve`
    - SDE: `smesolve`
 
 **Difficulty:** Hard/Extensive
 
-**Status:** in-progress
-
+**Status:** Done
 
 Possible API changes
 --------------------
 
-- Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems. (**Difficulty:** Easy, **Status:** in-progress)
+- Change time-dependent function callback from `hamiltonian(t, args)` to `hamiltonian(t, psi, args)` to allow for nonlinear Schrodinger/Master equations and mean-field problems. (**Difficulty:** Easy, **Status:** Done)
 
-- A unified solver API: Instead of `res = mesolve(...)` could be `res = Solver(method='me', ...)` or something similar. (**Difficulty:** Medium, **Status:** not-started)
-
-- Replace Ode with Solver in many parts of the API. Classes like Odeoptions, Odedata, etc would be more accurately called SolverOptions, SolverData, since they contains lot of information that is not related to an "ODE" solver (and some of the qutip solvers do not even use ODEs). (**Difficulty:** Easy, **Status:** not-started)
+- Replace Ode with Solver in many parts of the API. Classes like Odeoptions, Odedata, etc would be more accurately called SolverOptions, SolverData, since they contains lot of information that is not related to an "ODE" solver (and some of the qutip solvers do not even use ODEs). (**Difficulty:** Easy, **Status:** Done)
 
 
 Possible deletions
 ------------------
 
-- The text-based demos function is out-dated and probably not used much. The demos feature makes more sense in the QT based GUI, and to reduce double maintenance and possible inconsistency I think it would be a good idea to drop the text-based demo function alltogether. (**Difficulty:** Easy, **Status:** not-started)
+- The text-based demos function is out-dated and probably not used much. The demos feature makes more sense in the QT based GUI, and to reduce double maintenance and possible inconsistency I think it would be a good idea to drop the text-based demo function alltogether. (**Difficulty:** Easy, **Status:** Done)
 
-- Possibly remove QT based GUI from qutip. This affect about(), demos() and the progressbar. Perhaps we could leave about() and demos() in the code for next release, but with a deprecation warning. Qt progressbar needs to be removed or reworked (see Unified API for utilities  above)
+- Possibly remove QT based GUI from qutip. This affect about(), demos() and the progressbar. Perhaps we could leave about() and demos() in the code for next release, but with a deprecation warning. Qt progressbar needs to be removed or reworked (see Unified API for utilities  above). Done
+
