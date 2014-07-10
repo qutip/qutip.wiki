@@ -10,6 +10,18 @@ Version 3.1 (Fall 2014 or 2015 ?)
 
 - parfor: Pythons multiprocessing (qutip.parfor), IPython.parallel (qutip.ipynbtools.parfor), PICloud version, should all have a common API. 
 
+- Support for dense matrix representation in Qobj. Tracked by issue #26 https://github.com/qutip/qutip/issues/26 (**Difficulty:** Medium, **Status:** not-started)
+
+Quantum models
+--------------
+
+* A submodule (qutip.models) with a collection of problem-specific classes for commonly used quantum systems: For example, Jaynes-Cummings model (qutip.models.jc), charge qubit (qutip.models.charge_qubit), etc.
+* The qutip module qutip.three_level_atom should be moved to qutip.models.three_level_atom.
+* A module should implement a class that extends a common class for each models, QuantumSystemModel, and implement a shared set of methods. For example, model.hamiltonian, model.system_operators, model.energy_level_diagram, etc.
+* These models could be used instead of repeating a lot of code in demos and examples.
+
+(**Difficulty:** Medium/Extensive, **Status:** in-preparation)
+
 Version 3.0 (Summer 2014)
 ***********************
 
@@ -31,30 +43,8 @@ Utilities such as ProgressBar and parfor (should perhaps be called ParallelMap i
 
 - ProgressBar: TextProgressBar, HTMLProgressBar (for IPython notebooks) - Done.
 
-**Difficulty:** Medium
+(**Difficulty:** Medium, **Status:** Done)
 
-**Status:** Done
-
-Quantum models
---------------
-
-* A submodule (qutip.models) with a collection of problem-specific classes for commonly used quantum systems: For example, Jaynes-Cummings model (qutip.models.jc), charge qubit (qutip.models.charge_qubit), etc.
-* The qutip module qutip.three_level_atom should be moved to qutip.models.three_level_atom.
-* A module should implement a class that extends a common class for each models, QuantumSystemModel, and implement a shared set of methods. For example, model.hamiltonian, model.system_operators, model.energy_level_diagram, etc.
-* These models could be used instead of repeating a lot of code in demos and examples.
-
-**Difficulty:** Medium/Extensive
-
-**Status:** in-preparation
-
-Support for dense matrix representation in Qobj
------------------------------------------------
-
-Tracked by issue #26 https://github.com/qutip/qutip/issues/26 
-
-**Difficulty:** Medium
-
-**Status:** not-started
 
 Stochastic quantum evolution
 ----------------------------
@@ -68,9 +58,7 @@ Support for stochastic master and Schrödinger equations. A family of solvers fo
    - PDP: `smepdpsolve`
    - SDE: `smesolve`
 
-**Difficulty:** Hard/Extensive
-
-**Status:** Done
+(**Difficulty:** Hard/Extensive, **Status:** Done)
 
 Possible API changes
 --------------------
