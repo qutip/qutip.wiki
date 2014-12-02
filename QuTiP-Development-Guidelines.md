@@ -39,4 +39,5 @@ All code in QuTiP should be:
 
  * PEP8 compliant. [PEP8](https://www.python.org/dev/peps/pep-0008) is a standard coding style. Please use the [pep8](http://pep8.readthedocs.org/en/latest/) tool to check that code in pull requests that are submitted to QuTiP is correctly PEP8 formatted.
  * Compatible with both Python 2.7 and Python 3+. We recommend having working environment for both Python 2 and 3 on your system, and that all unit tests passes locally before submitting a pull request or pushing commits to an existing pull request.
- * New code should preferably be covered by unit tests that are added to the `qutip/tests` directory.
+ * New code must be covered by unit tests that are added to the `qutip/tests` directory.
+ * Preferably new features should be documented in an IPython notebook that demonstrates and explains how to use it. Such notebooks should be submitted to the qutip-notebooks repository.
