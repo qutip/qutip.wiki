@@ -6,7 +6,7 @@ QuTiP is an open source project and we welcome contributions from anyone. All de
 
 There are many ways to get involved in working with QuTiP. For example:
 
- * Reporting bugs, deficiencies in the documentation, providing ideas for new features, but creating issues on our [issue tracker](https://github.com/qutip/qutip/issues)
+ * Reporting bugs, deficiencies in the documentation, providing ideas for new features, by creating issues on our [issue tracker](https://github.com/qutip/qutip/issues)
  * Answering questions and participating in discussions on the QuTiP forum: https://groups.google.com/forum/#!forum/qutip
  * Contributing to the [official documentation](https://github.com/qutip/qutip-doc) or our collection of [examples scripts and notebooks](https://github.com/qutip/qutip-notebooks)
  * Contributing code to the project (more info below).
