@@ -6,6 +6,8 @@ Version 4.0 (At least by March APS meeting 2017)
 
 - Cleanup mcsolve time-dependent RHS function (Paul).
 
+- Integrate spline functions into solvers (Paul).
+
 - Batch mode for unitary propagator (Paul).
 
 - Parallel correlation functions (Paul).
