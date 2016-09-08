@@ -1,7 +1,25 @@
 QuTiP Roadmap
 =============
 
-Version 3.1 (Fall 2014 or 2015 ?)
+Version 4.0 (At least by March APS meeting 2017)
+************************************************
+
+- Cleanup mcsolve time-dependent RHS function (Paul).
+
+- Batch mode for unitary propagator (Paul).
+
+- Parallel correlation functions (Paul).
+
+- Finish parallel spmv & find good usage heuristic. Currently nnz >~ 1e4 looks promising (Paul).
+
+- Full time-dependent brsolver, func and str based (Paul).
+
+- Safety check for correct operator dims in all dynamics solvers (Paul).
+
+- Simplify some nonlinear Hamiltonian calculations via connected-components & sub-graphs (Paul).
+
+
+Version 3.1 (January 2015)
 *********************************
 
 - Look into the possibly of Fokker-Planck type of evolution solvers for pseudo-probability distributions.
@@ -74,4 +92,3 @@ Possible deletions
 - The text-based demos function is out-dated and probably not used much. The demos feature makes more sense in the QT based GUI, and to reduce double maintenance and possible inconsistency I think it would be a good idea to drop the text-based demo function alltogether. (**Difficulty:** Easy, **Status:** Done)
 
 - Possibly remove QT based GUI from qutip. This affect about(), demos() and the progressbar. Perhaps we could leave about() and demos() in the code for next release, but with a deprecation warning. Qt progressbar needs to be removed or reworked (see Unified API for utilities  above). Done
-
