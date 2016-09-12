@@ -16,7 +16,7 @@ Version 4.0 (At least by March APS meeting 2017)
 
 - Full time-dependent brsolver, func and str based (Paul).
 
-- Safety check for correct operator dims in all dynamics solvers (Paul).
+- Safety check for correct operator dims in all dynamics solvers (Paul). **[DONE]**
 
 - Simplify some nonlinear Hamiltonian calculations via connected-components & sub-graphs (Paul).
 
