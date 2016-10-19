@@ -4,9 +4,9 @@ QuTiP Roadmap
 Version 4.0 (At least by March APS meeting 2017)
 ************************************************
 
-- Cleanup mcsolve time-dependent RHS function (Paul).
+- Cleanup mcsolve time-dependent RHS function (Paul). **[DONE]**
 
-- Integrate spline functions into solvers (Paul).
+- Integrate spline functions into solvers (Paul). **[DONE]**
 
 - Batch mode for unitary propagator (Paul).
 
