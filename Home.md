@@ -4,4 +4,4 @@
 * [Design changes](wiki/Future-Design-Changes)
 
 # Google Summer of Code
-* [Google Summer of Code 2019](wiki/Google-Summer-of-Code) 
+* [Google Summer of Code 2019](wiki//Google-Summer-of-Code-2019) 
