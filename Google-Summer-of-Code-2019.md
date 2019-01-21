@@ -1,1 +1,0 @@
-We are interested in participating in Google Summer of Code 2019. Keep an eye on this page for more information in the coming weeks.
