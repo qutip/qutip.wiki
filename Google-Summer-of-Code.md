@@ -7,7 +7,7 @@
 * Coherent Ising Machines
 
 ### Expected outcomes
-### Skills required/preffered
+### Skills
 ### Mentors
 Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 ### Medium
@@ -18,6 +18,6 @@ Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 * Ericgig's implementation - https://github.com/Ericgig/qutip/tree/long
 
 ### Expected outcomes
-### Skills required/preffered
+### Skills
 ### Mentors
 ### Medium
