@@ -1,4 +1,4 @@
-# Projects 2019
+# Projects
 
 ## 1. Implementing a quantum annealing module
 
