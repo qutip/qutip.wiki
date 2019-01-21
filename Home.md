@@ -1,3 +1,7 @@
-* [QuTiP development guidelines](wiki/QuTiP-Development-Guidelines)
-* [QuTiP development roadmap](wiki/Roadmap)
-* [QuTiP design changes](wiki/Future-Design-Changes)
+# QuTiP development
+* [Development guidelines](wiki/QuTiP-Development-Guidelines)
+* [Roadmap](wiki/Roadmap)
+* [Design changes](wiki/Future-Design-Changes)
+
+# Google Summer of Code
+* [Google Summer of Code 2019](wiki/Google-Summer-of-Code) 
