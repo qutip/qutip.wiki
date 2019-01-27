@@ -22,3 +22,14 @@ Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 ### Skills
 ### Mentors
 ### Medium
+
+
+## 3. GPU implementation of the Hierarchical Equations of Motion
+
+Relevant reading: https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&journalCode=jctcce
+
+### Expected outcomes
+### Skills
+### Mentors
+### Medium
+
