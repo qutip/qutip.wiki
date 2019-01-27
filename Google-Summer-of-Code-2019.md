@@ -11,7 +11,8 @@
 ### Skills
 ### Mentors
 Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
-### Medium
+### Difficulty
+Medium
 
 ## 2. Encapsulating the Quantum Object class for int32 and int64 support
 
@@ -21,7 +22,8 @@ Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 ### Expected outcomes
 ### Skills
 ### Mentors
-### Medium
+### Difficulty
+Medium
 
 
 ## 3. GPU implementation of the Hierarchical Equations of Motion
@@ -31,5 +33,6 @@ Relevant reading: https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&jour
 ### Expected outcomes
 ### Skills
 ### Mentors
-### Medium
+### Difficulty
+Medium
 
