@@ -1,11 +1,8 @@
 # Projects
 
-## 1. Lattice models
+## 1. Lattice models in QuTiP
 
-* 1D and 2D lattices (Ising)
-* Adiabatic Quantum Computing
-* Quantum Approximate Optimization Algorithm (QAOA)
-* Coherent Ising Machines
+* Implement 1D and 2D lattices (Ising)
 
 ### Expected outcomes
 ### Skills
@@ -36,3 +33,13 @@ Relevant reading: https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&jour
 ### Difficulty
 Medium
 
+## 4. Quantum annealing and Quantum Approximation Optimization Algorithm
+
+* Adiabatic Quantum Computing
+* Quantum Approximate Optimization Algorithm (QAOA)
+
+### Expected outcomes
+### Skills
+### Mentors
+### Difficulty
+Medium
