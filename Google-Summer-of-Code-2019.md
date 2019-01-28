@@ -13,8 +13,7 @@ The goal of the project is to make it easy to study simple lattice models with Q
 
 ### Skills
 * Some background in physics.
-* Good knowledge of Numpy, Scipy and the python scientific computing stack.
-* How to use Git
+* Git, python and familiarity with the python scientific computing stack
 
 ### Mentors
 * Éric Giguère
@@ -41,8 +40,7 @@ Read the relevant discussions -
 * Updating of other parts of the code which assume default sparse behavior of `Qobj`
 * Performance analysis.
 ### Skills
-* Good knowledge of Numpy, Scipy and the python scientific computing stack.
-* How to use Git
+* Git, python and familiarity with the python scientific computing stack
 ### Mentors
 * Éric Giguère
 * Alex Pitchford
@@ -51,3 +49,23 @@ Hard
 
 ### Tasks before applying
 * Submit at least one pull request in QuTiP solving some issue from the issues page.
+
+
+## 3. GPU implementation of the Hierarchical Equations of Motion
+
+The Hierarchical Equations of Motion (HEOM) method is a non-perturbative approach to simulate the evolution of the density matrix of dissipative quantum systems. The underlying equations are a system of coupled ODEs which can be run on a GPU. This will allow the study of larger systems as discussed in [1]. The goal of this project would be to extend QuTiP's HEOM method `qutip.nonmarkov.heom` and implement it on a GPU.
+
+Since the method related to simulating large, coupled ODEs, it can also be quite general and extended to other solvers.
+
+### Expected outcomes
+* A verision of HEOM which runs on a GPU.
+* Performance comparison with CPU version
+### Skills
+* Git, python and familiarity with the Python scientific computing stack
+* CUDA and OpenCL knowledge
+### Mentors
+Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+### Difficulty
+Hard
+### References
+[1] https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&journalCode=jctcce
