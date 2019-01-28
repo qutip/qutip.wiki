@@ -25,21 +25,16 @@ Medium
 ### Tasks before applying
 * Submit at least one pull request in QuTiP solving some issue from the issues page.
 
-### Referencecs
+### References
 
 ## 2. Encapsulating the quantum object class (`qutip.qobj`) for dense arrays and both int64/int32 support
 
 QuTiP's `qobj` class uses sparse matrices (csr) to store data by default. Recently, we have had some issues due to using int32 for the sparse matrix indices in QuTiP (see #845, #842, #828, #853). Also, in smaller problems, using a sparse matrix for storing data is not optimal, (see the detailed discussion by @agpitch in #437). Therefore there needs to be an encapsulation of the quantum object class with the possibility to switch between dense/sparse/int32/int64. But this change would affect many other parts of the code so it has to be done consistently with the update of the relevant parts affected by the change as many of the solvers assume sparsity.
 
-Read the relevant discussions:
-* https://github.com/qutip/qutip/issues/850
-* https://github.com/qutip/qutip/issues/437
-* https://github.com/qutip/qutip/issues/845
-* https://github.com/qutip/qutip/issues/842
-* https://github.com/qutip/qutip/issues/828
-* https://github.com/qutip/qutip/issues/853
+Read the relevant discussions - 
+* [#850](https://github.com/qutip/qutip/issues/850), [#437](https://github.com/qutip/qutip/issues/437), [#845](https://github.com/qutip/qutip/issues/845), [#842](https://github.com/qutip/qutip/issues/842), [#828](https://github.com/qutip/qutip/issues/828), [#853](https://github.com/qutip/qutip/issues/853)
 
-* Ericgig's implementation of int64 indices for sparse matrices - https://github.com/Ericgig/qutip/tree/long
+* [Ericgig's implementation of int64 indices for sparse matrices](https://github.com/Ericgig/qutip/tree/long)
 
 ### Expected outcomes
 * An encapsulation of the quantum object class which can switch between dense/sparse matrices with the possibility of int32/int64 for indices
