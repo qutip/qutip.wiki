@@ -16,7 +16,7 @@ The goal of the project is to make it easy to study simple lattice models with Q
 * Git, python and familiarity with the python scientific computing stack
 
 ### Mentors
-* Éric Giguère
+* Eric Giguère (eric.giguere@usherbrooke.ca)
 * Clemens Gneiting
 * Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 ### Difficulty
