@@ -55,26 +55,6 @@ Hard
 ### References
 [1] https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&journalCode=jctcce
 
-## 2. GPU implementation of the Hierarchical Equations of Motion
-
-The Hierarchical Equations of Motion (HEOM) method is a non-perturbative approach to simulate the evolution of the density matrix of dissipative quantum systems. The underlying equations are a system of coupled ODEs which can be run on a GPU. This will allow the study of larger systems as discussed in [1]. The goal of this project would be to extend QuTiP's HEOM method `qutip.nonmarkov.heom` and implement it on a GPU.
-
-Since the method is related to simulating large, coupled ODEs, it can also be quite general and extended to other solvers.
-
-### Expected outcomes
-* A version of HEOM which runs on a GPU.
-* Performance comparison with the CPU version.
-
-### Skills
-* Git, python and familiarity with the Python scientific computing stack
-
-### Mentors
-
-Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
-
-### Difficulty
-Medium
-
 ## 3. Abstraction of the quantum object class (`qutip.qobj`)
 
 QuTiP's `qobj` class uses sparse matrices (csr) to store data by default. Recently, we have had some issues due to using int32 for the sparse matrix indices in QuTiP (see #845, #842, #828, #853). Also, in smaller problems, using a sparse matrix for storing data is not optimal, (see the detailed discussion by @agpitch in #437). Therefore there needs to be an abstraction of the quantum object class such that one can use any structure to store the underlying data. A starting point would be the possibility to switch between dense/sparse/int32/int64 and then to determine what other parts of the code are affected by this change. The disentangling of the matrix representation of the data has several benefits which can allow us to use other types of linear algebra tools (Numba, TensorFlow). But this is an extremely big and complicated change which needs to be consistent and work with all the current methods that expect the data to be a `csr` matrix. 
