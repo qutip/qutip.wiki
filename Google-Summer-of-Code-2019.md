@@ -55,7 +55,39 @@ Hard
 ### References
 [1] https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&journalCode=jctcce
 
-## 3. Abstraction of the quantum object class (`qutip.qobj`)
+## Quantum-Optics Simulations with Dynamic Hilbert-Space Dimension
+
+Quantum-optics simulations are crucial to the study of the fundamental properties of the light-matter interaction. Light-matter interactions arise in several domains including physics, chemistry and biology, and have recently become the workhorse to manipulate quantum information stored in atoms (matter) and/or photons (light). For this reason, light-matter interactions are also engineered and exploited in almost all quantum-computing hardware architectures. 
+
+A quantum-optics simulation requires to solve the time-dependent Schrödinger equation of an open quantum system. “Open” here means that the simulation includes both a Hamiltonian (nondissipative) and a Linbladian (dissipative) part. This translates to the need of solving a system of N2 coupled differential equations for a system of size N. Therefore, quantum-optics simulations become quickly expensive with system size. 
+
+As a potential way to circumvent this problem, this project proposes to perform dynamical quantum-optics simulations that can adjust the effective simulation size Neff in time by discarding a set of irrelevant equations by means of a convergence criteria [1, 2]. In particular, dynamical quantum-optics simulations are expected to greatly accelerate the simulation of driven quantum systems, which appear in typical quantum-optics and quantum-information setup.
+
+### Expected outcomes
+
+- A new solver for open quantum system with an adaptive Hilbert Space.
+- Performance comparisons with existing solvers and existing C++ implementation.
+
+### Skills
+
+- Some background in (quantum) physics. 
+- Git, python and familiarity with the Python scientific computing stack.
+- Optionally, some fluency in C++. 
+
+### Mentors
+- Eric Giguère (eric.giguere@usherbrooke.ca)
+- Agustin Di Paolo (Agustin.Di.Paolo@USherbrooke.ca)
+
+### Difficulty
+Medium
+
+### References
+
+[1] Schack, Rüdiger, and Todd A. Brun. "A C++ library using quantum trajectories to solve quantum master equations." Computer physics communications 102.1-3 (1997): 210-228.
+	
+[2] Schack, Rüdiger, Todd A. Brun, and Ian C. Percival. "Quantum-state diffusion with a moving basis: Computing quantum-optical spectra." Physical Review A 53.4 (1996): 2694.
+
+## 4. Abstraction of the quantum object class (`qutip.qobj`)
 
 QuTiP's `qobj` class uses sparse matrices (csr) to store data by default. Recently, we have had some issues due to using int32 for the sparse matrix indices in QuTiP (see #845, #842, #828, #853). Also, in smaller problems, using a sparse matrix for storing data is not optimal, (see the detailed discussion by @agpitch in #437). Therefore there needs to be an abstraction of the quantum object class such that one can use any structure to store the underlying data. A starting point would be the possibility to switch between dense/sparse/int32/int64 and then to determine what other parts of the code are affected by this change. The disentangling of the matrix representation of the data has several benefits which can allow us to use other types of linear algebra tools (Numba, TensorFlow). This project would be challenging as the components are integral to the library and hence changes would have wide-reaching implications. Even beyond GSoC, the abstraction of the quantum object class can lead to some very interesting directions for QuTiP.
 
