@@ -55,13 +55,13 @@ Hard
 ### References
 [1] https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&journalCode=jctcce
 
-## Quantum-Optics Simulations with Dynamic Hilbert-Space Dimension
+## 3. Quantum-Optics Simulations with Dynamic Hilbert-Space Dimension
 
-Quantum-optics simulations are crucial to the study of the fundamental properties of the light-matter interaction. Light-matter interactions arise in several domains including physics, chemistry and biology, and have recently become the workhorse to manipulate quantum information stored in atoms (matter) and/or photons (light). For this reason, light-matter interactions are also engineered and exploited in almost all quantum-computing hardware architectures. 
+Quantum-optics simulations are crucial to the study of the fundamental properties of the light-matter interaction. Light-matter interactions arise in several domains including physics, chemistry and biology, and have recently become the workhorse to manipulate quantum information stored in atoms (matter) and/or photons (light). For this reason, light-matter interactions are engineered and exploited in almost all quantum-computing hardware architectures. 
 
-A quantum-optics simulation requires to solve the time-dependent Schrödinger equation of an open quantum system. “Open” here means that the simulation includes both a Hamiltonian (nondissipative) and a Linbladian (dissipative) part. This translates to the need of solving a system of N2 coupled differential equations for a system of size N. Therefore, quantum-optics simulations become quickly expensive with system size. 
+A quantum-optics simulation requires to solve the time-dependent Schrödinger equation of an open quantum system. “Open” here means that the simulation includes both a Hamiltonian (nondissipative) and a Linbladian (dissipative) part. This translates to the need of solving a system of N<sup>2</sup> coupled differential equations for a system of size N. Therefore, quantum-optics simulations become quickly expensive with system size. 
 
-As a potential way to circumvent this problem, this project proposes to perform dynamical quantum-optics simulations that can adjust the effective simulation size Neff in time by discarding a set of irrelevant equations by means of a convergence criteria [1, 2]. In particular, dynamical quantum-optics simulations are expected to greatly accelerate the simulation of driven quantum systems, which appear in typical quantum-optics and quantum-information setup.
+As a potential way to circumvent this problem, this project proposes to perform dynamical quantum-optics simulations that can adjust the effective simulation size N<sub>eff</sub> in time by discarding a set of irrelevant equations by means of a convergence criteria [1, 2]. In particular, dynamical quantum-optics simulations are expected to greatly accelerate the simulation of driven quantum systems, which appear in typical quantum-optics and quantum-information setup.
 
 ### Expected outcomes
 
