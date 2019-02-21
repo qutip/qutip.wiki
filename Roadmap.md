@@ -1,6 +1,39 @@
 QuTiP Roadmap
 =============
 
+Version 4.5
+***********
+Eric's todo
+- Encapsulation of data matrix
+- Rewrite main solvers (se, me, mc) to use QobjEvo.
+- clear expect for run/average for mc and sse/sme solvers.
+- updatable args  (state, expect,... with decorators)
+- not hidden reuse
+
+Issues:
+- bug in floquet
+- bad docs for propargator t
+- wrong doc in mesolve, c_ops as function.
+
+Sutdent project (GSoC + anybody interested)
+- gpu support
+- mpi support
+- Lattices evolution
+- int64/ other matrix support
+- Adaptative Hilbert Space
+
+Qutip development ideas:
+Stuff to do when someones as free time
+- diagonalized mcsolve
+- "br" correlation
+- symbolic qobj
+- dummy omp
+- solver in Cython
+- blas wrapper and other cython utilities.
+
+
+
+
 Version 4.0 (At least by March APS meeting 2017)
 ************************************************
 
