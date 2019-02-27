@@ -6,6 +6,7 @@ In order to demonstrate your communication, technical skills, and or, scientific
 * [Notebooks](https://github.com/qutip/qutip-notebooks)
 * [Documentation](https://github.com/qutip/qutip-doc)
 * [Website configuration](https://github.com/qutip/qutip.github.io)
+
 Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP.
 
 ## Tasks before applying
