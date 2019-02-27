@@ -1,3 +1,18 @@
+# Learn about QuTiP
+The best way to learn about QuTiP is to study the [lectures and tutorials](http://qutip.org/tutorials.html) on our [website](http://qutip.org). If you need help, then look first in the [documentation](http://qutip.org/docs/latest/index.html), then the [Help Group](https://groups.google.com/forum/#!forum/qutip)
+
+# Applications
+In order to demonstrate your communication and technical skills, and or, scientific knowledge, please complete one or more of these tasks before applying. Be sure to refer to them clearly in your application. Note that we have three other associated repositories. All have open issues, those labelled 'help wanted' are a good place to look.
+* [Notebooks](https://github.com/qutip/qutip-notebooks)
+* [Documentation](https://github.com/qutip/qutip-doc)
+* [Website configuration](https://github.com/qutip/qutip.github.io)
+Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP.
+
+## Tasks before applying
+* Submit a pull request in QuTiP solving some issue from the issues page.
+* Make some helpful suggestion of how to resolve some issues or enhance the toolkit. The more specific the better.
+* Help some user who is having technical or usage problems on the [Help Group](https://groups.google.com/forum/#!forum/qutip)
+
 # Projects
 
 ## 1. Lattice models in QuTiP
@@ -19,8 +34,6 @@ Lattice models not only lay the foundation for condensed matter physics, but als
 * Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 ### Difficulty
 Medium
-### Tasks before applying
-* Submit at least one pull request in QuTiP solving some issue from the issues page.
 
 ### References
 [1] [Slides on quantum spin models](http://physics.bu.edu/~sandvik/nccu/l1.pdf) by Anders W. Sandvik, Boston University.
@@ -111,5 +124,3 @@ Read the relevant discussions -
 ### Difficulty
 Hard
 
-### Tasks before applying
-* Submit at least one pull request in QuTiP solving some issue from the issues page.
