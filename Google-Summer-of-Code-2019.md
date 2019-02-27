@@ -2,7 +2,7 @@
 The best way to learn about QuTiP is to study the [lectures and tutorials](http://qutip.org/tutorials.html) on our [website](http://qutip.org). If you need help, then look first in the [documentation](http://qutip.org/docs/latest/index.html), then the [Help Group](https://groups.google.com/forum/#!forum/qutip) - post a message if you need to.
 
 # Applications
-In order to demonstrate your communication and technical skills, and or, scientific knowledge, please complete one or more of these tasks before applying. Be sure to refer to them clearly in your application. Note that we have three other associated repositories. All have open issues, those labelled 'help wanted' are a good place to look.
+In order to demonstrate your communication, technical skills, and or, scientific knowledge, please complete one or more of these tasks before applying. Be sure to refer to them clearly in your application. Note that we have three other associated repositories. All have open issues, those labelled 'help wanted' are a good place to look.
 * [Notebooks](https://github.com/qutip/qutip-notebooks)
 * [Documentation](https://github.com/qutip/qutip-doc)
 * [Website configuration](https://github.com/qutip/qutip.github.io)
