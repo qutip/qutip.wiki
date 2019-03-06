@@ -60,9 +60,9 @@ Since the method is related to simulating large, coupled ODEs, it can also be qu
 * CUDA and OpenCL knowledge
 
 ### Mentors
-Neill Lambert (nwlambert@gmail.com)
-Alex Pitchford (alex.pitchford@gmail.com)
-Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+* Neill Lambert (nwlambert@gmail.com)
+* Alex Pitchford (alex.pitchford@gmail.com)
+* Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 
 ### Difficulty
 Hard
@@ -101,9 +101,9 @@ Medium
 	
 [2] Schack, Rüdiger, Todd A. Brun, and Ian C. Percival. "Quantum-state diffusion with a moving basis: Computing quantum-optical spectra." Physical Review A 53.4 (1996): 2694.
 
-## 4. Abstraction of the quantum object class (`qutip.qobj`)
+## 4. Abstraction of the quantum object class (`qutip.qobj.Qobj`)
 
-QuTiP's `qobj` class uses sparse matrices (csr) to store data by default. Recently, we have had some issues due to using int32 for the sparse matrix indices in QuTiP (see #845, #842, #828, #853). Also, in smaller problems, using a sparse matrix for storing data is not optimal, (see the detailed discussion by @agpitch in #437). Therefore there needs to be an abstraction of the quantum object class such that one can use any structure to store the underlying data. A starting point would be the possibility to switch between dense/sparse/int32/int64 and then to determine what other parts of the code are affected by this change. The disentangling of the matrix representation of the data has several benefits which can allow us to use other types of linear algebra tools (Numba, TensorFlow). This project would be challenging as the components are integral to the library and hence changes would have wide-reaching implications. Even beyond GSoC, the abstraction of the quantum object class can lead to some very interesting directions for QuTiP.
+QuTiP's `Qobj` class uses sparse matrices (csr) to store data by default. Recently, we have had some issues due to using int32 for the sparse matrix indices in QuTiP (see #845, #842, #828, #853). Also, in smaller problems, using a sparse matrix for storing data is not optimal, (see the detailed discussion by @agpitch in #437). Therefore there needs to be an abstraction of the quantum object class such that one can use any structure to store the underlying data. A starting point would be the possibility to switch between dense/sparse/int32/int64 and then to determine what other parts of the code are affected by this change. The disentangling of the matrix representation of the data has several benefits which can allow us to use other types of linear algebra tools (Numba, TensorFlow). This project would be challenging as the components are integral to the library and hence changes would have wide-reaching implications. Even beyond GSoC, the abstraction of the quantum object class can lead to some very interesting directions for QuTiP.
 
 But as a first goal, enabling int32/int64 indices for sparse along with a switch for dense/sparse in a consistent manner should be within the timeline for GSoC 2019.
 
