@@ -125,3 +125,31 @@ Read the relevant discussions -
 ### Difficulty
 Hard
 
+## 5. Noise Models in QIP Module
+
+QuTiP has a quantum circuit configuration and simulator, see `qutip.qip` and associated [notebooks](http://qutip.org/tutorials.html). The simulation of the circuit currently assumes perfect gate implementations and no decoherence. That is, each gate is effected as an instantaneous unitary transformation on the qubits. In code terms this is matrix multiplication of the state vector.
+
+QuTiP is most famous for its computation of open quantum system dynamics. That is, simulating how noise affects the dynamics of the quantum system. Increasingly users have been asking if the noise models implemented in QuTiP can be applied to the circuits in the QIP module. For this to be possible a Hamiltonian model for the qubit register must be defined. The Hamiltonian model would describe how the controlling fields drive the qubits and how the interactions between them effect their dynamics. In this model, the gates are not instantaneous, they are effected by driving fields over a given time. Also in this model, interactions with the environment that lead to decoherence can be simulated by evolving the circuit using a Lindbladian model (`mesolve`) or Bloch-Redfield model (`brsolve`) or HEOM model `nonmarkov.heom` or any of the other open-system solvers in QuTiP.
+
+The objective of this project is to allow for these open-system noise models to be applied to quantum circuits defined in the QIP submodule. Specific tasks start with a Hamiltonian model to be added to a quantum register. That is, Hamiltonians for each qubit that can therefore be tensored to get the Hamiltonian of the full system (quantum register). Some method for automating this based on templates should be included in the design. For this project a single idealised template, based on same controls for each qubit and nearest neighbour interactions, will be sufficient. The design should allow for other templates as well, such as those based on well known devices. The times for effecting the gates must also be specified.
+
+Given the configuration above, the control modules (`qutip.control`) can be used to determine control sequences for performing each step of the circuit. For this it is necessary to discretize the time to run the circuit, that is, the time is split into short timeslots. It should be possible to parallize this, as each step can be considered independent. The output of this will give a time-dependent Hamiltonian of the system that will result in the same unitary tranformation of the circuit. The time-dependence comes in the form of arrays containing the amplitudes of each control with an timeslot. Some method of exporting and importing this time-dependent Hamiltonian will be required.
+
+The time-dependent Hamiltonian can then used in any of the open-system solvers. Noisy controls can also be modelled by adding random noise to the control sequences. In this way the final evolution can then be compared with the idealised unitary output, by comparing the final states using existing fidelity measures.
+
+### Expected outcomes
+* Time-dependent Hamiltonian that performs quantum circuit
+* Template for producing this from existing QIP submodule circuits
+* Export / import method for time-dependent Hamiltonian
+* Notebooks demonstrating the use of above comparing QIP circuit output with noising system output
+
+### Skills
+* Git, Python and familiarity with the Python scientific computing stack
+* Some knowledge of and experience with quantum cicuits would be helpful.
+### Mentors
+* Alex Pitchford (alex.pitchford@gmail.com)
+* Éric Giguère (eric.giguere@usherbrooke.ca)
+* Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+
+### Difficulty
+Hard 
