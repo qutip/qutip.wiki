@@ -9,7 +9,8 @@ In order to demonstrate your communication, technical skills, and or, scientific
 * [Documentation](https://github.com/qutip/qutip-doc)
 * [Website configuration](https://github.com/qutip/qutip.github.io)
 
-All have open issues, those labelled 'help wanted' are a good place to look. Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP.
+All have open issues, those labelled 'help wanted' are a good place to look. Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP. Make sure to read the
+[Contributing to QuTiP Development](https://github.com/qutip/qutip-doc/blob/master/qutip_dev_contrib.md) guidelines if you are submitting a Pull Request. 
 
 ## Tasks before applying
 * Submit a pull request in QuTiP solving some issue from the issues page.
@@ -75,7 +76,7 @@ Hard
 
 Quantum-optics simulations are crucial to the study of the fundamental properties of the light-matter interaction. Light-matter interactions arise in several domains including physics, chemistry and biology, and have recently become the workhorse to manipulate quantum information stored in atoms (matter) and/or photons (light). For this reason, light-matter interactions are engineered and exploited in almost all quantum-computing hardware architectures. 
 
-A quantum-optics simulation requires to solve the time-dependent Schrödinger equation of an open quantum system. “Open” here means that the simulation includes both a Hamiltonian (nondissipative) and a Linbladian (dissipative) part. This translates to the need of solving a system of N<sup>2</sup> coupled differential equations for a system of size N. Therefore, quantum-optics simulations become quickly expensive with system size. 
+A quantum-optics simulation requires to solve the time-dependent Schrödinger equation of an open quantum system. “Open” here means that the simulation includes both a Hamiltonian (non-dissipative) and a Lindbladian (dissipative) part. This translates to the need of solving a system of N<sup>2</sup> coupled differential equations for a system of size N. Therefore, quantum-optics simulations become quickly expensive with system size. 
 
 As a potential way to circumvent this problem, this project proposes to perform dynamical quantum-optics simulations that can adjust the effective simulation size N<sub>eff</sub> in time by discarding a set of irrelevant equations by means of a convergence criteria [1, 2]. In particular, dynamical quantum-optics simulations are expected to greatly accelerate the simulation of driven quantum systems, which appear in typical quantum-optics and quantum-information setup.
 
@@ -135,7 +136,7 @@ QuTiP is most famous for its computation of open quantum system dynamics. That i
 
 The objective of this project is to allow for these open-system noise models to be applied to quantum circuits defined in the QIP submodule. Specific tasks start with a Hamiltonian model to be added to a quantum register. That is, Hamiltonians for each qubit that can therefore be tensored to get the Hamiltonian of the full system (quantum register). Some method for automating this based on templates should be included in the design. For this project a single idealised template, based on same controls for each qubit and nearest neighbour interactions, will be sufficient. The design should allow for other templates as well, such as those based on well known devices. The times for effecting the gates must also be specified.
 
-Given the configuration above, the control modules (`qutip.control`) can be used to determine control sequences for performing each step of the circuit. For this it is necessary to discretize the time to run the circuit, that is, the time is split into short timeslots. It should be possible to parallize this, as each step can be considered independent. The output of this will give a time-dependent Hamiltonian of the system that will result in the same unitary tranformation of the circuit. The time-dependence comes in the form of arrays containing the amplitudes of each control with an timeslot. Some method of exporting and importing this time-dependent Hamiltonian will be required.
+Given the configuration above, the control modules (`qutip.control`) can be used to determine control sequences for performing each step of the circuit. For this it is necessary to discretize the time to run the circuit, that is, the time is split into short timeslots. It should be possible to parallelize this, as each step can be considered independent. The output of this will give a time-dependent Hamiltonian of the system that will result in the same unitary transformation of the circuit. The time-dependence comes in the form of arrays containing the amplitudes of each control with an timeslot. Some method of exporting and importing this time-dependent Hamiltonian will be required.
 
 The time-dependent Hamiltonian can then used in any of the open-system solvers. Noisy controls can also be modelled by adding random noise to the control sequences. In this way the final evolution can then be compared with the idealised unitary output, by comparing the final states using existing fidelity measures.
 
@@ -147,11 +148,12 @@ The time-dependent Hamiltonian can then used in any of the open-system solvers. 
 
 ### Skills
 * Git, Python and familiarity with the Python scientific computing stack
-* Some knowledge of and experience with quantum cicuits would be helpful.
+* Some knowledge of and experience with quantum circuits would be helpful.
 ### Mentors
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Éric Giguère (eric.giguere@usherbrooke.ca)
 * Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+* Nathan Shammah (nathan.shammah@gmail.com)
 
 ### Difficulty
 Hard 
