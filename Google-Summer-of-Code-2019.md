@@ -1,4 +1,4 @@
-We are applying under the NumFocus umbrella. Please read the instructions on the [NumFocus page](https://github.com/numfocus/gsoc) for Google Summer of Code 2019 to learn more about how to apply.
+We are applying under the NumFocus umbrella. Please read the [NumFocus guidelines for students](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md). You will need to register on the Google Summer of Code website - https://summerofcode.withgoogle.com/ and make a final proposal before the deadline. You can add your draft and contact respective mentors so that we can provide feedback before the deadline.
 
 # Learn about QuTiP
 The best way to learn about QuTiP is to study the [lectures and tutorials](http://qutip.org/tutorials.html) on our [website](http://qutip.org). If you need help, then look first in the [documentation](http://qutip.org/docs/latest/index.html), then the [Help Group](https://groups.google.com/forum/#!forum/qutip) - post a message if you need to.
