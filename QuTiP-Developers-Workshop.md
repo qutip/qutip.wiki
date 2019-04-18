@@ -2,17 +2,18 @@
 QuTiP is the Quantum Toolbox in Python, an open-source library to study the dynamics of quantum systems. 
 On February 18-21, 2019, the first official meeting of QuTiP core developers, who work in three different continents, was held at RIKEN, Japan, on Wako campus, hosted by Franco Nori's [group](http://dml.riken.jp). The workshop has been designed as an opportunity for developers working on the project to better know each other,  informally discuss topics relative to the project roadmap, advance code development, and engage with other projects. 
 
-# Schedule
+## Schedule
 
-## Day 1 - 19/2/2019
+### Day 1 - 19/2/2019
 2pm - 4pm: General meeting I – Meeting Room 124-126 - Main Research Building, C01
 (intros, open source, qoss, Google SoC, community, website)
 
 4pm - 4:30pm: Break
+
 4pm - 6pm: General meeting II - Meeting Room 124-126 - Main Research Building, C01
 (contributors, funding, planning, areas of development, assignees)
 
-## Day 2 - 20/2/2019
+### Day 2 - 20/2/2019
 
 10am - 12pm: QuTiP + qupulse Kitchen Room 315 - Main Research Building, C01
 
@@ -25,7 +26,7 @@ On February 18-21, 2019, the first official meeting of QuTiP core developers, wh
 4pm - 4:50pm: QuTiP + qupulse -  Meeting Room 124-126 - Main Research Building, C01
 http://www.riken.jp/~/media/riken/access/wako-map/campus_en_p.pdf
 
-## Day 3 - 21/2/2019
+### Day 3 - 21/2/2019
 
 10am - 12pm: QuTiP – Sprints (solving issues and pull requests)
 documentation Meeting Room 124-126 - Main Research Building, C01
@@ -84,16 +85,13 @@ RIKEN Wako CampusMain Research Building C01
 
 ## Sponsors
 
-Nori Group, RIKEN Theoretical Quantum Physics Laboratory (Wako, Japan)
-[link](http://dml.riken.jp)
+[Nori Group](http://dml.riken.jp), RIKEN Theoretical Quantum Physics Laboratory (Wako, Japan)
 
-Blais Group, Université de Sherbrooke (Quebec, Canada)
-[link](https://www.physique.usherbrooke.ca/blais/)
+[Blais Group](https://www.physique.usherbrooke.ca/blais/), Université de Sherbrooke (Quebec, Canada)
 
-NumFOCUS
-[Link](https://numfocus.org/)
+[NumFOCUS](https://numfocus.org/)
 
-# About
+## About
 QuTiP is the Quantum Toolbox in Python, used to simulate the dynamics of closed and open quantum systems for quantum optics, quantum control, cavity electrodynamics, quantum information and quantum computing research. Started in 2011, this project has grown together with the quantum tech research community. You can find more information about it [here](www.qutip.org)
 
-RIKEN national science institute is Japan's most comprehensive research institute for the natural sciences. It comprises 12 centers in which over 2000 scientists perform cutting-edge research in physics, chemistry, neurosciences, biology and beyond. [Link](www.riken.jp)
+[RIKEN]](www.riken.jp) national science institute is Japan's most comprehensive research institute for the natural sciences. It comprises 12 centers in which over 2000 scientists perform cutting-edge research in physics, chemistry, neurosciences, biology and beyond.
