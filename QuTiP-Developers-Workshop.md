@@ -94,4 +94,4 @@ RIKEN Wako CampusMain Research Building C01
 ## About
 QuTiP is the Quantum Toolbox in Python, used to simulate the dynamics of closed and open quantum systems for quantum optics, quantum control, cavity electrodynamics, quantum information and quantum computing research. Started in 2011, this project has grown together with the quantum tech research community. You can find more information about it [here](www.qutip.org)
 
-[RIKEN]](www.riken.jp) national science institute is Japan's most comprehensive research institute for the natural sciences. It comprises 12 centers in which over 2000 scientists perform cutting-edge research in physics, chemistry, neurosciences, biology and beyond.
+[RIKEN](www.riken.jp) national science institute is Japan's most comprehensive research institute for the natural sciences. It comprises 12 centers in which over 2000 scientists perform cutting-edge research in physics, chemistry, neurosciences, biology and beyond.
