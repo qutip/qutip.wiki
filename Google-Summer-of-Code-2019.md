@@ -35,6 +35,7 @@ Lattice models not only lay the foundation for condensed matter physics, but als
 ### Mentors
 * Clemens Gneiting (clemens.gneiting@riken.jp)
 * Eric Giguère (eric.giguere@usherbrooke.ca)
+* Nathan Shammah (nathan.shammah@gmail.com)
 * Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 ### Difficulty
 Medium
