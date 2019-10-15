@@ -10,6 +10,17 @@ Eric's todo
 - updatable args  (state, expect,... with decorators)
 - not hidden reuse
 
+Nathans's todo
+- Receive feedback from lead developers on QuTiP new paper
+- Receive feedback on QuTiP-based book (with jupyter-book)
+- Have updates on nonlinear functions in qutip.piqs module merged and documented
+- Integrate circuits with other platforms, i.e. Qiskit and Cirq
+- Help merge Boxi Li's notebooks and code on qutip.qip.noise (GSoC 2019 project)
+- Help mentor Tarun on GPU-based project on HEOM method
+- Help Tarun prioritize outstanding issues resolutions 
+- VR project visualization
+- Help @fminga write translational invariance library and include as qutip.tiqs
+
 Issues:
 - bug in floquet
 - bad docs for propargator t
