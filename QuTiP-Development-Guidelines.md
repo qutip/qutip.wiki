@@ -27,7 +27,7 @@ When contributing to the source code of QuTiP, the documentation, or the example
         $ git clone https://github.com/username/qutip.git
         $ git checkout -b new-feature-name
 
-3. Add the changes to the created branch and push it to your clone on github, and create a [pull request](https://help.github.com/articles/using-pull-requests) to the official QuTiP repository.
+3. Add the changes to the created branch and push it to your clone on github, and create a [pull request](https://help.github.com/articles/using-pull-requests) to the official QuTiP repository. Please label the pull request (PR) with either the `code` or `physics` label (or both). 
 4. A core team member will be assigned to the pull request, and will be responsible for code reviewing and testing.
 5. Everyone is encouraged to participate in the testing, code reviewing and discussion on any open pull request.
 6. When a pull request is ready to be merged, it is flagged with the label 'review-merge-ready' and if there are no further code-review comments, the assigned core team member merges the pull request.
