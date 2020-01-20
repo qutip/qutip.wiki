@@ -123,7 +123,7 @@ Read the relevant discussions -
 ### Skills
 * Git, python and familiarity with the Python scientific computing stack
 ### Mentors
-* Éric Giguère (eric.giguere@usherbrooke.ca)
+* Eric Giguère (eric.giguere@usherbrooke.ca)
 * Alex Pitchford (alex.pitchford@gmail.com)
 
 ### Difficulty
@@ -152,7 +152,7 @@ The time-dependent Hamiltonian can then used in any of the open-system solvers. 
 * Some knowledge of and experience with quantum circuits would be helpful.
 ### Mentors
 * Alex Pitchford (alex.pitchford@gmail.com)
-* Éric Giguère (eric.giguere@usherbrooke.ca)
+* Eric Giguère (eric.giguere@usherbrooke.ca)
 * Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 * Nathan Shammah (nathan.shammah@gmail.com)
 
