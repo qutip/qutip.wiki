@@ -36,18 +36,19 @@ Many devices can be added as backends, such as ion traps and specific models, as
 One of the interesting possibilities is to include error mitigation techniques [1-3].
 
 See also the [Github Project](https://github.com/qutip/qutip/projects/4) page for a collection of related issues and ongoing Pull Requests. 
-
 ### Expected outcomes
 * More devices defined in the `qutip.qip` module
 * Features to perform error mitigation techniques in QuTiP, such as zero-error extrapolation
 * APIs to other quantum circuits libraries and quantum assembly language (qasm)
-
 ### Skills
 * Background in quantum physics and quantum circuits.
 * Git, python and familiarity with the Python scientific computing stack
-
-### Mentor
+### Mentors
 * Nathan Shammah (nathan.shammah@gmail.com)
+* Alex Pitchford (alex.pitchford@gmail.com)
+* Eric Giguère (eric.giguere@usherbrooke.ca)
+* Neill Lambert (nwlambert@gmail.com)
+
 
 ### Difficulty
 Medium
