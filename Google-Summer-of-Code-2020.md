@@ -48,6 +48,7 @@ See also the [Github Project](https://github.com/qutip/qutip/projects/4) page fo
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Eric Giguère (eric.giguere@usherbrooke.ca)
 * Neill Lambert (nwlambert@gmail.com)
+* Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
 
 
 ### Difficulty
@@ -108,6 +109,7 @@ This last point would greatly help enhance the engagement of the user community 
 * Nathan Shammah (nathan.shammah@gmail.com)
 * Eric Giguère (eric.giguere@usherbrooke.ca)
 * Alex Pitchford (alex.pitchford@gmail.com)
+* Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
 
 ### Difficulty
 Medium
