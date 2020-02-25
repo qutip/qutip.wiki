@@ -9,6 +9,10 @@ You can look at the 2019 students blogs projects to get an idea of the work:
 # Learn about QuTiP
 The best way to learn about QuTiP is to study the [lectures and tutorials](http://qutip.org/tutorials.html) on our [website](http://qutip.org). If you need help, then look first in the [documentation](http://qutip.org/docs/latest/index.html), then the [Help Group](https://groups.google.com/forum/#!forum/qutip) - post a message if you need to.
 
+Other resources to learn about QuTiP are 
+- the two QuTiP papers, https://dml.riken.jp/?s=qutip
+- some recent slides https://github.com/nathanshammah/interactive-notebooks/tree/master/slides
+
 # Applications
 In order to demonstrate your communication, technical skills, and or, scientific knowledge, please complete one or more of these tasks before applying. Be sure to refer to them clearly in your application. Note that we have three other associated repositories. 
 * [Notebooks](https://github.com/qutip/qutip-notebooks)
@@ -26,20 +30,17 @@ All have open issues, those labelled 'help wanted' are a good place to look. Und
 # Projects
 
 ## 1. Error mitigation in QuTiP
+From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
 
-From QuTiP 4.5 release, the `qutip.qip` module now contains the `qutip.qip.noise` toolbox (which was a GSoC project), to provide enhanced features for pulse-level description of quantum circuits and noise models.
+This module is still young and many features can be improved, including new device models, new noise models and integration with the existing general framework for quantum circuits (`qutip.qip.circuit`). There are also possible applications such as error mitigation techniques [1-3].
 
-Many features for noise model and efficient quantum circuit compilation, can be improved.
+The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A recent presentation on the FOSDEM conference may help you get an overview (https://fosdem.org/2020/schedule/event/quantum_qutip/). See also the Github Project page for a collection of related issues and ongoing Pull Requests.
 
-Many devices can be added as backends, such as ion traps and specific models, as well as integration with existing general framework for quantum circuits.
-
-One of the interesting possibilities is to include error mitigation techniques [1-3].
-
-See also the [Github Project](https://github.com/qutip/qutip/projects/4) page for a collection of related issues and ongoing Pull Requests. 
 ### Expected outcomes
-* More devices defined in the `qutip.qip` module
-* Features to perform error mitigation techniques in QuTiP, such as zero-error extrapolation
-* APIs to other quantum circuits libraries and quantum assembly language (qasm)
+- More devices defined in the `qutip.qip.device` module. At the moment, we have two models: spin chain and cavity QED. We would like to include some other commonly used planform such as Superconducting system, Ion trap system or silicon system. Each model will need a new set of control hamiltonian and a compiler that find the control pulse of a quantum gate. This part is gonna involve some physics and study of commonly used hardware platforms. The related code can be found in `qutip.qip.device` and `qutip.qip.compiler`
+- Refactoring the circuit compiler to allow simple pulse scheduling, e.g. Restriction one pulses that can be turned on at the same time.
+- Features to perform error mitigation techniques in QuTiP, such as zero-error extrapolation.
+- APIs to allow import quantum circuits from other software packages or commonly used language e.g. through quantum assembly language (qasm)
 ### Skills
 * Background in quantum physics and quantum circuits.
 * Git, python and familiarity with the Python scientific computing stack
@@ -49,7 +50,7 @@ See also the [Github Project](https://github.com/qutip/qutip/projects/4) page fo
 * Eric Giguère (eric.giguere@usherbrooke.ca)
 * Neill Lambert (nwlambert@gmail.com)
 * Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
-
+### Expected outcomes
 
 ### Difficulty
 Medium
@@ -61,6 +62,10 @@ Medium
  **Extending the computational reach of a noisy superconducting quantum processor**, Nature *567*, 491 (2019)
 
 [3] S. Endo, S.C. Benjamin, Y. Li, **Practical quantum error mitigation for near-future applications**, Physical Review X *8*, 031027 (2018)
+
+[4] Boxi Li's blog on the GSoC 2019 project on pulse-level control, https://gsoc2019-boxili.blogspot.com/
+
+[5] Video of a recent talk on the GSoC 2019 project, https://fosdem.org/2020/schedule/event/quantum_qutip/
 
 ## 2. Abstraction of the quantum object class (`qutip.qobj.Qobj`)
 
