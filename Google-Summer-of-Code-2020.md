@@ -124,6 +124,7 @@ Medium
 
 
 ## 4. Improve Quantum Circuits Efficiency and Portability
+[circuits](#project4-circuits)
 
 QuTiP has been downloaded on conda-forge 200k times, of which 150k only in the past year. The popularity of this quantum physics library, focused on quantum dynamics simulation, demands that its quantum circuit simulation capabilities get up to date with a new ecosystem that has emerged in open-source quantum computing.
 
