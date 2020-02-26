@@ -29,7 +29,7 @@ All have open issues, those labelled 'help wanted' are a good place to look. Und
 
 # Projects
 
-[#project4-circuits]
+[#project4-circuits](#project4-circuits)
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
