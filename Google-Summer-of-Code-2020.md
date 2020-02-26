@@ -29,7 +29,8 @@ All have open issues, those labelled 'help wanted' are a good place to look. Und
 
 # Projects
 
-[#project4-circuits](#project4-circuits)
+## Projects Summary
+[4 - Quantum Circuits Portability](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#1-error-mitigation-in-qutip)
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
@@ -126,7 +127,6 @@ Medium
 
 
 ## 4. Improve Quantum Circuits Efficiency and Portability
-(#project4-circuits)
 
 QuTiP has been downloaded on conda-forge 200k times, of which 150k only in the past year. The popularity of this quantum physics library, focused on quantum dynamics simulation, demands that its quantum circuit simulation capabilities get up to date with a new ecosystem that has emerged in open-source quantum computing.
 
