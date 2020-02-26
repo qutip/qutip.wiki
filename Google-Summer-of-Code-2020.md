@@ -37,20 +37,23 @@ This module is still young and many features can be improved, including new devi
 The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A recent presentation on the FOSDEM conference may help you get an overview (https://fosdem.org/2020/schedule/event/quantum_qutip/). See also the Github Project page for a collection of related issues and ongoing Pull Requests.
 
 ### Expected outcomes
-- More devices defined in the `qutip.qip.device` module. At the moment, we have two models: spin chain and cavity QED. We would like to include some other commonly used planform such as Superconducting system, Ion trap system or silicon system. Each model will need a new set of control hamiltonian and a compiler that find the control pulse of a quantum gate. This part is gonna involve some physics and study of commonly used hardware platforms. The related code can be found in `qutip.qip.device` and `qutip.qip.compiler`
-- Refactoring the circuit compiler to allow simple pulse scheduling, e.g. Restriction one pulses that can be turned on at the same time.
+- Make an overview of existing libraries and features in error mitigation, similarly to a literature survey for a research article, but for a code project (starting from Refs. [4,5]). This is done in order to best integrate the features in QuTiP with existing libraries and avoid "reinventing the wheel"
+- Add more devices defined in the `qutip.qip.device` module. At the moment, we have two models: spin chain and cavity QED. We would like to include some other commonly used planform such as Superconducting system, Ion trap system or silicon system. Each model will need a new set of control Hamiltonian and a compiler that finds the control pulse of a quantum gate. This part is going to involve some physics and study of commonly used hardware platforms. The related code can be found in `qutip.qip.device` and `qutip.qip.compiler`
+- Refactoring the circuit compiler to allow simple pulse scheduling, e.g. Restriction of pulses that can be turned on at the same time.
 - Features to perform error mitigation techniques in QuTiP, such as zero-error extrapolation.
-- APIs to allow import quantum circuits from other software packages or commonly used language e.g. through quantum assembly language (qasm)
+- APIs to allow import quantum circuits from other software packages or commonly used language e.g. through quantum assembly language (qasm), but without overlapping with project #4. 
+- Tutorials implementing basic quantum error mitigation protocols
+
 ### Skills
 * Background in quantum physics and quantum circuits.
 * Git, python and familiarity with the Python scientific computing stack
+
 ### Mentors
 * Nathan Shammah (nathan.shammah@gmail.com)
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Eric Giguère (eric.giguere@usherbrooke.ca)
 * Neill Lambert (nwlambert@gmail.com)
 * Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
-### Expected outcomes
 
 ### Difficulty
 Medium
