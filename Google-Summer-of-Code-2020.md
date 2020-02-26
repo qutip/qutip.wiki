@@ -28,9 +28,11 @@ All have open issues, those labelled 'help wanted' are a good place to look. Und
 * Help some user who is having technical or usage problems on the [Help Group](https://groups.google.com/forum/#!forum/qutip)
 
 # Projects
-
 ## Projects Summary
-[4 - Quantum Circuits Portability](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#1-error-mitigation-in-qutip)
+[1 - Quantum Error Mitigation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#1-error-mitigation-in-qutip)
+[2 - Abstraction of the `Qobj` class](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-abstraction-of-the-quantum-object-class-qutipqobjqobj)
+[3 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
+[4 - Quantum Circuits Efficiency and Portability](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability)
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
