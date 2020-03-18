@@ -5,10 +5,15 @@ Version 4.5
 ***********
 Eric's todo
 - Encapsulation of data matrix
-- Rewrite main solvers (se, me, mc) to use QobjEvo.
-- clear expect for run/average for mc and sse/sme solvers.
-- updatable args  (state, expect,... with decorators)
-- not hidden reuse
+- Encapsulation of cython code and make it optional
+- Add other solvers: sparse (AHS), splitted L, photocurrentme as mcsolver...
+- Qsystem (heavy solver class)
+- Benchmark suite (Easy)
+- Hides jit cython files (Easy)
+- tensor(QobjEvo) (Easy) (#1183)
+- layered test: (test Qobj before testing solvers which use them, etc.) (Easy)
+- symbolic operator object: a = destroy; b=a+a.dag(); b(5)-> Qobj (maybe)
+
 
 Nathans's todo
 - Receive feedback from lead developers on QuTiP new paper
