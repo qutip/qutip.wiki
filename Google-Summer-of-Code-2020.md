@@ -161,3 +161,25 @@ Import/export of quantum circuits to standard format and to other libraries:
 ### Difficulty
 Medium
 
+
+## 4. Machine learning with QuTiP
+
+QuTiP contains all the necessary tools for describing quantum systems and their evolution. In recent times, machine learning applications in quantum physics has led to very interesting ways to optimise parameterised quantum functions. Such ideas can be used for quantum state/Hamiltonian learning or to implement variational algorithms such as QAOA or quantum neural networks. Several libraries such as PennyLane, TensorFlow quantum or NetKet allow users to implement such algorithms. In this project we intend to take the first step to let QuTiP interface with optimisation and autodiff libraries such as JAX or TensorFlow to explore the potential of machine learning in solving quantum physics problems.
+
+### Expected outcomes
+* a way to apply optimisation algorithms to learn parameterised quantum functions (such as unitaries)
+* an interfacing of qutip to some automatic differentiation toolbox such as JAX or TensorFlow
+* reproducing a simple quantum state/hamiltonian learning example such as [1]
+* possible extension to non-unitary evolution
+
+### Skills
+* Git, python and familiarity with the Python scientific computing stack; basic knowledge about density matrices and quantum operators, unitary evolution
+
+### Mentors
+* Nathan Shammah (nathan.shammah@gmail.com)
+* Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+
+### Difficulty
+Medium
+
+[1] Kiani, Bobak, Reevu Maity, and Seth Lloyd. "Learning unitaries via gradient descent optimization." Bulletin of the American Physical Society (2020).
