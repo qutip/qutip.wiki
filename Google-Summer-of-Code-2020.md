@@ -22,6 +22,10 @@ In order to demonstrate your communication, technical skills, and or, scientific
 All have open issues, those labelled 'help wanted' are a good place to look. Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP. Make sure to read the
 [Contributing to QuTiP Development](https://github.com/qutip/qutip-doc/blob/master/qutip_dev_contrib.md) guidelines if you are submitting a Pull Request. 
 
+## Past proposals and draft
+This is some proposal draft for the student applications, https://google.github.io/gsocguides/student/proposal-example-1 
+Here you can find an archive of past projects, including QuTiP's https://summerofcode.withgoogle.com/archive/
+
 ## Tasks before applying
 * Submit a pull request in QuTiP solving some issue from the issues page.
 * Make some helpful suggestion of how to resolve some issue or enhance the toolkit. The more specific the better.
@@ -36,6 +40,8 @@ All have open issues, those labelled 'help wanted' are a good place to look. Und
 [3 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
 
 [4 - Fast and Flexible Quantum Circuits](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability)
+
+[5 - Machine Learning with QuTiP](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#5-machine-learning-with-qutip)
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
@@ -162,7 +168,7 @@ Import/export of quantum circuits to standard format and to other libraries:
 Medium
 
 
-## 4. Machine learning with QuTiP
+## 5. Machine learning with QuTiP
 
 QuTiP contains all the necessary tools for describing quantum systems and their evolution. In recent times, machine learning applications in quantum physics has led to very interesting ways to optimise parameterised quantum functions. Such ideas can be used for quantum state/Hamiltonian learning or to implement variational algorithms such as QAOA or quantum neural networks. Several libraries such as PennyLane, TensorFlow quantum or NetKet allow users to implement such algorithms. In this project we intend to take the first step to let QuTiP interface with optimisation and autodiff libraries such as JAX or TensorFlow to explore the potential of machine learning in solving quantum physics problems.
 
