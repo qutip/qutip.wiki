@@ -154,7 +154,7 @@ Import/export of quantum circuits to standard format and to other libraries:
 * Develop functions that allow to export objects of the qutip.QuantumCircuit class to an object that are compatible with other implementations intermediate representation of quantum circuits.
 * Write functions Quantum Assembly Language (QASM) an intermediate representation for quantum instructions.
 * Write specific functions and API to import and export circuits from Qiskit (IBM Research’s popular library that provides access to a quantum computer in the backend) and Cirq (Google Research’s quantum circuit library).
-* Further development the quantum information noise simulation module developed in GSoC 2019 project, extending it to stochastic dynamics.
+* Further development the quantum information noise simulation module developed in GSoC 2019 project. Adding options for other noise models that QuTiP simulates.
 * Extend the quantum information processing and quantum circuit capabilities.
 
 ### Skills
