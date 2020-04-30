@@ -10,4 +10,4 @@
 * [Google Summer of Code 2020](wiki//Google-Summer-of-Code-2020) 
 
 # Google Season of Docs
-* [Google Season of Docs 2019](https://github.com/qutip/qutip-doc/wiki/Google-Season-of-Docs-2019) 
+* [Google Season of Docs 2020](https://github.com/qutip/qutip-doc/wiki/Google-Season-of-Docs-2020) 
