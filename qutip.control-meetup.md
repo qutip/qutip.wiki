@@ -1,6 +1,6 @@
 # `qutip.control` meetup. May 6th, 2020
 
-**Participants**: Michael Goerz (ARL, USA), Boxi Li  (QuTech, The Netherlands), Alex Pitchford (Aberystwyth U., UK), Eric Giguere (Quebec Calcul, Canada), Julian Teske & Hendrik Bluhm (RWTH, Aachen), Shahnawaz Ahmed (Chalmers Tech. U., Sweden), Nathan Shammah (Unitary Fund, USA; visiting: RIKEN - Franco Nori’s group, Japan).
+**Participants**: Michael Goerz (ARL, USA), Boxi Li  (ETH Z, Switzerland; QuTech, The Netherlands; Jülich, Germany), Alex Pitchford (Aberystwyth U., UK), Eric Giguere (Quebec Calcul, Canada), Julian Teske & Hendrik Bluhm (RWTH Aachen, Germany), Shahnawaz Ahmed (Chalmers Tech. U., Sweden), Nathan Shammah (Unitary Fund, USA; visiting: RIKEN - Franco Nori’s group, Japan).
 
 **Summary**: We held discussions over future developments of the control module and integration with existing libraries, such as Krotov, and qupulse. We agreed on the benefit of a qutip family of packages, spinning out existing functionalities (qip, control) and useful to add new ones. Agreed on continuing the discussion on GitHub issues and with other public tools. Discussed specific features in Krotov.
 
