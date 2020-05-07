@@ -11,3 +11,6 @@
 
 # Google Season of Docs
 * [Google Season of Docs 2020](https://github.com/qutip/qutip-doc/wiki/Google-Season-of-Docs-2020) 
+
+# qutip.control meetup 
+* [`qutip.control meetup`](https://github.com/qutip/qutip/wiki/qutip.control-meetup)
