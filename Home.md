@@ -1,7 +1,7 @@
 # QuTiP development
 * [Development guidelines](wiki/QuTiP-Development-Guidelines)
 * [Roadmap](wiki/Roadmap)
-* [Design changes](wiki/Future-Design-Changes)
+* [Suggested design changes](wiki/Future-Design-Changes)
 
 # QuTiP Developers Workshop
 * [QuTiP Developers Workshop 2019](https://github.com/qutip/qutip/wiki/QuTiP-Developers-Workshop)
