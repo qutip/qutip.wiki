@@ -1,10 +1,16 @@
 We are applying under the NumFocus umbrella. Please read the NumFocus guidelines for students. You will need to register on the Google Summer of Code website - https://summerofcode.withgoogle.com/ and make a final proposal before the deadline. You can add your draft and contact respective mentors so that we can provide feedback before the deadline.
 
-You can look at the 2019 students blogs projects to get an idea of the work:
+You can look at the 2019 and 2020 students blogs projects to get an idea of the work:
 
-- `qutip.qip.noise`: [Noise in quantum circuits](https://gsoc2019-boxili.blogspot.com/) 
+- 2020: [Abstraction of the data layer in QuTiP](https://binhbar.com/posts/2020/08/qutip-data-layer-summer-of-code-round-up/) 
 
-- `qutip.lattice`: [1D Lattice dynamics](https://latticemodelfunctions.blogspot.com/)
+- 2020: [Quantum Circuits Improvement for QUTIP](https://sarsid.wordpress.com/2020/08/24/a-gsoc-summary/) 
+
+- 2020: [Machine learning with QuTiP](https://github.com/qgrad/qgrad) 
+
+- 2019: `qutip.qip.noise`: [Noise in quantum circuits](https://gsoc2019-boxili.blogspot.com/) 
+
+- 2019: `qutip.lattice`: [1D Lattice dynamics](https://latticemodelfunctions.blogspot.com/)
 
 # Learn about QuTiP
 The best way to learn about QuTiP is to study the [lectures and tutorials](http://qutip.org/tutorials.html) on our [website](http://qutip.org). If you need help, then look first in the [documentation](http://qutip.org/docs/latest/index.html), then the [Help Group](https://groups.google.com/forum/#!forum/qutip) - post a message if you need to.
@@ -35,13 +41,13 @@ Here you can find an archive of past projects, including QuTiP's https://summero
 ## Summary
 [1 - Quantum Error Mitigation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#1-error-mitigation-in-qutip)
 
-[2 - Abstraction of the `Qobj` class](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-abstraction-of-the-quantum-object-class-qutipqobjqobj)
+[2 - Abstraction of the `Qobj` class](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-abstraction-of-the-quantum-object-class-qutipqobjqobj) [Completed as a GSOC 2020 project]
 
 [3 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
 
-[4 - Fast and Flexible Quantum Circuits](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability)
+[4 - Fast and Flexible Quantum Circuits](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability) [Completed as a GSOC 2020 project]
 
-[5 - Machine Learning with QuTiP](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#5-machine-learning-with-qutip)
+[5 - Machine Learning with QuTiP](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#5-machine-learning-with-qutip) [Completed as a GSOC 2020 project]
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
@@ -88,7 +94,7 @@ Medium
 
 [7] Krantz P, Kjaergaard M, Yan F, et al. **A quantum engineer's guide to superconducting qubits**, Applied Physics Reviews, 2019, 6(2): 021318.
 
-## 2. Abstraction of the quantum object class (`qutip.qobj.Qobj`)
+## 2. Abstraction of the quantum object class (`qutip.qobj.Qobj`) [Completed as a GSOC 2020 project]
 
 QuTiP's `Qobj` class uses sparse matrices (csr) to store data by default. Recently, we have had some issues due to using int32 for the sparse matrix indices in QuTiP (see #845, #842, #828, #853). Also, in smaller problems, using a sparse matrix for storing data is not optimal, (see the detailed discussion by @agpitch in #437). Therefore there needs to be an abstraction of the quantum object class such that one can use any structure to store the underlying data. A starting point would be the possibility to switch between dense/sparse/int32/int64 and then to determine what other parts of the code are affected by this change. The disentangling of the matrix representation of the data has several benefits which can allow us to use other types of linear algebra tools (Numba, TensorFlow). This project would be challenging as the components are integral to the library and hence changes would have wide-reaching implications. Even beyond GSoC, the abstraction of the quantum object class can lead to some very interesting directions for QuTiP.
 
@@ -141,7 +147,7 @@ This last point would greatly help enhance the engagement of the user community 
 Medium
 
 
-## 4. Improve Quantum Circuits Efficiency and Portability
+## 4. Improve Quantum Circuits Efficiency and Portability [Completed as a GSOC 2020 project]
 
 QuTiP has been downloaded on conda-forge 200k times, of which 150k only in the past year. The popularity of this quantum physics library, focused on quantum dynamics simulation, demands that its quantum circuit simulation capabilities get up to date with a new ecosystem that has emerged in open-source quantum computing.
 
@@ -168,7 +174,7 @@ Import/export of quantum circuits to standard format and to other libraries:
 Medium
 
 
-## 5. Machine learning with QuTiP
+## 5. Machine learning with QuTiP [Completed as a GSOC 2020 project]
 
 QuTiP contains all the necessary tools for describing quantum systems and their evolution. In recent times, machine learning applications in quantum physics has led to very interesting ways to optimise parameterised quantum functions. Such ideas can be used for quantum state/Hamiltonian learning or to implement variational algorithms such as QAOA or quantum neural networks. Several libraries such as PennyLane, TensorFlow quantum or NetKet allow users to implement such algorithms. In this project we intend to take the first step to let QuTiP interface with optimisation and autodiff libraries such as JAX or TensorFlow to explore the potential of machine learning in solving quantum physics problems.
 
