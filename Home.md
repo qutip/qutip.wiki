@@ -8,7 +8,7 @@
 * [QuTiP Developers Workshop 2019](https://github.com/qutip/qutip/wiki/QuTiP-Developers-Workshop)
 
 # Google Summer of Code
-* [Google Summer of Code 2020](wiki//Google-Summer-of-Code-2020) 
+* [Google Summer of Code 2021](wiki//Google-Summer-of-Code-2021) 
 
 # Google Season of Docs
 * [Google Season of Docs 2020](https://github.com/qutip/qutip-doc/wiki/Google-Season-of-Docs-2020) 
