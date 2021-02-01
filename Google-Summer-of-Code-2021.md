@@ -94,31 +94,8 @@ Medium
 
 [7] Krantz P, Kjaergaard M, Yan F, et al. **A quantum engineer's guide to superconducting qubits**, Applied Physics Reviews, 2019, 6(2): 021318.
 
-## 2. Abstraction of the quantum object class (`qutip.qobj.Qobj`) [Completed as a GSOC 2020 project]
 
-QuTiP's `Qobj` class uses sparse matrices (csr) to store data by default. Recently, we have had some issues due to using int32 for the sparse matrix indices in QuTiP (see #845, #842, #828, #853). Also, in smaller problems, using a sparse matrix for storing data is not optimal, (see the detailed discussion by @agpitch in #437). Therefore there needs to be an abstraction of the quantum object class such that one can use any structure to store the underlying data. A starting point would be the possibility to switch between dense/sparse/int32/int64 and then to determine what other parts of the code are affected by this change. The disentangling of the matrix representation of the data has several benefits which can allow us to use other types of linear algebra tools (Numba, TensorFlow). This project would be challenging as the components are integral to the library and hence changes would have wide-reaching implications. Even beyond GSoC, the abstraction of the quantum object class can lead to some very interesting directions for QuTiP.
-
-But as a first goal, enabling int32/int64 indices for sparse along with a switch for dense/sparse in a consistent manner should be within the timeline for GSoC 2019.
-
-Read the relevant discussions - 
-* [#850](https://github.com/qutip/qutip/issues/850), [#437](https://github.com/qutip/qutip/issues/437), [#845](https://github.com/qutip/qutip/issues/845), [#842](https://github.com/qutip/qutip/issues/842), [#828](https://github.com/qutip/qutip/issues/828), [#853](https://github.com/qutip/qutip/issues/853)
-
-* [Ericgig's implementation of int64 indices for sparse matrices](https://github.com/Ericgig/qutip/tree/long)
-
-### Expected outcomes
-* An encapsulation of the quantum object class which can switch between dense/sparse matrices with the possibility of int32/int64 for indices
-* Updating of other parts of the code which assume default sparse behavior of `Qobj`
-* Performance analysis.
-### Skills
-* Git, python and familiarity with the Python scientific computing stack
-### Mentors
-* Eric Giguère (eric.giguere@usherbrooke.ca)
-* Alex Pitchford (alex.pitchford@gmail.com)
-
-### Difficulty
-Hard
-
-## 3. Modernize distribution, testing and installation
+## 2. Modernize distribution, testing and installation
 
 QuTiP deployment is currently suffering from increasing issues arising in setup, platform-specific deployment, broken gcc compilation, and lacks novel interactive ways to reach out to the community.
 
@@ -147,51 +124,21 @@ This last point would greatly help enhance the engagement of the user community 
 Medium
 
 
-## 4. Improve Quantum Circuits Efficiency and Portability [Completed as a GSOC 2020 project]
-
-QuTiP has been downloaded on conda-forge 200k times, of which 150k only in the past year. The popularity of this quantum physics library, focused on quantum dynamics simulation, demands that its quantum circuit simulation capabilities get up to date with a new ecosystem that has emerged in open-source quantum computing.
-
-The aim of this proposal is to enhance QuTiP features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is a module for quantum circuits that has recently been enhanced in capabilities and features during one of the Google Summer of Code projects 2019 (GSoC).
+## 4. Improve Quantum Circuits Compilation capabilities 
+The aim of this proposal is to enhance QuTiP quantum-circuit compilation features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is a module for quantum circuits that has recently been enhanced in capabilities and features during two subsequentGoogle Summer of Code projects, in 2019 and 2020. 
 
 ### Expected outcomes
+* Additional mock quantum processor compilers
+* APIs to import and export processors to other libraries, e.g., Qiskit and Cirq, or formats (OpenQasm) and compile circuits fast.
 * Faster quantum circuits, benchmarking against other available solutions (e.g., [yao.jl](yao.jl)).
-
-Import/export of quantum circuits to standard format and to other libraries:
-* Develop functions that allow to export objects of the qutip.QuantumCircuit class to an object that are compatible with other implementations intermediate representation of quantum circuits.
-* Write functions Quantum Assembly Language (QASM) an intermediate representation for quantum instructions.
-* Write specific functions and API to import and export circuits from Qiskit (IBM Research’s popular library that provides access to a quantum computer in the backend) and Cirq (Google Research’s quantum circuit library).
 * Further development the quantum information noise simulation module developed in GSoC 2019 project. Adding options for other noise models that QuTiP simulates.
-* Extend the quantum information processing and quantum circuit capabilities.
 
 ### Skills
 * Git, python and familiarity with the Python scientific computing stack; quantum information processing and quantum computing (quantum circuit formalism)
 ### Mentors
+* Boxi Li
 * Nathan Shammah (nathan.shammah@gmail.com)
-* Eric Giguère (eric.giguere@usherbrooke.ca)
 * Alex Pitchford (alex.pitchford@gmail.com)
 
 ### Difficulty
 Medium
-
-
-## 5. Machine learning with QuTiP [Completed as a GSOC 2020 project]
-
-QuTiP contains all the necessary tools for describing quantum systems and their evolution. In recent times, machine learning applications in quantum physics has led to very interesting ways to optimise parameterised quantum functions. Such ideas can be used for quantum state/Hamiltonian learning or to implement variational algorithms such as QAOA or quantum neural networks. Several libraries such as PennyLane, TensorFlow quantum or NetKet allow users to implement such algorithms. In this project we intend to take the first step to let QuTiP interface with optimisation and autodiff libraries such as JAX or TensorFlow to explore the potential of machine learning in solving quantum physics problems.
-
-### Expected outcomes
-* a way to apply optimisation algorithms to learn parameterised quantum functions (such as unitaries)
-* an interfacing of qutip to some automatic differentiation toolbox such as JAX or TensorFlow
-* reproducing a simple quantum state/hamiltonian learning example such as [1]
-* possible extension to non-unitary evolution
-
-### Skills
-* Git, python and familiarity with the Python scientific computing stack; basic knowledge about density matrices and quantum operators, unitary evolution
-
-### Mentors
-* Nathan Shammah (nathan.shammah@gmail.com)
-* Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
-
-### Difficulty
-Medium
-
-[1] Kiani, Bobak, Reevu Maity, and Seth Lloyd. "Learning unitaries via gradient descent optimization." Bulletin of the American Physical Society (2020).
