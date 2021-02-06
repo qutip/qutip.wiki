@@ -45,13 +45,9 @@ Here are some project ideas that have been proposed by our core development team
 
 [2 - Quantum Error Mitigation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-qutip-iteractive)
 
-[3 - Abstraction of the `Qobj` class](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-abstraction-of-the-quantum-object-class-qutipqobjqobj) [Completed as a GSOC 2020 project]
+[3 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
 
-[4 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
-
-[5 - Fast and Flexible Quantum Circuits](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability) [Completed as a GSOC 2020 project]
-
-[6 - Machine Learning with QuTiP](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#5-machine-learning-with-qutip) [Completed as a GSOC 2020 project]
+[4 - Fast and Flexible Quantum Circuits](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability)
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
@@ -181,7 +177,7 @@ The aim of this proposal is to enhance QuTiP quantum-circuit compilation feature
 ### Skills
 * Git, python and familiarity with the Python scientific computing stack; quantum information processing and quantum computing (quantum circuit formalism)
 ### Mentors
-* Boxi Li
+* Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
 * Nathan Shammah (nathan.shammah@gmail.com)
 * Alex Pitchford (alex.pitchford@gmail.com)
 
