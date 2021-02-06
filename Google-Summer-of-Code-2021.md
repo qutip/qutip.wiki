@@ -43,11 +43,11 @@ Here are some project ideas that have been proposed by our core development team
 ## Summary
 [1 - Quantum Error Mitigation](#1-error-mitigation-in-qutip)
 
-[2 - QuTiP Interactive](#2-qutip-iteractive)
+[2 - QuTiP Interactive](#2-qutip-interactive)
 
 [3 - Modernize Distribution, Testing and Installation](#3-modernize-distribution-testing-and-installation)
 
-[4 - Fast and Flexible Quantum Circuits](#4-improve-quantum-circuits-efficiency-and-portability)
+[4 - Fast and Flexible Quantum Circuits](#4-fast-and-flexible-quantum-circuits)
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
@@ -165,7 +165,7 @@ This last point would greatly help enhance the engagement of the user community 
 Medium
 
 
-## 4. Improve Quantum Circuits Compilation capabilities 
+## 4. Fast and Flexible Quantum Circuits
 The aim of this proposal is to enhance QuTiP quantum-circuit compilation features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is a module for quantum circuits that has recently been enhanced in capabilities and features during two subsequent Google Summer of Code projects, in 2019 and 2020. 
 
 ### Expected outcomes
