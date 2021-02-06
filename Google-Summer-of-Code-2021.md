@@ -38,16 +38,20 @@ Here you can find an archive of past projects, including QuTiP's https://summero
 * Help some user who is having technical or usage problems on the [Help Group](https://groups.google.com/forum/#!forum/qutip)
 
 # Projects
+Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package.
+
 ## Summary
 [1 - Quantum Error Mitigation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#1-error-mitigation-in-qutip)
 
-[2 - Abstraction of the `Qobj` class](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-abstraction-of-the-quantum-object-class-qutipqobjqobj) [Completed as a GSOC 2020 project]
+[2 - Quantum Error Mitigation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-qutip-iteractive)
 
-[3 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
+[3 - Abstraction of the `Qobj` class](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-abstraction-of-the-quantum-object-class-qutipqobjqobj) [Completed as a GSOC 2020 project]
 
-[4 - Fast and Flexible Quantum Circuits](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability) [Completed as a GSOC 2020 project]
+[4 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
 
-[5 - Machine Learning with QuTiP](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#5-machine-learning-with-qutip) [Completed as a GSOC 2020 project]
+[5 - Fast and Flexible Quantum Circuits](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#4-improve-quantum-circuits-efficiency-and-portability) [Completed as a GSOC 2020 project]
+
+[6 - Machine Learning with QuTiP](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#5-machine-learning-with-qutip) [Completed as a GSOC 2020 project]
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
@@ -94,8 +98,49 @@ Medium
 
 [7] Krantz P, Kjaergaard M, Yan F, et al. **A quantum engineer's guide to superconducting qubits**, Applied Physics Reviews, 2019, 6(2): 021318.
 
+## 2. QuTiP Interactive
+QuTiP is pretty simple to use at an entry level for anyone with basic Python skills.
+However, *some* Python skills are necessary. 
+A graphical user interface (GUI) for some parts of qutip could help make qutip more accessible.
+This could be particularly helpful in education, for teachers and learners.
 
-## 2. Modernize distribution, testing and installation
+Ideally, interactive components could be embedded in web pages. 
+Including, but not limited to, Jupyter notebooks.
+
+ The scope for this is broad and flexible. Ideas including, but not limited to:
+ 
+ ### Interactive Bloch sphere
+ QuTiP has a Bloch sphere virtualisation for qubit states.
+ This could be made interactive through sliders, radio buttons, cmd buttons etc.
+ An interactive Bloch sphere could have sliders for qubit state angles. 
+ Buttons to add states, toggle state evolution path.
+ Potential for recording animations.
+ Matplotlib has some interactive features (sliders, radio buttons, cmd buttons) that can be used to control parameters. 
+ that could potentially be used.
+
+ ### Interactive solvers
+ Options to configure dynamics generators (Lindbladian / Hamiltonian args etc) and expectation operators.
+ Then run solver and view state evolution.
+ 
+ ### Animated circuits
+ QIP circuits could be animated. Status lights showing evolution of states during the processing.
+ Animated Bloch spheres for qubits.
+
+### Expected outcomes
+* Interactive graphical components for demonstrating quantum dynamics
+* Web pages for qutip.org or Jupyter notebooks introducing quantum dynamics using the new components
+
+### Skills
+* Git, Python and familiarity with the Python scientific computing stack
+* elementary understanding of quantum dynamics
+
+### Mentors
+* Nathan Shammah (nathan.shammah@gmail.com)
+* Alex Pitchford (alex.pitchford@gmail.com)
+* Simon Cross (hodgestar@gmail.com)
+* Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
+
+## 3. Modernize distribution, testing and installation
 
 QuTiP deployment is currently suffering from increasing issues arising in setup, platform-specific deployment, broken gcc compilation, and lacks novel interactive ways to reach out to the community.
 
@@ -113,7 +158,7 @@ This last point would greatly help enhance the engagement of the user community 
 * Better documentation
 * Simpler pipeline for QuTiP releases
 ### Skills
-* Git, python and familiarity with the Python scientific computing stack
+* Git, Python and familiarity with the Python scientific computing stack
 ### Mentors
 * Nathan Shammah (nathan.shammah@gmail.com)
 * Eric Giguère (eric.giguere@usherbrooke.ca)
@@ -125,7 +170,7 @@ Medium
 
 
 ## 4. Improve Quantum Circuits Compilation capabilities 
-The aim of this proposal is to enhance QuTiP quantum-circuit compilation features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is a module for quantum circuits that has recently been enhanced in capabilities and features during two subsequentGoogle Summer of Code projects, in 2019 and 2020. 
+The aim of this proposal is to enhance QuTiP quantum-circuit compilation features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is a module for quantum circuits that has recently been enhanced in capabilities and features during two subsequent Google Summer of Code projects, in 2019 and 2020. 
 
 ### Expected outcomes
 * Additional mock quantum processor compilers
