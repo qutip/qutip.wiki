@@ -41,9 +41,9 @@ Here you can find an archive of past projects, including QuTiP's https://summero
 Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package.
 
 ## Summary
-[1 - Quantum Error Mitigation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#1-error-mitigation-in-qutip)
+[1 - Quantum Error Mitigation](#1-error-mitigation-in-qutip)
 
-[2 - Quantum Error Mitigation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-qutip-iteractive)
+[2 - QutiP Interactive](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#2-qutip-iteractive)
 
 [3 - Modernize Distribution, Testing and Installation](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2020#3-modernize-distribution-testing-and-installation)
 
