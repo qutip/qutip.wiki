@@ -4,7 +4,7 @@ You can look at the 2019 and 2020 students blogs projects to get an idea of the 
 
 - 2020: [Abstraction of the data layer in QuTiP](https://binhbar.com/posts/2020/08/qutip-data-layer-summer-of-code-round-up/) 
 
-- 2020: [Quantum Circuits Improvement for QUTIP](https://sarsid.wordpress.com/2020/08/24/a-gsoc-summary/) 
+- 2020: [Quantum Circuits Improvement for QuTiP](https://sarsid.wordpress.com/2020/08/24/a-gsoc-summary/) 
 
 - 2020: [Machine learning with QuTiP](https://github.com/qgrad/qgrad) 
 
@@ -58,10 +58,7 @@ The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A r
 
 ### Expected outcomes
 - Make an overview of existing libraries and features in error mitigation, similarly to a literature survey for a research article, but for a code project (starting from Refs. [4,5]). This is done in order to best integrate the features in QuTiP with existing libraries and avoid "reinventing the wheel"
-- Add more devices defined in the `qutip.qip.device` module. At the moment, we have two models: spin chain and cavity QED. We would like to include some other commonly used planform such as Superconducting system, Ion trap system[6] or silicon system. Each model will need a new set of control Hamiltonian and a compiler that finds the control pulse of a quantum gate. This part is going to involve some physics and study of commonly used hardware platforms. The related code can be found in `qutip.qip.device` and `qutip.qip.compiler`
-- Refactoring the circuit compiler to allow simple pulse scheduling, e.g. Restriction of pulses that can be turned on at the same time.
 - Features to perform error mitigation techniques in QuTiP, such as zero-error extrapolation.
-- APIs to allow import quantum circuits from other software packages or commonly used language e.g. through quantum assembly language (qasm), but without overlapping with project #4. 
 - Tutorials implementing basic quantum error mitigation protocols
 
 ### Skills
@@ -89,10 +86,6 @@ Medium
 [4] Boxi Li's blog on the GSoC 2019 project on pulse-level control, https://gsoc2019-boxili.blogspot.com/
 
 [5] Video of a recent talk on the GSoC 2019 project, https://fosdem.org/2020/schedule/event/quantum_qutip/
-
-[6] Häffner H, Roos C F, Blatt R, **Quantum computing with trapped ions**, Physics reports, 2008, 469(4): 155-203.
-
-[7] Krantz P, Kjaergaard M, Yan F, et al. **A quantum engineer's guide to superconducting qubits**, Applied Physics Reviews, 2019, 6(2): 021318.
 
 ## 2. QuTiP Interactive
 QuTiP is pretty simple to use at an entry level for anyone with basic Python skills.
@@ -165,14 +158,19 @@ This last point would greatly help enhance the engagement of the user community 
 Medium
 
 
-## 4. Fast and Flexible Quantum Circuits
-The aim of this proposal is to enhance QuTiP quantum-circuit compilation features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is a module for quantum circuits that has recently been enhanced in capabilities and features during two subsequent Google Summer of Code projects, in 2019 and 2020. 
+## 4. Pulse level description of quantum circuits
+The aim of this proposal is to enhance QuTiP quantum-circuit compilation features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is also a module for quantum circuits simulation. The two subsequent Google Summer of Code projects, in 2019 and 2020, enhanced them in capabilities and features, allowing the simulation both at the level of gates and at the level of time evolution. To connect them, a compiler is implemented to compile quantum gates into the Hamiltonian model. We would like to further enhance this feature in QuTiP and the connection with other libraries.
 
 ### Expected outcomes
-* Additional mock quantum processor compilers
-* APIs to import and export processors to other libraries, e.g., Qiskit and Cirq, or formats (OpenQasm) and compile circuits fast.
-* Faster quantum circuits, benchmarking against other available solutions (e.g., [yao.jl](yao.jl)).
-* Further development the quantum information noise simulation module developed in GSoC 2019 project. Adding options for other noise models that QuTiP simulates.
+* APIs to import and export pulses to other libraries. Quantum compiler is a current research topic in quantum engineering. Although QuTiP has a simple compiler, many may want to try their own compiler which is more compatible with their quantum device. Allowing importation and exportation of control pulses will make this much easier. This will include a study of existing libraries, such as `qiskit.pulse` and `OpenPulse`[1], comparing them with `qutip.qip.pulse` module and building a more general and comprehensive description of the pulse.
+
+* More examples of quantum system in the `qutip.qip.device` module. The circuit simulation and compilation depend strongly on the physical system. At the moment, we have two models: spin chain and cavity QED. We would like to include some other commonly used planform such as Superconducting system[2], Ion trap system[3] or silicon system. Each model will need a new set of control Hamiltonian and a compiler that finds the control pulse of a quantum gate. More involved noise models can also be added based on the physical system. This part is going to involve some physics and study of commonly used hardware platforms. The related code can be found in `qutip.qip.device` and `qutip.qip.compiler`.
+
+[1] McKay D C, Alexander T, Bello L, et al. Qiskit backend specifications for openqasm and openpulse experiments[J]. arXiv preprint arXiv:1809.03452, 2018.
+
+[2] Häffner H, Roos C F, Blatt R, **Quantum computing with trapped ions**, Physics reports, 2008, 469(4): 155-203.
+
+[3] Krantz P, Kjaergaard M, Yan F, et al. **A quantum engineer's guide to superconducting qubits**, Applied Physics Reviews, 2019, 6(2): 021318.
 
 ### Skills
 * Git, python and familiarity with the Python scientific computing stack; quantum information processing and quantum computing (quantum circuit formalism)
