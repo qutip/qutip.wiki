@@ -129,33 +129,33 @@ Including, but not limited to, Jupyter notebooks.
 * Simon Cross (hodgestar@gmail.com)
 * Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
 
-## 3. Modernize distribution, testing and installation
+## 3. GPU implementation of the Hierarchical Equations of Motion
 
-QuTiP deployment is currently suffering from increasing issues arising in setup, platform-specific deployment, broken gcc compilation, and lacks novel interactive ways to reach out to the community.
+The Hierarchical Equations of Motion (HEOM) method is a non-perturbative approach to simulate the evolution of the density matrix of dissipative quantum systems. The underlying equations are a system of coupled ODEs which can be run on a GPU. This will allow the study of larger systems as discussed in [1]. The goal of this project would be to extend QuTiP's HEOM method [2] and implement it on a GPU.
 
-Installation issues: 1.a) Fix MacOS freed object error https://github.com/qutip/qutip/issues/963 1.b) Overhaul of our setup.py and installation instructions. We believe that there could be a lot of redundant stuff in there. Related, but not exclusively https://github.com/qutip/qutip/pull/961, also compile flags https://github.com/qutip/qutip/issues/951 1.c) Automation of pip wheels https://github.com/qutip/qutip/issues/933
-QuTiP users are experiencing broken installations on several MacOS and QuTiP versions. We would also like to update the setup procedure. Pypinfo data shows that over 8k users used “pip install qutip” in 2018. QuTiP does not currently support pip wheels, and this could be a key factor in smoothing out the installation process.
-
-Testing issues: 2.a) Migrate tests to pytest or nose2 https://github.com/qutip/qutip/issues/958 2.b) Setup MS Windows CI tests https://github.com/qutip/qutip/issues/959
-QuTiP prizes itself of implementing some of open-source best practices in code writing and deployment since its inception. Over time, some of the open-source software used for testing has been surpassed by newer standards and features. Nose for example, is not currently maintained. Switching to an actively maintained alternative, such as pytest, would be beneficial also for debugging during continuous integration. We would like to extend continuous integration to Windows, which is currently not officially supported even for installation. Data from pypinfo shows that over 25% of QuTiP users installing via pip are on Windows machines, a popularity also highlighted by threads on the Google Help group (177 posts, https://groups.google.com/forum/#!topic/qutip/DaxVxT8SWuI%5B1-25%5D, latest on March 28th, 2019).
-
-Distribution enhancements: 3.a) Migrate docs to new Sphinx build https://github.com/qutip/qutip-doc/pull/70 3.b) Move example Jupyter notebooks to live server (updating MyBinder or using Colab, setting up a JupyterHub environment)
-This last point would greatly help enhance the engagement of the user community with QuTiP. Right now, building the documentation is clumsy due to the way Sphinx is built in QuTiP. An additional point of great benefit for the community would be to find interactive options for the over 60 Jupyter notebooks hosted at http://qutip.org/tutorials.html, a true treasure for the practitioners and students of quantum mechanics and in particular of open quantum systems.
+Since the method is related to simulating large, coupled ODEs, it can also be quite general and extended to other solvers.
 
 ### Expected outcomes
-* More stable `pip` and `conda` release versions
-* Better documentation
-* Simpler pipeline for QuTiP releases
+* A version of HEOM which runs on a GPU.
+* Performance comparison with the CPU version.
+* Implement dynamic scaling.
+
 ### Skills
-* Git, Python and familiarity with the Python scientific computing stack
+* Git, python and familiarity with the Python scientific computing stack
+* CUDA and OpenCL knowledge
+
 ### Mentors
-* Nathan Shammah (nathan.shammah@gmail.com)
-* Eric Giguère (eric.giguere@usherbrooke.ca)
+* Neill Lambert (nwlambert@gmail.com)
 * Alex Pitchford (alex.pitchford@gmail.com)
-* Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
+* Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 
 ### Difficulty
-Medium
+Hard
+### References
+[1] https://pubs.acs.org/doi/abs/10.1021/ct200126d?src=recsys&journalCode=jctcce
+[2] https://arxiv.org/abs/2010.10806
+
+
 
 
 ## 4. Pulse level description of quantum circuits
