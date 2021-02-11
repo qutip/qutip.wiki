@@ -45,7 +45,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [2 - QuTiP Interactive](#2-qutip-interactive)
 
-[3 - Modernize Distribution, Testing and Installation](#3-modernize-distribution-testing-and-installation)
+[3 - GPU implementation of the Hierarchical Equations of Motion](#3-GPU-implementation-of-the-hierarchical-equations-of-motion)
 
 [4 - Fast and Flexible Quantum Circuits](#4-fast-and-flexible-quantum-circuits)
 
