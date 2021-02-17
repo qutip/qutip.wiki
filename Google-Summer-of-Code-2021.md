@@ -47,7 +47,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [3 - GPU implementation of the Hierarchical Equations of Motion](#3-GPU-implementation-of-the-hierarchical-equations-of-motion)
 
-[4 - Fast and Flexible Quantum Circuits](#4-fast-and-flexible-quantum-circuits)
+[4 - Pulse level description of quantum circuits](#4-Pulse-level-description-of-quantum-circuits)
 
 ## 1. Error mitigation in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
