@@ -58,7 +58,7 @@ The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A r
 
 ### Expected outcomes
 - Make an overview of existing libraries and features in error mitigation, similarly to a literature survey for a research article, but for a code project (starting from Refs. [4,5]). This is done in order to best integrate the features in QuTiP with existing libraries and avoid "reinventing the wheel"
-- Features to perform error mitigation techniques in QuTiP, such as zero-error extrapolation.
+- Features to perform error mitigation techniques in QuTiP, such as zero-noise extrapolation by pulse stretching.
 - Tutorials implementing basic quantum error mitigation protocols
 
 ### Skills
