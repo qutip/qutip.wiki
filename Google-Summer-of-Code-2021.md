@@ -25,7 +25,7 @@ In order to demonstrate your communication, technical skills, and or, scientific
 * [Documentation](https://github.com/qutip/qutip-doc)
 * [Website configuration](https://github.com/qutip/qutip.github.io)
 
-All have open issues, those labelled 'help wanted' are a good place to look. Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP. Make sure to read the
+All have open issues, those labelled 'help wanted' and 'Good First Issue' are a good place to look. Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP. Make sure to read the
 [Contributing to QuTiP Development](https://github.com/qutip/qutip-doc/blob/master/qutip_dev_contrib.md) guidelines if you are submitting a Pull Request. 
 
 ## Past proposals and draft
