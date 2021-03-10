@@ -148,6 +148,7 @@ Since the method is related to simulating large, coupled ODEs, it can also be qu
 * Neill Lambert (nwlambert@gmail.com)
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+* Simon Cross (hodgestar@gmail.com)
 
 ### Difficulty
 Hard
