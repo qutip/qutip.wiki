@@ -8,7 +8,7 @@ You can look at the 2019 and 2020 students blogs projects to get an idea of the 
 
 - 2020: [Machine learning with QuTiP](https://github.com/qgrad/qgrad) 
 
-- 2019: `qutip.qip.noise`: [Noise in quantum circuits](https://gsoc2019-boxili.blogspot.com/) 
+- 2019: Noisy circuit simulation: [Noise in quantum circuits](https://gsoc2019-boxili.blogspot.com/) 
 
 - 2019: `qutip.lattice`: [1D Lattice dynamics](https://latticemodelfunctions.blogspot.com/)
 
