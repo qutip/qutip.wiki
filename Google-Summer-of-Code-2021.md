@@ -28,6 +28,8 @@ In order to demonstrate your communication, technical skills, and or, scientific
 All have open issues, those labelled 'help wanted' and 'Good First Issue' are a good place to look. Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP. Make sure to read the
 [Contributing to QuTiP Development](https://github.com/qutip/qutip-doc/blob/master/qutip_dev_contrib.md) guidelines if you are submitting a Pull Request. 
 
+We encourage prospective students to email the admin team at qutip-admins@googlegroups.com if potentially interested. 
+
 ## Past proposals and draft
 This is some proposal draft for the student applications, https://google.github.io/gsocguides/student/proposal-example-1 
 Here you can find an archive of past projects, including QuTiP's https://summerofcode.withgoogle.com/archive/
@@ -41,53 +43,16 @@ Here you can find an archive of past projects, including QuTiP's https://summero
 Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package.
 
 ## Summary
-[1 - Quantum Error Mitigation](#1-error-mitigation-in-qutip)
 
-[2 - QuTiP Interactive](#2-qutip-interactive)
+[1 - QuTiP Interactive](#qutip-interactive)
 
-[3 - GPU implementation of the Hierarchical Equations of Motion](#3-GPU-implementation-of-the-hierarchical-equations-of-motion)
+[2 - GPU implementation of the Hierarchical Equations of Motion](#GPU-implementation-of-the-hierarchical-equations-of-motion)
 
-[4 - Pulse level description of quantum circuits](#4-Pulse-level-description-of-quantum-circuits)
+[3 - Pulse level description of quantum circuits](#Pulse-level-description-of-quantum-circuits)
 
-## 1. Error mitigation in QuTiP
-From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
+[4 - Quantum Error Mitigation](#error-mitigation-in-qutip)
 
-This module is still young and many features can be improved, including new device models, new noise models and integration with the existing general framework for quantum circuits (`qutip.qip.circuit`). There are also possible applications such as error mitigation techniques [1-3].
-
-The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A recent presentation on the FOSDEM conference may help you get an overview (https://fosdem.org/2020/schedule/event/quantum_qutip/). See also the Github Project page for a collection of related issues and ongoing Pull Requests.
-
-### Expected outcomes
-- Make an overview of existing libraries and features in error mitigation, similarly to a literature survey for a research article, but for a code project (starting from Refs. [4,5]). This is done in order to best integrate the features in QuTiP with existing libraries and avoid "reinventing the wheel"
-- Features to perform error mitigation techniques in QuTiP, such as zero-noise extrapolation by pulse stretching.
-- Tutorials implementing basic quantum error mitigation protocols
-
-### Skills
-* Background in quantum physics and quantum circuits.
-* Git, python and familiarity with the Python scientific computing stack
-
-### Mentors
-* Nathan Shammah (nathan.shammah@gmail.com)
-* Alex Pitchford (alex.pitchford@gmail.com)
-* Eric Giguère (eric.giguere@usherbrooke.ca)
-* Neill Lambert (nwlambert@gmail.com)
-* Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
-
-### Difficulty
-Medium
-
-### References
-[1] Kristan Temme, Sergey Bravyi, Jay M. Gambetta, **Error mitigation for short-depth quantum circuits**, Phys. Rev. Lett. 119, 180509 (2017)
-
-[2] Abhinav Kandala, Kristan Temme, Antonio D. Corcoles, Antonio Mezzacapo, Jerry M. Chow, Jay M. Gambetta, 
- **Extending the computational reach of a noisy superconducting quantum processor**, Nature *567*, 491 (2019)
-
-[3] S. Endo, S.C. Benjamin, Y. Li, **Practical quantum error mitigation for near-future applications**, Physical Review X *8*, 031027 (2018)
-
-[4] Boxi Li's blog on the GSoC 2019 project on pulse-level control, https://gsoc2019-boxili.blogspot.com/
-
-[5] Video of a recent talk on the GSoC 2019 project, https://fosdem.org/2020/schedule/event/quantum_qutip/
-
-## 2. QuTiP Interactive
+## QuTiP Interactive
 QuTiP is pretty simple to use at an entry level for anyone with basic Python skills.
 However, *some* Python skills are necessary. 
 A graphical user interface (GUI) for some parts of qutip could help make qutip more accessible.
@@ -129,7 +94,7 @@ Including, but not limited to, Jupyter notebooks.
 * Simon Cross (hodgestar@gmail.com)
 * Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
 
-## 3. GPU implementation of the Hierarchical Equations of Motion
+## GPU implementation of the Hierarchical Equations of Motion
 
 The Hierarchical Equations of Motion (HEOM) method is a non-perturbative approach to simulate the evolution of the density matrix of dissipative quantum systems. The underlying equations are a system of coupled ODEs which can be run on a GPU. This will allow the study of larger systems as discussed in [1]. The goal of this project would be to extend QuTiP's HEOM method [2] and implement it on a GPU.
 
@@ -157,9 +122,7 @@ Hard
 [2] https://arxiv.org/abs/2010.10806
 
 
-
-
-## 4. Pulse level description of quantum circuits
+## Pulse level description of quantum circuits
 The aim of this proposal is to enhance QuTiP quantum-circuit compilation features with regard to quantum information processing. While QuTiP core modules deal with dynamics simulation, there is also a module for quantum circuits simulation. The two subsequent Google Summer of Code projects, in 2019 and 2020, enhanced them in capabilities and features, allowing the simulation both at the level of gates and at the level of time evolution. To connect them, a compiler is implemented to compile quantum gates into the Hamiltonian model. We would like to further enhance this feature in QuTiP and the connection with other libraries.
 
 ### Expected outcomes
@@ -182,3 +145,45 @@ The aim of this proposal is to enhance QuTiP quantum-circuit compilation feature
 
 ### Difficulty
 Medium
+
+
+## Error mitigation in QuTiP
+From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
+
+This module is still young and many features can be improved, including new device models, new noise models and integration with the existing general framework for quantum circuits (`qutip.qip.circuit`). There are also possible applications such as error mitigation techniques [1-3].
+
+The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A recent presentation on the FOSDEM conference may help you get an overview (https://fosdem.org/2020/schedule/event/quantum_qutip/). See also the Github Project page for a collection of related issues and ongoing Pull Requests.
+
+### Expected outcomes
+- Make an overview of existing libraries and features in error mitigation, similarly to a literature survey for a research article, but for a code project (starting from Refs. [4,5]). This is done in order to best integrate the features in QuTiP with existing libraries and avoid "reinventing the wheel"
+- Features to perform error mitigation techniques in QuTiP, such as zero-noise extrapolation by pulse stretching.
+- Tutorials implementing basic quantum error mitigation protocols
+- Possible integration with Mitiq [6]
+
+### Skills
+* Background in quantum physics and quantum circuits.
+* Git, python and familiarity with the Python scientific computing stack
+
+### Mentors
+* Nathan Shammah (nathan.shammah@gmail.com)
+* Alex Pitchford (alex.pitchford@gmail.com)
+* Eric Giguère (eric.giguere@usherbrooke.ca)
+* Neill Lambert (nwlambert@gmail.com)
+* Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
+
+### Difficulty
+Medium
+
+### References
+[1] Kristan Temme, Sergey Bravyi, Jay M. Gambetta, **Error mitigation for short-depth quantum circuits**, Phys. Rev. Lett. 119, 180509 (2017)
+
+[2] Abhinav Kandala, Kristan Temme, Antonio D. Corcoles, Antonio Mezzacapo, Jerry M. Chow, Jay M. Gambetta, 
+ **Extending the computational reach of a noisy superconducting quantum processor**, Nature *567*, 491 (2019)
+
+[3] S. Endo, S.C. Benjamin, Y. Li, **Practical quantum error mitigation for near-future applications**, Physical Review X *8*, 031027 (2018)
+
+[4] Boxi Li's blog on the GSoC 2019 project on pulse-level control, https://gsoc2019-boxili.blogspot.com/
+
+[5] Video of a recent talk on the GSoC 2019 project, https://fosdem.org/2020/schedule/event/quantum_qutip/
+
+[6] [Mitiq](https://mitiq.readthedocs.io/)
