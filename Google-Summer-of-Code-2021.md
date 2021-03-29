@@ -89,10 +89,10 @@ Including, but not limited to, Jupyter notebooks.
 * elementary understanding of quantum dynamics
 
 ### Mentors
-* Nathan Shammah (nathan.shammah@gmail.com)
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Simon Cross (hodgestar@gmail.com)
 * Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
+* Nathan Shammah (nathan.shammah@gmail.com)
 
 ## GPU implementation of the Hierarchical Equations of Motion
 
@@ -114,6 +114,7 @@ Since the method is related to simulating large, coupled ODEs, it can also be qu
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 * Simon Cross (hodgestar@gmail.com)
+* Nathan Shammah (nathan.shammah@gmail.com)
 
 ### Difficulty
 Hard
@@ -156,7 +157,7 @@ The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A r
 
 ### Expected outcomes
 - Make an overview of existing libraries and features in error mitigation, similarly to a literature survey for a research article, but for a code project (starting from Refs. [4,5]). This is done in order to best integrate the features in QuTiP with existing libraries and avoid "reinventing the wheel"
-- Features to perform error mitigation techniques in QuTiP, such as zero-noise extrapolation by pulse stretching.
+- Features to perform error mitigation techniques in QuTiP, such as zero-noise extrapolation by pulse stretching or symmetry-based techniques.
 - Tutorials implementing basic quantum error mitigation protocols
 - Possible integration with Mitiq [6]
 
@@ -187,3 +188,4 @@ Medium
 [5] Video of a recent talk on the GSoC 2019 project, https://fosdem.org/2020/schedule/event/quantum_qutip/
 
 [6] [Mitiq](https://mitiq.readthedocs.io/)
+
