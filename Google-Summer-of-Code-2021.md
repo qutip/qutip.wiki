@@ -46,11 +46,13 @@ Here are some project ideas that have been proposed by our core development team
 
 [1 - QuTiP Interactive](#qutip-interactive)
 
-[2 - GPU implementation of the Hierarchical Equations of Motion](#GPU-implementation-of-the-hierarchical-equations-of-motion)
+[2 - TensorFlow Backend](#tensorflow-data-backend)
 
-[3 - Pulse level description of quantum circuits](#Pulse-level-description-of-quantum-circuits)
+[3 - GPU implementation of the Hierarchical Equations of Motion](#GPU-implementation-of-the-hierarchical-equations-of-motion)
 
-[4 - Quantum Error Mitigation](#error-mitigation-in-qutip)
+[4 - Pulse level description of quantum circuits](#Pulse-level-description-of-quantum-circuits)
+
+[5 - Quantum Error Mitigation](#error-mitigation-in-qutip)
 
 ## QuTiP Interactive
 QuTiP is pretty simple to use at an entry level for anyone with basic Python skills.
@@ -93,6 +95,77 @@ Including, but not limited to, Jupyter notebooks.
 * Simon Cross (hodgestar@gmail.com)
 * Boxi Li (etamin1201@gmail.com) [QuTiP GSoC 2019 graduate]
 * Nathan Shammah (nathan.shammah@gmail.com)
+
+
+## TensorFlow Data Backend
+
+QuTiP's data layer provides the mathematical operations needed to work
+with quantum states and operators, i.e. \`Qobj\`s, inside QuTiP. As part
+of Google Summer of Code 2020, the data layer was rewritten to allow new
+backends to be added more easily and for different backends to
+interoperate with each other. Backends using in-memory spares and dense
+matrices already exist, and we would like to add a backend that
+implements the necessary operations using TensorFlow[^1].
+
+### Why a TensorFlow backend?
+
+TensorFlow supports distributing matrix operations across multiple GPUs
+and multiple machines, and abstracts away some of the complexities of
+doing so efficiently. We hope that by using TensorFlow we might enable
+QuTiP to scale to bigger quantum systems (e.g. more qubits) and decrease
+the time taken to simulate them.
+
+There is particular interest in trying the new backend with the BoFiN
+HEOM (Hierarchical Equations of Motion) solver[^2].
+
+### Challenges
+
+TensorFlow is a very different kind of computational framework to the
+existing dense and sparse matrix backends. It uses flow graphs to
+describe operations, and to work efficiently. Ideally large graphs of
+operations need to be executed together in order to efficiently compute
+results.
+
+The QuTiP data layer might need to be adjusted to accommodate these
+differences, and it is possible that this will prove challenging or even
+that we will not find a reasonable way to achieve the desired
+performance.
+
+### Expected outcomes
+
+-   Add a [qutip.core.data.tensorflow]{.title-ref} data type.
+-   Implement specialisations for some important operations (e.g.
+    [add]{.title-ref}, [mul]{.title-ref}, [matmul]{.title-ref},
+    [eigen]{.title-ref}, etc).
+-   Write a small benchmark to show how [Qobj]{.title-ref} operations
+    scale on the new backend in comparison to the existing backends. Run
+    the benchmark both with and without using a GPU.
+-   Implement enough for a solver to run on top of the new TensorFlow
+    data backend and benchmark that (stretch goal).
+
+### Skills
+
+-   Git, Python and familiarity with the Python scientific computing
+    stack
+-   Familiarity with TensorFlow (beneficial, but not required)
+-   Familiarity with Cython (beneficial, but not required)
+
+### Difficulty
+
+-   Medium
+
+### Mentors
+
+-   Simon Cross (<hodgestar@gmail.com>)
+-   Jake Lishman (<jake@binhbar.com>)
+-   Alex Pitchford (<alex.pitchford@gmail.com>)
+
+### References
+
+[^1]: <https://www.tensorflow.org/>
+
+[^2]: <https://github.com/tehruhn/bofin>
+
 
 ## GPU implementation of the Hierarchical Equations of Motion
 
