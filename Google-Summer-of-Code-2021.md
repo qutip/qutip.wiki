@@ -52,7 +52,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [4 - Pulse level description of quantum circuits](#Pulse-level-description-of-quantum-circuits)
 
-[5 - Quantum Error Mitigation and Correction](#error-mitigation-in-qutip)
+[5 - Quantum Error Mitigation and Correction](#error-mitigation-and-correction-in-qutip)
 
 ## QuTiP Interactive
 QuTiP is pretty simple to use at an entry level for anyone with basic Python skills.
