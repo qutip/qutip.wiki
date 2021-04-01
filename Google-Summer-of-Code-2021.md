@@ -52,7 +52,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [4 - Pulse level description of quantum circuits](#Pulse-level-description-of-quantum-circuits)
 
-[5 - Quantum Error Mitigation](#error-mitigation-in-qutip)
+[5 - Quantum Error Mitigation and Correction](#error-mitigation-in-qutip)
 
 ## QuTiP Interactive
 QuTiP is pretty simple to use at an entry level for anyone with basic Python skills.
@@ -221,18 +221,22 @@ The aim of this proposal is to enhance QuTiP quantum-circuit compilation feature
 Medium
 
 
-## Error mitigation in QuTiP
+## Error mitigation and Correction in QuTiP
 From the QuTiP 4.5 release, the qutip.qip module now contains the noisy quantum circuit simulator (which was a GSoC project) providing enhanced features for a pulse-level description of quantum circuits and noise models. A new class `Processor` and several subclasses are added to represent different platforms for quantum computing. They can transfer a quantum circuit into the corresponding control sequence and simulate the dynamics with QuTiP solvers. Different noise models can be added to `qutip.qip.noise` to simulate noise in a quantum device.
 
 This module is still young and many features can be improved, including new device models, new noise models and integration with the existing general framework for quantum circuits (`qutip.qip.circuit`). There are also possible applications such as error mitigation techniques [1-3].
 
 The tutorial notebooks can be found at http://qutip.org/tutorials.html#nisq. A recent presentation on the FOSDEM conference may help you get an overview (https://fosdem.org/2020/schedule/event/quantum_qutip/). See also the Github Project page for a collection of related issues and ongoing Pull Requests.
 
+A different approach can involve the use of symmetry-based techniques for quantum errror mitigation and also for quantum error correction, such as based on the stabilizer formalism for error correction and more recent techniques for error mitigation (subspace expansion, symmetry verification, virtual distillation).
+
+
 ### Expected outcomes
 - Make an overview of existing libraries and features in error mitigation, similarly to a literature survey for a research article, but for a code project (starting from Refs. [4,5]). This is done in order to best integrate the features in QuTiP with existing libraries and avoid "reinventing the wheel"
 - Features to perform error mitigation techniques in QuTiP, such as zero-noise extrapolation by pulse stretching or symmetry-based techniques.
 - Tutorials implementing basic quantum error mitigation protocols
 - Possible integration with Mitiq [6]
+- Possible simulation of quantum error correction codes, such as with the stabilizer formalism
 
 ### Skills
 * Background in quantum physics and quantum circuits.
