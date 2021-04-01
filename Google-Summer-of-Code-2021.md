@@ -40,7 +40,7 @@ Here you can find an archive of past projects, including QuTiP's https://summero
 * Help some user who is having technical or usage problems on the [Help Group](https://groups.google.com/forum/#!forum/qutip)
 
 # Projects
-Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package.
+Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package. A list of project ideas can be found in [qutip-doc](https://github.com/qutip/qutip-doc/tree/master/development/ideas): just open a pull request or email the admin team at qutip-admins@googlegroups.com if you'd like to propose a new idea.
 
 ## Summary
 
