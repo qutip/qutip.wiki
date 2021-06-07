@@ -1,4 +1,10 @@
-We are applying under the NumFocus umbrella. Please read the NumFocus guidelines for students. You will need to register on the Google Summer of Code website - https://summerofcode.withgoogle.com/ and make a final proposal before the deadline. You can add your draft and contact respective mentors so that we can provide feedback before the deadline.
+We are participating in Google Summer of Code (GSoC) 2021 under the NumFocus umbrella. The three selected projects for GSoC 2021 are:
+
+- GPU (CuPy) backend for QuTip by Felipe Bivort Haiek.
+- TensorFlow data backend for QuTiP by Asier Galicia.
+- Quantum Gate Decomposition for QuTiP by Purva Thakre.
+
+For future applications, please read the NumFocus guidelines for students. You will need to register on the Google Summer of Code website - https://summerofcode.withgoogle.com/ and make a final proposal before the deadline. You can add your draft and contact respective mentors so that we can provide feedback before the deadline.
 
 You can look at the 2019 and 2020 students blogs projects to get an idea of the work:
 
