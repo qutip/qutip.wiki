@@ -1,0 +1,77 @@
+QuTiP has participated very successfully in Google Summer of Code for the last three years, and we are once again participating in Google Summer of Code (GSoC) 2022 under the NumFocus umbrella.
+
+
+# Past projects
+
+You can look at the 2019, 2020 and 2021 student project blogs to get an idea of the kinds of projects we've offered and the experience of working on them:
+
+* 2021:
+
+  - [GPU (CuPy) data backend for QuTiP](https://felipebihaiek.medium.com/) by Felipe Bivort Haiek
+  - [TensorFlow data backend for QuTiP](https://agalicia.netlify.app/tag/gsoc/) by Asier Galicia
+  - [Quantum gate decomposition](https://purva-thakre.github.io/purva-blog/) by Purva Thakre
+
+* 2020:
+
+  - [Abstraction of the data layer in QuTiP](https://binhbar.com/posts/2020/08/qutip-data-layer-summer-of-code-round-up/) 
+  - [Quantum circuits improvement for QuTiP](https://sarsid.wordpress.com/2020/08/24/a-gsoc-summary/) 
+  - [Machine learning with QuTiP](https://github.com/qgrad/qgrad) 
+
+* 2019:
+
+  - [Noise in quantum circuits](https://gsoc2019-boxili.blogspot.com/) 
+  - [1D Lattice dynamics](https://latticemodelfunctions.blogspot.com/)
+
+
+# Learning about QuTiP
+
+The best way to learn about QuTiP is to study the [lectures and tutorials](http://qutip.org/tutorials.html) on our [website](http://qutip.org). If you need help, then look first in the [documentation](http://qutip.org/docs/latest/index.html), then the [Help Group](https://groups.google.com/forum/#!forum/qutip) - post a message if you need to.
+
+Other resources to learn about QuTiP are:
+
+- the two QuTiP papers, https://dml.riken.jp/?s=qutip
+- some recent slides https://github.com/nathanshammah/interactive-notebooks/tree/master/slides
+
+# How to apply
+
+QuTiP participates in GSoC via NumFocus, so start by reading the NumFocus guidelines for students.
+
+You will need to register on the Google Summer of Code website - https://summerofcode.withgoogle.com/ and make a final proposal before the deadline. You can add your draft and contact respective mentors so that we can provide feedback before the deadline.
+
+In order to demonstrate your communication, technical skills, and or, scientific knowledge, we encourage applicants to complete one or more small tasks before applying. Suitable tasks might include making a small improvement to any part of QuTiP (documentation, tutorials, the code itself, the QuTiP web site), reviewing open pull requests, debugging issues, replying to questions on the mailing list. There is no specific task checklist, but some examples are:
+
+* Submit a pull request in QuTiP solving some issue from the issues page.
+* Make some helpful suggestion of how to resolve some issue or enhance the toolkit. The more specific the better.
+* Help some user who is having technical or usage problems on the [Help Group](https://groups.google.com/forum/#!forum/qutip)
+
+If you do complete one or more tasks, be sure to refer to them clearly in your application.
+
+Note that there are multiple QuTiP GitHub repositories where contributions might be made:
+
+* [QuTiP core](https://github.com/qutip/qutip)
+* [QuTiP QIP](https://github.com/qutip/qutip-qip)
+* [Notebooks and Tutorials](https://github.com/qutip/qutip-notebooks)
+* [QuTiP TensorFlow](https://github.com/qutip/qutip-tensorflow)
+* [QuTiP CuPy](https://github.com/qutip/qutip-cupy)
+* [QuTiP TensorNetwork](https://github.com/qutip/qutip-tensornetwork)
+* [Website](https://github.com/qutip/qutip.github.io)
+
+All have open issues. Those labelled 'help wanted' and 'good first issue' are a good place to look.
+
+Understanding of quantum dynamics, technical (programming) skills, and being helpful to users, are all highly valued by QuTiP.
+
+Make sure to read the
+[Contributing to QuTiP Development](https://github.com/qutip/qutip/blob/master/doc/development/contributing.rst) guidelines if you are submitting a Pull Request. 
+
+We encourage prospective students to email the admin team at qutip-admins@googlegroups.com and introduce themselves. 
+
+There is a template proposal for the student application at https://google.github.io/gsocguides/student/proposal-example-1 and an
+archive of past projects, including QuTiP's, at https://summerofcode.withgoogle.com/archive/.
+
+# Project ideas
+
+Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package. A list of project ideas can be found in [qutip](https://github.com/qutip/qutip/tree/master/doc/development/ideas): just open a pull request or email the admin team at qutip-admins@googlegroups.com if you'd like to propose a new idea.
+
+## Summary
+
+No projects listed yet.
