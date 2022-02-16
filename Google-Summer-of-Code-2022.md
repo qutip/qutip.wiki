@@ -76,6 +76,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [1 - QuTiP Notebooks 5](#qutip-notebooks-5)
 
+[2 - QuTiP Benchmarks](#qutip-benchmarks)
+
 ## QuTiP Notebooks 5
 
 QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qutip/qutip-notebooks. The notebooks range from basic tutorials, through intermediate guides, and to demonstrations of advanced techniques. However, there is no really infrastructure for running the notebooks and keeping them up to date. We would like to build such infrastructure, so that the beautiful notebooks become a well-maintained library of examples and not once grand edifice gathering mold.
@@ -100,3 +102,29 @@ This is an amazing opportunity for a contributor to learn the devops around mana
 
 * Simon Cross (hodgestar@gmail.com)
 
+
+## QuTiP Benchmarks
+
+QuTiP's users often want to simulate the dynamics of large open quantum systems accurately. Such simulations are computationally costly, and so performance is often the limiting factor. Even moderately sized systems may consume hours of CPU time on a typical laptop.
+
+To keep track of QuTiP's performance over time and ensure that performance regressions don't pass unnoticed, we would like to implement a suite of benchmarks and be able to record their results daily against the latest version of QuTiP.
+
+Benchmarking is an *extremely* complicated topic. To get an idea of the immense challenges, some background reading:
+
+* [Victor Stinner's Performance Blog Series](https://vstinner.readthedocs.io/benchmark.html)
+* [CI for performance: Reliable benchmarking in noisy environments](https://pythonspeed.com/articles/consistent-benchmarking-in-ci/)
+* [Virtual Machine Warmup Blows Hot and Cold](https://arxiv.org/abs/1602.00602)
+
+QuTiP has a very old set of existing benchmarks which we could use for some ideas, but essentially this project would start from scratch.
+
+*Skills:*
+
+* An interest in the nuts and bolts of what determines performance on modern CPUs.
+* An insane attention to small details and a relentless desire to dig deeper and take nothing for granted.
+* Familiarity with Python
+* Familiarity with basic quantum physics.
+* A willingness to learn a *lot*!
+
+*Mentors:*
+
+* Simon Cross (hodgestar@gmail.com)
