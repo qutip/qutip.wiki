@@ -80,11 +80,14 @@ Here are some project ideas that have been proposed by our core development team
 
 [3 - QuTiP Virtual Lab](#qutip-virtual-lab)
 
+
 ## QuTiP Notebooks 5
 
 QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qutip/qutip-notebooks. The notebooks range from basic tutorials, through intermediate guides, and to demonstrations of advanced techniques. However, there is no really infrastructure for running the notebooks and keeping them up to date. We would like to build such infrastructure, so that the beautiful notebooks become a well-maintained library of examples and not once grand edifice gathering mold.
 
 This is an amazing opportunity for a contributor to learn the devops around managing and running notebooks, and to explore a wide range of quantum physics in the notebooks themselves.
+
+*Project size:* 350 hours (could be reduced to 175 hours)
 
 *Goals:*
 
@@ -119,6 +122,8 @@ Benchmarking is an *extremely* complicated topic. To get an idea of the immense 
 
 QuTiP has a very old set of existing benchmarks which we could use for some ideas, but essentially this project would start from scratch.
 
+*Project size:* 350 hours (could be reduced to 175 hours)
+
 *Skills:*
 
 * An interest in the nuts and bolts of what determines performance on modern CPUs.
@@ -141,6 +146,8 @@ We would like to create a graphical virtual laboratory powered by QuTiP which al
 The virtual lab would allow building up experiments from components (e.g. sub-spaces such as qubits, Hamiltonians for those subspaces, interaction Hamiltonians, environment baths), evolving the system over time, applying measurements, and attaching monitoring of quantum states or measurement outcomes (e.g. Hinton plots, Bloch sphere plots).
 
 We'd like the laboratory to have a beautiful user interface and to support tablets and smartphones eventually, thus [Kivy](https://kivy.org/) or [Godot](https://godotengine.org/) look like good libraries to build the interface with.
+
+*Project size:* 350 hours
 
 *Skills:*
 
