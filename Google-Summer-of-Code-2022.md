@@ -78,6 +78,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [2 - QuTiP Benchmarks](#qutip-benchmarks)
 
+[3 - QuTiP Virtual Lab](#qutip-virtual-lab)
+
 ## QuTiP Notebooks 5
 
 QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qutip/qutip-notebooks. The notebooks range from basic tutorials, through intermediate guides, and to demonstrations of advanced techniques. However, there is no really infrastructure for running the notebooks and keeping them up to date. We would like to build such infrastructure, so that the beautiful notebooks become a well-maintained library of examples and not once grand edifice gathering mold.
@@ -127,4 +129,27 @@ QuTiP has a very old set of existing benchmarks which we could use for some idea
 
 *Mentors:*
 
+* Simon Cross (hodgestar@gmail.com)
+
+
+## QuTiP Virtual Lab
+
+Simulating quantum physics in QuTiP provides an excellent educational tool. However, using QuTiP requires writing Python code, which may present an obstacle in some teaching contexts. Programming is, of course, a very valuable skill to master. Attempting to master it while simultaneously coming to grips with quantum mechanics is perhaps less advisable.
+
+We would like to create a graphical virtual laboratory powered by QuTiP which allows users to explore quantum systems without being distracted by the need to write software.
+
+The virtual lab would allow building up experiments from components (e.g. sub-spaces such as qubits, Hamiltonians for those subspaces, interaction Hamiltonians, environment baths), evolving the system over time, applying measurements, and attaching monitoring of quantum states or measurement outcomes (e.g. Hinton plots, Bloch sphere plots).
+
+We'd like the laboratory to have a beautiful user interface and to support tablets and smartphones eventually, thus [Kivy](https://kivy.org/) or [Godot](https://godotengine.org/) look like good libraries to build the interface with.
+
+*Skills:*
+
+* Familiar with Python and numpy
+* Familiar with Git
+* Familiar with or keen to learn Kivy or Godot
+* Really excited about building a virtual laboratory!
+
+*Mentors:*
+
+* Alex Pitchford (alex.pitchford@gmail.com)
 * Simon Cross (hodgestar@gmail.com)
