@@ -74,4 +74,29 @@ Here are some project ideas that have been proposed by our core development team
 
 ## Summary
 
-No projects listed yet.
+[1 - QuTiP Notebooks 5](#qutip-notebooks-5)
+
+## QuTiP Notebooks 5
+
+QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qutip/qutip-notebooks. The notebooks range from basic tutorials, through intermediate guides, and to demonstrations of advanced techniques. However, there is no really infrastructure for running the notebooks and keeping them up to date. We would like to build such infrastructure, so that the beautiful notebooks become a well-maintained library of examples and not once grand edifice gathering mold.
+
+This is an amazing opportunity for a contributor to learn the devops around managing and running notebooks, and to explore a wide range of quantum physics in the notebooks themselves.
+
+*Goals:*
+
+* Store the notebooks in a markdown format (so that changes over time are human readable and that we don't store all the output).
+* Be able to run and build the notebooks daily using GitHub Actions (so that we know they work with the latest version of QuTiP).
+* Be able to detect when notebooks fail or produce incorrect results (i.e. add built-in notebook tests)
+* Store the executed notebooks where they can be linked to from the QuTiP website and elsewhere.
+* Update all of the notebooks to be able to work with QuTiP 5 (and update QuTiP 5 itself if needed).
+
+*Skills:*
+
+* Familiarity with Python, Jupyter notebooks, Git and GitHub.
+* Familiarity with basic quantum physics.
+* Willingness to learn a lot!
+
+*Mentors:*
+
+* Simon Cross (hodgestar@gmail.com)
+
