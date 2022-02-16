@@ -106,6 +106,7 @@ This is an amazing opportunity for a contributor to learn the devops around mana
 *Mentors:*
 
 * Simon Cross (hodgestar@gmail.com)
+* Neill Lambert (nwlambert@gmail.com)
 
 
 ## QuTiP Benchmarks
