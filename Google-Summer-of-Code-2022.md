@@ -83,7 +83,7 @@ Here are some project ideas that have been proposed by our core development team
 
 ## QuTiP Notebooks 5
 
-QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qutip/qutip-notebooks. The notebooks range from basic tutorials, through intermediate guides, and to demonstrations of advanced techniques. However, there is no really infrastructure for running the notebooks and keeping them up to date. We would like to build such infrastructure, so that the beautiful notebooks become a well-maintained library of examples and not once grand edifice gathering mold.
+QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qutip/qutip-notebooks. The notebooks range from basic tutorials, through intermediate guides, and to demonstrations of advanced techniques. However, there is no real infrastructure for running the notebooks and keeping them up to date. We would like to build such infrastructure, so that the beautiful notebooks become a well-maintained library of examples and not one grand edifice gathering mould.
 
 This is an amazing opportunity for a contributor to learn the devops around managing and running notebooks, and to explore a wide range of quantum physics in the notebooks themselves.
 
@@ -111,7 +111,7 @@ This is an amazing opportunity for a contributor to learn the devops around mana
 
 ## QuTiP Benchmarks
 
-QuTiP's users often want to simulate the dynamics of large open quantum systems accurately. Such simulations are computationally costly, and so performance is often the limiting factor. Even moderately sized systems may consume hours of CPU time on a typical laptop.
+QuTiP's users often want to simulate the dynamics of large open quantum systems accurately. Such simulations are computationally costly, and so performance is often the limiting factor. Even moderately sized quantum systems may consume hours of CPU time on a typical laptop.
 
 To keep track of QuTiP's performance over time and ensure that performance regressions don't pass unnoticed, we would like to implement a suite of benchmarks and be able to record their results daily against the latest version of QuTiP.
 
@@ -128,7 +128,7 @@ QuTiP has a very old set of existing benchmarks which we could use for some idea
 *Skills:*
 
 * An interest in the nuts and bolts of what determines performance on modern CPUs.
-* An insane attention to small details and a relentless desire to dig deeper and take nothing for granted.
+* A determined attention to small details and a relentless desire to dig deeper and take nothing for granted.
 * Familiarity with Python
 * Familiarity with basic quantum physics.
 * A willingness to learn a *lot*!
