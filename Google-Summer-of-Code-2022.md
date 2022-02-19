@@ -80,6 +80,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [3 - QuTiP Virtual Lab](#qutip-virtual-lab)
 
+[4 - qutip-qip as a Qiskit backend](#qutip-qip-as-a-Qiskit-backend)
+
 
 ## QuTiP Notebooks 5
 
@@ -161,3 +163,34 @@ We'd like the laboratory to have a beautiful user interface and to support table
 
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Simon Cross (hodgestar@gmail.com)
+
+## qutip-qip as a Qiskit backend
+
+The [qutip-qip](https://github.com/qutip/qutip-qip) package, QuTiP quantum information processing, aims at providing tools for quantum computing simulation both for quantum algorithm design and for experimental realization. Using the package, one can perform circuit simulation both at the gate level and at the pulse level, with several predefined physical models. The pulse-level simulation explores the capability of qutip solvers and allows noise defined at the Hamiltonian level.
+
+Although the qutip-qip package focuses more on the pulse-level simulation, there are many useful techniques for circuit optimization and scheduling at the gate level. It is impractical and unnecessary to implement them again. Therefore, it is beneficial to integrate with other libraries, allowing quantum circuits defined in other libraries to be imported into `qutip-qip`.
+
+[Qiskit](https://github.com/Qiskit) is an open-source library for circuit simulation and operating real quantum computers. It has a wide user base and also provides high-level functionality such as transpilers and quantum error correction circuits. In addition, Qiskit allows custom defined providers and backends that takes the circuit and performs the simulation using external libraries. 
+
+*More information:*
+- `qutip-qip` [documentation](https://qutip-qip.readthedocs.io/en/latest/)
+- Li, Boxi, et al. "[Pulse-level noisy quantum circuits with QuTiP](https://quantum-journal.org/papers/q-2022-01-24-630/)." Quantum 6 (2022): 630.
+- An example of custom Qiskit backend can be found in the [C3](https://github.com/q-optimize/c3/tree/dev/c3/qiskit) package.
+
+*Deliverables:*
+
+Implement a module that allows using qutip-qip as a backend for Qiskit. Define a qutip provider and backends that use `QubitCircuit` and `Processor` to perform the circuit simulation. Draft a notebook to demonstrate an example. As a bonus goal: The backend can also be implemented to access pulse information via `qiskit.pulse`.
+
+*Project size:* 175/350 hours
+
+*Skills:*
+
+- Familiar with Qiskit and QuTiP
+- Familiar with Python and Git
+
+*Mentors:*
+
+- Boxi Li (etamin1201@gmail.com)
+- Shahnawaz Ahmed
+- Nathan Shammah
+- Alexander Pitchford
