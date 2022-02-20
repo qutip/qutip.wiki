@@ -82,6 +82,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [4 - qutip-qip as a Qiskit backend](#qutip-qip-as-a-Qiskit-backend)
 
+[5 - JAX data backend](#JAX-data-backend)
 
 ## QuTiP Notebooks 5
 
@@ -191,6 +192,34 @@ Implement a module that allows using qutip-qip as a backend for Qiskit. Define a
 *Mentors:*
 
 - Boxi Li (etamin1201@gmail.com)
-- Shahnawaz Ahmed
+- Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+- Alexander Pitchford (alex.pitchford@gmail.com)
 - Nathan Shammah
-- Alexander Pitchford
+
+
+## JAX data backend
+
+QuTiP's data layer provides the mathematical operations needed to work with quantum states and operators, i.e. `Qobj`s, inside QuTiP. As part of Google Summer of Code 2020, [the data layer](https://binhbar.com/posts/2020/08/qutip-data-layer-summer-of-code-round-up/) was rewritten to allow new backends to be added more easily and for different backends to interoperate with each other. In 2021, several different data-backend was added as qutip family package, including [TensorFlow](https://github.com/qutip/qutip-tensorflow), [CuPy](https://github.com/qutip/qutip-cupy) and [Tensor network](https://github.com/qutip/qutip-tensornetwork).
+
+The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA compilation and automatic-differentiation composable transformations of Python+NumPy programs: differentiate, vectorize, parallelize, Just-In-Time compile to GPU/TPU, and more. JAX usage is growing a lot with new libraries such as DIFFRAX for Numerical differential equation solving in JAX. Supporting JAX as a data type for QuTiP is very useful for fast simulations, integrating with machine learning and other optimization libraries
+
+*Deliverables:*
+
+- Implement a sub-package `qutip-jax` to support using `jax.numpy.ndarray` as a data type for `qutip.Qobj`.
+- Implement specialisations for some important operations including addition, multiplication, conjugation, transposition etc.
+- Support JAX  function transformations such as `jax.jit` and `jax.grad`.
+- Use Jupyter notebook to demonstrate some simple examples, e.g.: a `jit` accelerated simulation of a parametrized quantum circuit using `qutip-qip`.
+
+*Project size:* 350 hours
+
+*Skills:*
+
+- Familiar with Python and Git
+- Understand the concepts of Python closures and decorators (which is used widely in JAX function transformations.
+- Familiar with JAX (beneficial, but not required)
+
+*Mentors:*
+
+- Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
+- Boxi Li (etamin1201@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
