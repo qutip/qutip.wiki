@@ -110,6 +110,7 @@ This is an amazing opportunity for a contributor to learn the devops around mana
 
 * Simon Cross (hodgestar@gmail.com)
 * Neill Lambert (nwlambert@gmail.com)
+* Nathan Shammah (nathan.shammah@gmail.com)
 
 
 ## QuTiP Benchmarks
@@ -141,6 +142,8 @@ As a frontend for the benchmarks we could use the very nice Airspeed Velocity pa
 *Mentors:*
 
 * Simon Cross (hodgestar@gmail.com)
+* Nathan Shammah (nathan.shammah@gmail.com)
+
 
 
 ## QuTiP Virtual Lab
