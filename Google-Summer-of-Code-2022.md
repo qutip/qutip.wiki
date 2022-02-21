@@ -126,6 +126,8 @@ Benchmarking is an *extremely* complicated topic. To get an idea of the immense 
 
 QuTiP has a very old set of existing benchmarks which we could use for some ideas, but essentially this project would start from scratch.
 
+As a frontend for the benchmarks we could use the very nice Airspeed Velocity package. See the [ASV documentation](https://asv.readthedocs.io/) and its [demo site](https://pv.github.io/numpy-bench/).
+
 *Project size:* 350 hours (could be reduced to 175 hours)
 
 *Skills:*
