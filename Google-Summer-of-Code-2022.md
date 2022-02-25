@@ -92,6 +92,8 @@ This is an amazing opportunity for a contributor to learn the devops around mana
 
 *Project size:* 350 hours (could be reduced to 175 hours)
 
+*Difficulty:* Medium
+
 *Goals:*
 
 * Store the notebooks in a markdown format (so that changes over time are human readable and that we don't store all the output).
@@ -131,6 +133,8 @@ As a frontend for the benchmarks we could use the very nice Airspeed Velocity pa
 
 *Project size:* 350 hours (could be reduced to 175 hours)
 
+*Difficulty:* Medium
+
 *Skills:*
 
 * An interest in the nuts and bolts of what determines performance on modern CPUs.
@@ -158,6 +162,8 @@ We'd like the laboratory to have a beautiful user interface and to support table
 
 *Project size:* 350 hours
 
+*Difficulty:* Hard
+
 *Skills:*
 
 * Familiar with Python and numpy
@@ -169,6 +175,7 @@ We'd like the laboratory to have a beautiful user interface and to support table
 
 * Alex Pitchford (alex.pitchford@gmail.com)
 * Simon Cross (hodgestar@gmail.com)
+
 
 ## qutip-qip as a Qiskit backend
 
@@ -188,6 +195,8 @@ Although the qutip-qip package focuses more on the pulse-level simulation, there
 Implement a module that allows using qutip-qip as a backend for Qiskit. Define a qutip provider and backends that use `QubitCircuit` and `Processor` to perform the circuit simulation. Draft a notebook to demonstrate an example. As a bonus goal: The backend can also be implemented to access pulse information via `qiskit.pulse`.
 
 *Project size:* 175/350 hours
+
+*Difficulty:* Medium
 
 *Skills:*
 
@@ -216,6 +225,8 @@ The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA 
 - Use Jupyter notebook to demonstrate some simple examples, e.g.: a `jit` accelerated simulation of a parametrized quantum circuit using `qutip-qip`.
 
 *Project size:* 350 hours
+
+*Difficulty:* Medium
 
 *Skills:*
 
