@@ -91,29 +91,33 @@ QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qu
 
 This is an amazing opportunity for a contributor to learn the devops around managing and running notebooks, and to explore a wide range of quantum physics in the notebooks themselves.
 
-*Project size:* 350 hours (could be reduced to 175 hours)
+*Project size:*
 
-*Difficulty:* Medium
+- 350 hours (could be reduced to 175 hours)
+
+*Difficulty:*
+
+- Medium
 
 *Deliverables:*
 
-* Store the notebooks in a markdown format (so that changes over time are human readable and that we don't store all the output).
-* Be able to run and build the notebooks daily using GitHub Actions (so that we know they work with the latest version of QuTiP).
-* Be able to detect when notebooks fail or produce incorrect results (i.e. add built-in notebook tests)
-* Store the executed notebooks where they can be linked to from the QuTiP website and elsewhere.
-* Update all of the notebooks to be able to work with QuTiP 5 (and update QuTiP 5 itself if needed).
+- Store the notebooks in a markdown format (so that changes over time are human readable and that we don't store all the output).
+- Be able to run and build the notebooks daily using GitHub Actions (so that we know they work with the latest version of QuTiP).
+- Be able to detect when notebooks fail or produce incorrect results (i.e. add built-in notebook tests)
+- Store the executed notebooks where they can be linked to from the QuTiP website and elsewhere.
+- Update all of the notebooks to be able to work with QuTiP 5 (and update QuTiP 5 itself if needed).
 
 *Skills:*
 
-* Familiarity with Python, Jupyter notebooks, Git and GitHub.
-* Familiarity with basic quantum physics.
-* Willingness to learn a lot!
+- Familiarity with Python, Jupyter notebooks, Git and GitHub.
+- Familiarity with basic quantum physics.
+- Willingness to learn a lot!
 
 *Mentors:*
 
-* Simon Cross (hodgestar@gmail.com)
-* Neill Lambert (nwlambert@gmail.com)
-* Nathan Shammah (nathan.shammah@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
+- Neill Lambert (nwlambert@gmail.com)
+- Nathan Shammah (nathan.shammah@gmail.com)
 
 
 ## QuTiP Benchmarks
@@ -132,9 +136,13 @@ QuTiP has a very old set of existing benchmarks which we could use for some idea
 
 As a frontend for the benchmarks we could use the very nice Airspeed Velocity package. See the [ASV documentation](https://asv.readthedocs.io/) and its [demo site](https://pv.github.io/numpy-bench/).
 
-*Project size:* 350 hours (could be reduced to 175 hours)
+*Project size:*
 
-*Difficulty:* Medium
+- 350 hours (could be reduced to 175 hours)
+
+*Difficulty:*
+
+- Medium
 
 *Deliverables:*
 
@@ -147,16 +155,16 @@ As a frontend for the benchmarks we could use the very nice Airspeed Velocity pa
 
 *Skills:*
 
-* An interest in the nuts and bolts of what determines performance on modern CPUs.
-* A determined attention to small details and a relentless desire to dig deeper and take nothing for granted.
-* Familiarity with Python
-* Familiarity with basic quantum physics.
-* A willingness to learn a *lot*!
+- An interest in the nuts and bolts of what determines performance on modern CPUs.
+- A determined attention to small details and a relentless desire to dig deeper and take nothing for granted.
+- Familiarity with Python
+- Familiarity with basic quantum physics.
+- A willingness to learn a *lot*!
 
 *Mentors:*
 
-* Simon Cross (hodgestar@gmail.com)
-* Nathan Shammah (nathan.shammah@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
+- Nathan Shammah (nathan.shammah@gmail.com)
 
 
 
@@ -170,9 +178,13 @@ The virtual lab would allow building up experiments from components (e.g. sub-sp
 
 We'd like the laboratory to have a beautiful user interface and to support tablets and smartphones eventually, thus [Kivy](https://kivy.org/) or [Godot](https://godotengine.org/) look like good libraries to build the interface with.
 
-*Project size:* 350 hours
+*Project size:*
 
-*Difficulty:* Hard
+- 350 hours
+
+*Difficulty:*
+
+- Hard
 
 *Deliverables:*
 
@@ -187,15 +199,15 @@ We'd like the laboratory to have a beautiful user interface and to support table
 
 *Skills:*
 
-* Familiar with Python and numpy
-* Familiar with Git
-* Familiar with or keen to learn Kivy or Godot
-* Really excited about building a virtual laboratory!
+- Familiar with Python and numpy
+- Familiar with Git
+- Familiar with or keen to learn Kivy or Godot
+- Really excited about building a virtual laboratory!
 
 *Mentors:*
 
-* Alex Pitchford (alex.pitchford@gmail.com)
-* Simon Cross (hodgestar@gmail.com)
+- Alex Pitchford (alex.pitchford@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
 
 
 ## qutip-qip as a Qiskit backend
@@ -211,9 +223,13 @@ Although the qutip-qip package focuses more on the pulse-level simulation, there
 - Li, Boxi, et al. "[Pulse-level noisy quantum circuits with QuTiP](https://quantum-journal.org/papers/q-2022-01-24-630/)." Quantum 6 (2022): 630.
 - An example of custom Qiskit backend can be found in the [C3](https://github.com/q-optimize/c3/tree/dev/c3/qiskit) package.
 
-*Project size:* 175/350 hours
+*Project size:*
 
-*Difficulty:* Medium
+- 175/350 hours
+
+*Difficulty:*
+
+- Medium
 
 *Deliverables:*
 
@@ -241,9 +257,13 @@ QuTiP's data layer provides the mathematical operations needed to work with quan
 
 The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA compilation and automatic-differentiation composable transformations of Python+NumPy programs: differentiate, vectorize, parallelize, Just-In-Time compile to GPU/TPU, and more. JAX usage is growing a lot with new libraries such as DIFFRAX for Numerical differential equation solving in JAX. Supporting JAX as a data type for QuTiP is very useful for fast simulations, integrating with machine learning and other optimization libraries
 
-*Project size:* 350 hours
+*Project size:*
 
-*Difficulty:* Medium
+- 350 hours
+
+*Difficulty:*
+
+- Medium
 
 *Deliverables:*
 
