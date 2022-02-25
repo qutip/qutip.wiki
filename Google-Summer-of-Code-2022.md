@@ -84,6 +84,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [5 - JAX data backend](#JAX-data-backend)
 
+
 ## QuTiP Notebooks 5
 
 QuTiP comes with an impressive set of Jupyter notebooks -- https://github.com/qutip/qutip-notebooks. The notebooks range from basic tutorials, through intermediate guides, and to demonstrations of advanced techniques. However, there is no real infrastructure for running the notebooks and keeping them up to date. We would like to build such infrastructure, so that the beautiful notebooks become a well-maintained library of examples and not one grand edifice gathering mould.
@@ -94,7 +95,7 @@ This is an amazing opportunity for a contributor to learn the devops around mana
 
 *Difficulty:* Medium
 
-*Goals:*
+*Deliverables:*
 
 * Store the notebooks in a markdown format (so that changes over time are human readable and that we don't store all the output).
 * Be able to run and build the notebooks daily using GitHub Actions (so that we know they work with the latest version of QuTiP).
@@ -135,6 +136,15 @@ As a frontend for the benchmarks we could use the very nice Airspeed Velocity pa
 
 *Difficulty:* Medium
 
+*Deliverables:*
+
+- A suite of benchmarks that cover the important mathematical operations on quantum objects (tensor product, multiplication, addition, trace).
+- A suite of benchmarks that cover some of the solvers used to simulate system dynamics.
+- The ability to run those benchmarks against different data backends.
+- The ability to record benchmark performance over time and provide the results in a useful interface.
+- Reliable benchmark runs (or at least ones where the variability is understood, quantified and documented).
+- Stretch goal: Provide a visual display of benchmarks for the QuTiP website.
+
 *Skills:*
 
 * An interest in the nuts and bolts of what determines performance on modern CPUs.
@@ -164,6 +174,17 @@ We'd like the laboratory to have a beautiful user interface and to support table
 
 *Difficulty:* Hard
 
+*Deliverables:*
+
+- A graphical interface that acts as a virtual laboratory
+- Allows the construction of simple quantum systems (e.g. placing four neutral atoms)
+- Allows defining the evolution of each system component
+- Allows defining the interactions between system components
+- Allows coupling the system to an environment bath
+- Allows simulating the system dynamics and visualizing their evolution over time
+- Allows visualizing the steady state of the defined system
+- Can be run on both desktop and tablets
+
 *Skills:*
 
 * Familiar with Python and numpy
@@ -190,13 +211,16 @@ Although the qutip-qip package focuses more on the pulse-level simulation, there
 - Li, Boxi, et al. "[Pulse-level noisy quantum circuits with QuTiP](https://quantum-journal.org/papers/q-2022-01-24-630/)." Quantum 6 (2022): 630.
 - An example of custom Qiskit backend can be found in the [C3](https://github.com/q-optimize/c3/tree/dev/c3/qiskit) package.
 
-*Deliverables:*
-
-Implement a module that allows using qutip-qip as a backend for Qiskit. Define a qutip provider and backends that use `QubitCircuit` and `Processor` to perform the circuit simulation. Draft a notebook to demonstrate an example. As a bonus goal: The backend can also be implemented to access pulse information via `qiskit.pulse`.
-
 *Project size:* 175/350 hours
 
 *Difficulty:* Medium
+
+*Deliverables:*
+
+- Implement a module that allows using qutip-qip as a backend for Qiskit.
+- Define a qutip provider and backends that use `QubitCircuit` and `Processor` to perform the circuit simulation.
+- Draft a notebook to demonstrate an example.
+- As a bonus goal: The backend can also be implemented to access pulse information via `qiskit.pulse`.
 
 *Skills:*
 
@@ -217,16 +241,16 @@ QuTiP's data layer provides the mathematical operations needed to work with quan
 
 The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA compilation and automatic-differentiation composable transformations of Python+NumPy programs: differentiate, vectorize, parallelize, Just-In-Time compile to GPU/TPU, and more. JAX usage is growing a lot with new libraries such as DIFFRAX for Numerical differential equation solving in JAX. Supporting JAX as a data type for QuTiP is very useful for fast simulations, integrating with machine learning and other optimization libraries
 
+*Project size:* 350 hours
+
+*Difficulty:* Medium
+
 *Deliverables:*
 
 - Implement a sub-package `qutip-jax` to support using `jax.numpy.ndarray` as a data type for `qutip.Qobj`.
 - Implement specialisations for some important operations including addition, multiplication, conjugation, transposition etc.
 - Support JAX  function transformations such as `jax.jit` and `jax.grad`.
 - Use Jupyter notebook to demonstrate some simple examples, e.g.: a `jit` accelerated simulation of a parametrized quantum circuit using `qutip-qip`.
-
-*Project size:* 350 hours
-
-*Difficulty:* Medium
 
 *Skills:*
 
