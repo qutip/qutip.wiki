@@ -38,6 +38,8 @@ QuTiP participates in GSoC via NumFocus, so start by reading the NumFocus guidel
 
 You will need to register on the Google Summer of Code website - https://summerofcode.withgoogle.com/ and make a final proposal before the deadline. You can add your draft and contact respective mentors so that we can provide feedback before the deadline.
 
+**Application deadline: April 4 to 19**
+
 In order to demonstrate your communication, technical skills, and or, scientific knowledge, we encourage applicants to complete one or more small tasks before applying. Suitable tasks might include making a small improvement to any part of QuTiP (documentation, tutorials, the code itself, the QuTiP web site), reviewing open pull requests, debugging issues, replying to questions on the mailing list. There is no specific task checklist, but some examples are:
 
 * Submit a pull request in QuTiP solving some issue from the issues page.
@@ -275,7 +277,7 @@ The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA 
 *Skills:*
 
 - Familiar with Python and Git
-- Understand the concepts of Python closures and decorators (which is used widely in JAX function transformations.
+- Understand the concepts of Python closures and decorators (which are used widely in JAX function transformations).
 - Familiar with JAX (beneficial, but not required)
 
 *Mentors:*
