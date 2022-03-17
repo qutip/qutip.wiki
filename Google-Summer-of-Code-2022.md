@@ -65,14 +65,14 @@ Understanding of quantum dynamics, technical (programming) skills, and being hel
 Make sure to read the
 [Contributing to QuTiP Development](https://github.com/qutip/qutip/blob/master/doc/development/contributing.rst) guidelines if you are submitting a Pull Request. 
 
-We encourage prospective students to email the admin team at qutip-admins@googlegroups.com and introduce themselves. 
+We encourage prospective students to email the admin team at qutip-admin@googlegroups.com and introduce themselves. 
 
 There is a template proposal for the student application at https://google.github.io/gsocguides/student/proposal-example-1 and an
 archive of past projects, including QuTiP's, at https://summerofcode.withgoogle.com/archive/.
 
 # Project ideas
 
-Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package. A list of project ideas can be found in [qutip](https://github.com/qutip/qutip/tree/master/doc/development/ideas): just open a pull request or email the admin team at qutip-admins@googlegroups.com if you'd like to propose a new idea.
+Here are some project ideas that have been proposed by our core development team. Note that you are welcome to submit a proposal for a project idea of your own devising that you believe fits within our organization. This could be an addition to one of our existing packages or a new complementary package. A list of project ideas can be found in [qutip](https://github.com/qutip/qutip/tree/master/doc/development/ideas): just open a pull request or email the admin team at qutip-admin@googlegroups.com if you'd like to propose a new idea.
 
 ## Summary
 
