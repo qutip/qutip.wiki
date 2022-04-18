@@ -69,8 +69,7 @@ Make sure to read the
 
 We encourage prospective students to email the admin team at qutip-admin@googlegroups.com and introduce themselves. 
 
-There is a template proposal for the student application at https://google.github.io/gsocguides/student/proposal-example-1 and an
-archive of past projects, including QuTiP's, at https://summerofcode.withgoogle.com/archive/.
+There is a template proposal from NumFOCUS for the student application at https://github.com/numfocus/gsoc/blob/master/templates/proposal.md and an archive of past projects, including QuTiP's, at https://summerofcode.withgoogle.com/archive/. You are welcome to deviate from the proposal template if you wish.
 
 # Project ideas
 
