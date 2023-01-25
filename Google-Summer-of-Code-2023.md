@@ -9,9 +9,9 @@ You can look at the 2020, 2021 and 2022 student project blogs to get an idea of 
 
 * 2022:
 
-  - QuTiP Tutorials
-  - QuTiP Benchmarks
-  - QUTiP Qiskit Backend
+  - [QuTiP Tutorials Revamp](https://christian512.github.io/) by Christian Staufenbiel
+  - [Continuous Benchmarks for QuTiP](https://xspronken.github.io/) by Xavier Spronken
+  - [QuTiP QIP Qiskit Backend](https://medium.com/@claretgrace0801) by Shreyas Pradhan
 
 * 2021:
 
