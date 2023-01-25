@@ -8,7 +8,7 @@
 * [QuTiP Developers Workshop 2019](https://github.com/qutip/qutip/wiki/QuTiP-Developers-Workshop)
 
 # Google Summer of Code
-* [Google Summer of Code 2022](wiki//Google-Summer-of-Code-2023) 
+* [Google Summer of Code 2023](wiki//Google-Summer-of-Code-2023) 
 * [Google Summer of Code 2022](wiki//Google-Summer-of-Code-2022) 
 * [Google Summer of Code 2021](wiki//Google-Summer-of-Code-2021) 
 
