@@ -82,6 +82,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [2 - JAX data backend](#JAX-data-backend)
 
+[3 - QuTiP Control Optimization](#QuTiP-Control-Optimization)
+
 ## QuTiP Virtual Lab
 
 Simulating quantum physics in QuTiP provides an excellent educational tool. However, using QuTiP requires writing Python code, which may present an obstacle in some teaching contexts. Programming is, of course, a very valuable skill to master. Attempting to master it while simultaneously coming to grips with quantum mechanics is perhaps less advisable.
@@ -156,3 +158,42 @@ The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA 
 - Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 - Boxi Li (etamin1201@gmail.com)
 - Simon Cross (hodgestar@gmail.com)
+
+
+## QuTiP Control Optimization
+
+The control package inside of qutip has been used by a great many researchers to produce many important results since its inclusion in the project back in 2015. The modules use the GRAPE algorithm, based on an implementation described in [[DYNAMO paper](https://arxiv.org/abs/1011.4874)]. 
+
+Version 5 of the qutip core will be released very soon, and as part of this we plan to move the control modules into a separate “family” package. Central to v.5 is the new data layer, which provides many performance enhancements through an intrinsic ability to choose the appropriate data storage type for the application. This gives us opportunity to streamline the coding of the existing control modules to take advantage of the new qutip data layer.
+
+There have been many advancements in the field of quantum control optimization in recent times and we would like implement some of these within the QuTiP project. The qutip core modules offer a wide range of quantum dynamics solvers, supporting many models of quantum noise. We would like to take advantage of these in control optimization and the approach described in [[GOAT paper](https://arxiv.org/abs/1507.04261)] is ideally suited to exploiting our solvers.
+
+*Project size:*
+
+- 350 hours
+
+*Difficulty:*
+
+- Hard
+
+*Deliverables:*
+
+- A QuTiP family package “qutip-grape” that utilises the data layer in qutip core.
+- Another QuTiP family package that uses the solvers in qutip core for computing the time evolution and gradients with respect control function parameters.
+
+
+*Skills:*
+
+- Familiar with Python
+- Familiar with Git
+- Familiar with or keen to learn JAX auto-differentiation
+- Some understanding of quantum dynamics (helpful)
+- A basic understand of control theory (helpful)
+
+*Mentors:*
+
+- Alex Pitchford (alex.pitchford@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
+
+
+
