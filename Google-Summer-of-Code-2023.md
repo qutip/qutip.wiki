@@ -80,7 +80,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [1 - QuTiP Virtual Lab](#qutip-virtual-lab)
 
-[2 - JAX data backend](#JAX-data-backend)
+[2 - qutip-jax solver enhancement](#qutip-jax)
 
 [3 - QuTiP Control Optimization](#QuTiP-Control-Optimization)
 
@@ -128,11 +128,31 @@ We'd like the laboratory to have a beautiful user interface and to support table
 - Simon Cross (hodgestar@gmail.com)
 
 
-## JAX data backend
+## qutip-jax enhancement
 
-QuTiP's data layer provides the mathematical operations needed to work with quantum states and operators, i.e. `Qobj`s, inside QuTiP. As part of Google Summer of Code 2020, [the data layer](https://binhbar.com/posts/2020/08/qutip-data-layer-summer-of-code-round-up/) was rewritten to allow new backends to be added more easily and for different backends to interoperate with each other. In 2021, several different data-backend was added as qutip family package, including [TensorFlow](https://github.com/qutip/qutip-tensorflow), [CuPy](https://github.com/qutip/qutip-cupy) and [Tensor network](https://github.com/qutip/qutip-tensornetwork).
+QuTiP has recently improved its ``solver`` module to extend its flexibility and
+allow different ``Integrator`` (ODE solvers). ``Integrator`` in qutip are the
+classes responsible for the low level computation of the evolution of a
+Quantum state. These are used in the QuTiP's solvers
+(see ``sesolve``, ``mesolve``, ``srmsolve``) to provide a user friendly
+interface for the computation of the time dynamics of a wide variety of
+systems. QuTiP also includes a data layer to represent its main class,
+``Qobj``, using different array interfaces. The data layer has been 
+extended in previous projects (some of them GSoC) giving birth to
+a family of packages ([TensorFlow](https://github.com/qutip/qutip-tensorflow),
+[CuPy](https://github.com/qutip/qutip-cupy) and most recently
+[Jax](https://github.com/qutip/qutip-jax)) that allow, among other things, GPU
+operation and auto-differentiation of QuTiP's ``Qobj``. Those data-layers open
+new avenues for quantum control applications in QuTiP, where the
+auto-differentiation of a system evolution may provide and improvement in
+performance. 
 
-The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA compilation and automatic-differentiation composable transformations of Python+NumPy programs: differentiate, vectorize, parallelize, Just-In-Time compile to GPU/TPU, and more. JAX usage is growing a lot with new libraries such as DIFFRAX for Numerical differential equation solving in JAX. Supporting JAX as a data type for QuTiP is very useful for fast simulations, integrating with machine learning and other optimization libraries
+A first step to extend the auto-differentiation capabilities of qutip has recently been
+carried out on qutip-jax implementing an ``Integrator`` (``DiffraxIntegrator``).
+Your task as part of the GSoC project will be to benchmark the results with
+existing integrators, implement a user friendly interface to work with the
+result object from the solvers and provide an example of use of the auto-differentiation
+feature, possibly in the context of quantum control.
 
 *Project size:*
 
@@ -143,11 +163,10 @@ The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA 
 - Medium
 
 *Deliverables:*
-
-- Implement a sub-package `qutip-jax` to support using `jax.numpy.ndarray` as a data type for `qutip.Qobj`.
-- Implement specialisations for some important operations including addition, multiplication, conjugation, transposition etc.
-- Support JAX  function transformations such as `jax.jit` and `jax.grad`.
-- Use Jupyter notebook to demonstrate some simple examples, e.g.: a `jit` accelerated simulation of a parametrized quantum circuit using `qutip-qip`.
+- Benchmark the results of solvers/operations implemented in qutip-jax.
+- Design and implement a user friendly interface to use together with `jax.grad` .
+- Add documentation showing examples of use for `jax.jit` and `jax.grad` in the context of 
+`Qobj` operations and solvers.
 
 *Skills:*
 
@@ -157,10 +176,9 @@ The package [JAX](https://jax.readthedocs.io/en/latest/index.html) provides XLA 
 
 *Mentors:*
 
+- Eric Giguère (eric.giguere@calculquebec.ca)
 - Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
-- Boxi Li (etamin1201@gmail.com)
-- Simon Cross (hodgestar@gmail.com)
-
+- Asier Galicia (agalicia1221@gmail.com)
 
 ## QuTiP Control Optimization
 
