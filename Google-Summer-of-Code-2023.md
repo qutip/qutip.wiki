@@ -84,6 +84,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [3 - QuTiP Control Optimization](#QuTiP-Control-Optimization)
 
+[4 - Enhanced Quantum Circuit Diagrams](#Enhanced-Quantum-Circuit-Diagrams)
+
 ## QuTiP Virtual Lab
 
 Simulating quantum physics in QuTiP provides an excellent educational tool. However, using QuTiP requires writing Python code, which may present an obstacle in some teaching contexts. Programming is, of course, a very valuable skill to master. Attempting to master it while simultaneously coming to grips with quantum mechanics is perhaps less advisable.
@@ -196,4 +198,44 @@ There have been many advancements in the field of quantum control optimization i
 - Simon Cross (hodgestar@gmail.com)
 
 
+## Enhanced Quantum Circuit Diagrams
+
+QuTiP QIP includes the ability to render quantum circuits in Jupyter notebooks using LaTeX. However, installing and rendering LaTeX is an [onerously additional task](https://github.com/hodgestar/qutip-asqsqis-2022#installing-latex-and-imagemagick-to-view-quantum-circuit-diagrams) for novice, and even experienced, users.
+
+The primary goal of this project is to replace QuTiP QIP's circuit rendering with a pluggable framework and to implement both text-only and Matplotlib based renderers. The text-only rendererer should allow circuits to be rendered in terminal Python consoles and Jupyter notebooks without requiring any dependencies not included by default. The Matplotlib renderer should allow circuits to be rendered beautifully in Jupyter notebooks with only Matplotlib required as an additional dependency. The existing LaTeX renderer should be ported to the new pluggable framework and there should be a means to select the rendering backend and an intelligent, but not too intelligent, selection of a default renderer.
+
+A secondary but important goal is to render the circuits beautifully. The existing renderer is functional, but it would be better to have circuits that users would be proud to include in their documentation, academic papers and presentations. Specific improvements which could be made include a better ability to label wires, better distinguishing of classical and quantum wires, the ability to display sub-circuits and organize the gates in the rendering, better default font choices, more useful rendering of custom gates, the addition of colour, the ability to render barriers between sets of gates, and the option to style the plot in useful ways. 
+
+The addition of the text-only and Matplotlib renderers should also enable the rendering of circuits in [Try QuTiP](https://qutip.org/try-qutip/), a version of QuTiP that runs *entirely* in the browser when LaTeX is not available.
+
+*Project size:*
+
+- 350 hours
+
+*Difficulty:*
+
+- Medium
+
+*Deliverables:*
+
+- a pluggable framework for rendering quantum circuits
+- a port of the current LaTeX renderer to the new framework
+- a new text-only circuit renderer
+- a new Matplotlib-based circuit renderer
+- a means to select the renderer and intelligent selection of the default renderer 
+- unit tests for all of the above
+- documentation for all of the above
+- example notebooks for all of the above
+
+*Skills:*
+
+- Familiar with Python, Jupyter, git and GitHub.
+- Familiar with the basics of quantum circuit diagrams.
+- Willing to learn a lot.
+- Excited about beautiful diagrams!
+
+*Mentors:*
+
+- Boxi Li (etamin1201@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
 
