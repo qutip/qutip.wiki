@@ -226,6 +226,11 @@ A secondary but important goal is to render the circuits beautifully. The existi
 
 The addition of the text-only and Matplotlib renderers should also enable the rendering of circuits in [Try QuTiP](https://qutip.org/try-qutip/), a version of QuTiP that runs *entirely* in the browser when LaTeX is not available.
 
+Implementations in other projects:
+
+- [qiskit.visualization.circuit](https://github.com/Qiskit/qiskit-terra/tree/35733a5c34c79b3919d9a7dfee64fa11270ce338/qiskit/visualization/circuit)
+- [sympy.physics.quantum.circuitplot](https://github.com/sympy/sympy/blob/master/sympy/physics/quantum/circuitplot.py)
+
 *Project size:*
 
 - 350 hours
