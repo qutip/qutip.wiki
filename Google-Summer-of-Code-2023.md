@@ -80,7 +80,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [1 - QuTiP Virtual Lab](#qutip-virtual-lab)
 
-[2 - qutip-jax solver enhancement](#qutip-jax enhancement)
+[2 - qutip-jax solver enhancement](#qutip-jax-enhancement)
 
 [3 - QuTiP Control Optimization](#QuTiP-Control-Optimization)
 
