@@ -86,6 +86,9 @@ Here are some project ideas that have been proposed by our core development team
 
 [4 - Enhanced Quantum Circuit Diagrams](#Enhanced-Quantum-Circuit-Diagrams)
 
+[5 - Spectral Density Tools for the HEOM](#Spectral-Density-Tools-for-the-HEOM)
+
+
 ## QuTiP Virtual Lab
 
 Simulating quantum physics in QuTiP provides an excellent educational tool. However, using QuTiP requires writing Python code, which may present an obstacle in some teaching contexts. Programming is, of course, a very valuable skill to master. Attempting to master it while simultaneously coming to grips with quantum mechanics is perhaps less advisable.
@@ -262,3 +265,44 @@ Implementations in other projects:
 - Boxi Li (etamin1201@gmail.com)
 - Simon Cross (hodgestar@gmail.com)
 
+
+## Spectral Density Tools for the HEOM
+
+QuTiP has a recently updated implementation of the Hierarchical Equations of Motion (HEOM), a technique for evolving quantum systems interacting with a stateful environment (also called a bath). The environment is described by a spectral density which determines its single time correlation function. To apply the HEOM technique, the correlation functions must then be expanded in an exponential series. QuTiP already provides descriptions of a number of important environments, but determining the expansion coefficients for a custom spectral density is still a challenging task that requires understanding many of the details of the HEOM.
+
+This project aims to make it possible for those who aren't experts in the HEOM technique to define their own environments by supplying only a spectral density or correlation function. Since determining the goodness of the fit of the exponential series is vital to successfully employing the HEOM, we also wish to include tools for working with the spectral density and correlation functions easily and for examining the goodness of fit.
+
+During the project is should be kept in mind that the descriptions of the environments might be useful outside of the HEOM.
+
+*Project size:*
+
+- 350 hours
+
+*Difficulty:*
+
+- Medium
+
+*Deliverables:*
+
+- methods for calculating the spectral density for the existing baths
+- methods for calculating the correlation function for the existing baths
+- methods for calculating the approximate correlation function after truncation of the expansion series
+- methods for calculating the approximate spectral density after truncation of the expansion series
+- methods for plotting goodness of fit after truncation of the expansion series 
+- a simple means to construct baths from spectral density functions
+- a simple means to construct baths from correlation functions
+- one or more functions for optimally fitting the expansion series to the correlation function
+- one or more Jupyter notebooks demonstrating the use of the new functionality
+- possibly a separation of the environment descriptions into HEOM-specific and generic components.
+
+*Skills:*
+
+- Familiar with Python, Jupyter, git and GitHub.
+- Familiar with the basics of the evolution of open quantum systems.
+- Willing to learn a lot about the HEOM.
+- Excited about numerical expansions, spectral densities and correlation functions!
+
+*Mentors:*
+
+- Neill Lambert (nwlambert@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
