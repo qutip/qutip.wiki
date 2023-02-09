@@ -317,7 +317,7 @@ These functions need to be improvements, their interfaces are inconstant and
 only one support the `colorblind_safe` options. Moreover, the only animation
 function available has been in experimental status for years.
 
-This project consist first in improving the existing plotting functions, by adding
+This project consists first in improving the existing plotting functions, by adding
 support for colorblind mode, adding plotting options, unifying the interface and
 adding automated tests for those.
 The second goal is to write animation functions to show the evolution produced by the solvers.
