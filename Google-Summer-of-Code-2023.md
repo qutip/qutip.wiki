@@ -307,3 +307,40 @@ During the project is should be kept in mind that the descriptions of the enviro
 
 - Neill Lambert (nwlambert@gmail.com)
 - Simon Cross (hodgestar@gmail.com)
+
+
+## Visualization with QuTiP
+
+QuTiP has many functions to plot quantum states and results from evolution. 
+These functions need to be improvements, their interfaces are inconstant and 
+only one support the `colorblind_safe` options. Moreover, the only animation
+function available has been in experimental status for years.
+
+This project consist first in improving the existing plotting functions, by adding
+support for colorblind mode, adding plotting options, unifying the interface and
+adding automated tests for those.
+The second goal is to write animation functions to show the evolution produced by the solvers.
+
+*Project size:*
+
+- 175 hours
+
+*Difficulty:*
+
+- Easy
+
+*Deliverable*
+
+- Unify existing function interface.
+- Ensure the colorblind options is supported everywhere.
+- Add ploting method to `Result` object.
+- Create animation function for state evolutions.
+- Create a notebook showing the new features.
+
+*Skills:*
+
+- Familiar with QuTiP, Jupyter, git and GitHub.
+- Knowledgeable about matplotlib and python
+
+*Mentors:*
+- Eric Giguere ([eric.giguere@calculquebec.ca](mailto:eric.giguere@calculquebec.ca))
