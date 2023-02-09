@@ -55,10 +55,11 @@ Note that there are multiple QuTiP GitHub repositories where contributions might
 * [QuTiP core](https://github.com/qutip/qutip)
 * [QuTiP QIP](https://github.com/qutip/qutip-qip)
 * [QuTiP Tutorials](https://github.com/qutip/qutip-tutorials)
-* [QuTiP Tutorials](https://github.com/qutip/qutip-benchmarks)
+* [QuTiP Benchmarks](https://github.com/qutip/qutip-benchmarks)
 * [QuTiP TensorFlow](https://github.com/qutip/qutip-tensorflow)
 * [QuTiP CuPy](https://github.com/qutip/qutip-cupy)
 * [QuTiP TensorNetwork](https://github.com/qutip/qutip-tensornetwork)
+* [QuTiP Jax](https://github.com/qutip/qutip-jax)
 * [Website](https://github.com/qutip/qutip.github.io)
 
 All have open issues. Those labelled 'help wanted' and 'good first issue' are a good place to look.
