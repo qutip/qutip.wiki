@@ -89,6 +89,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [5 - Spectral Density Tools for the HEOM](#Spectral-Density-Tools-for-the-HEOM)
 
+[6 - Visualization with QuTiP](#Visualization-with-QuTiP)
 
 ## QuTiP Virtual Lab
 
