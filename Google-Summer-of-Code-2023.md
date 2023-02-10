@@ -91,7 +91,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [6 - Visualization with QuTiP](#Visualization-with-QuTiP)
 
-## QuTiP Virtual Lab
+## 1 - QuTiP Virtual Lab
 
 Simulating quantum physics in QuTiP provides an excellent educational tool. However, using QuTiP requires writing Python code, which may present an obstacle in some teaching contexts. Programming is, of course, a very valuable skill to master. Attempting to master it while simultaneously coming to grips with quantum mechanics is perhaps less advisable.
 
@@ -133,7 +133,7 @@ We'd like the laboratory to have a beautiful user interface and to support table
 - Simon Cross (hodgestar@gmail.com)
 
 
-## qutip-jax enhancement
+## 2 - qutip-jax enhancement
 
 QuTiP has recently improved its ``solver`` module to extend its flexibility and
 allow different ``Integrator`` (ODE solvers). ``Integrator`` in qutip are the
@@ -188,7 +188,7 @@ feature, possibly in the context of quantum control.
 - Shahnawaz Ahmed (shahnawaz.ahmed95@gmail.com)
 - Asier Galicia (agalicia1221@gmail.com)
 
-## QuTiP Control Optimization
+## 3 - QuTiP Control Optimization
 
 The control package inside of qutip has been used by a great many researchers to produce many important results since its inclusion in the project back in 2015. The modules use the GRAPE algorithm, based on an implementation described in [[DYNAMO paper](https://arxiv.org/abs/1011.4874)]. 
 
@@ -224,7 +224,7 @@ There have been many advancements in the field of quantum control optimization i
 - Simon Cross (hodgestar@gmail.com)
 
 
-## Enhanced Quantum Circuit Diagrams
+## 4 - Enhanced Quantum Circuit Diagrams
 
 QuTiP QIP includes the ability to render quantum circuits in Jupyter notebooks using LaTeX. However, installing and rendering LaTeX is an [onerously additional task](https://github.com/hodgestar/qutip-asqsqis-2022#installing-latex-and-imagemagick-to-view-quantum-circuit-diagrams) for novice, and even experienced, users.
 
@@ -271,7 +271,7 @@ Implementations in other projects:
 - Simon Cross (hodgestar@gmail.com)
 
 
-## Spectral Density Tools for the HEOM
+## 5 - Spectral Density Tools for the HEOM
 
 QuTiP has a recently updated implementation of the Hierarchical Equations of Motion (HEOM), a technique for evolving quantum systems interacting with a stateful environment (also called a bath). The environment is described by a spectral density which determines its single time correlation function. To apply the HEOM technique, the correlation functions must then be expanded in an exponential series. QuTiP already provides descriptions of a number of important environments, but determining the expansion coefficients for a custom spectral density is still a challenging task that requires understanding many of the details of the HEOM.
 
@@ -313,7 +313,7 @@ During the project is should be kept in mind that the descriptions of the enviro
 - Simon Cross (hodgestar@gmail.com)
 
 
-## Visualization with QuTiP
+## 6 - Visualization with QuTiP
 
 QuTiP has many functions to plot quantum states and results from evolution. 
 These functions need to be improvements, their interfaces are inconstant and 
