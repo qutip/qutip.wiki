@@ -172,6 +172,9 @@ feature, possibly in the context of quantum control.
 - Design and implement a user friendly interface to use together with `jax.grad` .
 - Add documentation showing examples of use for `jax.jit` and `jax.grad` in the context of 
 `Qobj` operations and solvers.
+- Make the following notebooks that use qutip functions from qgrad work with qutip-jax
+    - [Optimizing SNAP gates](https://qgrad.readthedocs.io/en/latest/SNAP_gates.html)
+
 
 *Skills:*
 
