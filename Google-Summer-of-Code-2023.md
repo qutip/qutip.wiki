@@ -79,17 +79,17 @@ Here are some project ideas that have been proposed by our core development team
 
 ## Summary
 
-[1 - QuTiP Virtual Lab](#qutip-virtual-lab)
+[1 - QuTiP Virtual Lab](#1---qutip-virtual-lab)
 
-[2 - qutip-jax solver enhancement](#qutip-jax-enhancement)
+[2 - qutip-jax solver enhancement](#2---qutip-jax-enhancement)
 
-[3 - QuTiP Control Optimization](#QuTiP-Control-Optimization)
+[3 - QuTiP Control Optimization](#3---QuTiP-Control-Optimization)
 
-[4 - Enhanced Quantum Circuit Diagrams](#Enhanced-Quantum-Circuit-Diagrams)
+[4 - Enhanced Quantum Circuit Diagrams](#4---Enhanced-Quantum-Circuit-Diagrams)
 
-[5 - Spectral Density Tools for the HEOM](#Spectral-Density-Tools-for-the-HEOM)
+[5 - Spectral Density Tools for the HEOM](#5---Spectral-Density-Tools-for-the-HEOM)
 
-[6 - Visualization with QuTiP](#Visualization-with-QuTiP)
+[6 - Visualization with QuTiP](#6---Visualization-with-QuTiP)
 
 ## 1 - QuTiP Virtual Lab
 
