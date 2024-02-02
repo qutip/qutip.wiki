@@ -86,17 +86,15 @@ Here are some project ideas that have been proposed by our core development team
 
 ## Summary
 
-[1 - QuTiP Control Optimization](#1---QuTiP-Control-Optimization)
+[1 - QuTiP Control ML Optimization](#1---QuTiP-Control-ML-Optimization)
 
 [2 - Enhanced Quantum Circuit Diagrams](#2---Enhanced-Quantum-Circuit-Diagrams)
 
-## 1 - QuTiP Control Optimization
+## 1 - QuTiP Control ML Optimization
 
-The control package inside of qutip has been used by a great many researchers to produce many important results since its inclusion in the project back in 2015. The modules use the GRAPE algorithm, based on an implementation described in [[DYNAMO paper](https://arxiv.org/abs/1011.4874)]. 
+The control package inside of qutip has been refactored and extended in the last 6 months. It will soon be released as a new package 'QuTiP QOC'. The new developments include global optimization methods, such as basin hopping. The aim of this project is to add machine learning (ML) based global optimization, using methods such as deep and reinforcement learning.
 
-Version 5 of the qutip core will be released very soon, and as part of this we plan to move the control modules into a separate “family” package. Central to v.5 is the new data layer, which provides many performance enhancements through an intrinsic ability to choose the appropriate data storage type for the application. This gives us opportunity to streamline the coding of the existing control modules to take advantage of the new qutip data layer.
-
-There have been many advancements in the field of quantum control optimization in recent times and we would like implement some of these within the QuTiP project. The qutip core modules offer a wide range of quantum dynamics solvers, supporting many models of quantum noise. We would like to take advantage of these in control optimization and the approach described in [[GOAT paper](https://arxiv.org/abs/1507.04261)] is ideally suited to exploiting our solvers.
+In practice, finding a set of control functions that maximize the desired outcome (typical fidelity of the quantum operation) becomes increasing difficult as the complexity of the system grows. For instance, as we increase the number of qubit systems in a register, finding the pulse functions to drive a computation becomes a very difficult problem. ML algorithms can learn something of the control optimization landscape such that efficiency in finding such sets of optimal functions will become more efficient.
 
 *Project size:*
 
@@ -108,15 +106,15 @@ There have been many advancements in the field of quantum control optimization i
 
 *Deliverables:*
 
-- A QuTiP family package “qutip-grape” that utilises the data layer in qutip core.
-- Another QuTiP family package that uses the solvers in qutip core for computing the time evolution and gradients with respect control function parameters.
+- ML optimization module(s) that can used within qutip packages
+- Integration of ML modules with the qutip-qoc package
 
 
 *Skills:*
 
 - Familiar with Python
 - Familiar with Git
-- Familiar with or keen to learn JAX auto-differentiation
+- Familiar with ML methods
 - Some understanding of quantum dynamics (helpful)
 - A basic understand of control theory (helpful)
 
