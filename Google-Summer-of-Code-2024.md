@@ -173,7 +173,7 @@ Implementations in other projects:
 - Eric Giguère (eric.giguere@calculquebec.ca)
 
 
-## 2 - qutip-jax enhancement
+## 3 - qutip-jax enhancement
 
 QuTiP has recently improved its ``solver`` module to extend its flexibility and
 allow different ``Integrator`` (ODE solvers). ``Integrator`` in qutip are the
