@@ -8,8 +8,8 @@ QuTiP has participated very successfully in Google Summer of Code for the last f
 You can look at the 2020, 2021, 2022 and 2023 student project blogs to get an idea of the kinds of projects we've offered and the experience of working on them:
 
 * 2023:
-  - Visualization with QuTiP [project](https://summerofcode.withgoogle.com/programs/2023/projects/TV6us9ou) [blog](https://tamakoshi2001.github.io/) by Yuji Tamakoshi 
-  - QuTiP Virtual Lab [project](https://summerofcode.withgoogle.com/archive/2023/projects/88K7XU4Q) [blog](https://blog.trentfridey.com/posts/) by Trent Fridey
+  - Visualization with QuTiP [project](https://summerofcode.withgoogle.com/programs/2023/projects/TV6us9ou) [blog],(https://tamakoshi2001.github.io/) by Yuji Tamakoshi 
+  - QuTiP Virtual Lab [project](https://summerofcode.withgoogle.com/archive/2023/projects/88K7XU4Q), [blog](https://blog.trentfridey.com/posts/) by Trent Fridey
 
 * 2022:
 
