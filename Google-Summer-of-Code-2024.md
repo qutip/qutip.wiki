@@ -90,6 +90,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [2 - Enhanced Quantum Circuit Diagrams](#2---Enhanced-Quantum-Circuit-Diagrams)
 
+[3 - qutip-jax solver enhancement](#3---qutip-jax-enhancement)
+
 ## 1 - QuTiP Control ML Optimization
 
 The control package inside of qutip has been refactored and extended in the last 6 months. It will soon be released as a new package 'QuTiP QOC'. The new developments include global optimization methods, such as basin hopping. The aim of this project is to add machine learning (ML) based global optimization, using methods such as deep and reinforcement learning.
