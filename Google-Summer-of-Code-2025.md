@@ -90,16 +90,27 @@ Here are some project ideas that have been proposed by our core development team
 
 ## Summary
 
-[1 - QuTiP Control GRAPE and CRAB migration](#1---QuTiP-Control-GRAPE-and-CRAB-migration)
+[1 - QuTiP QOC GRAPE and CRAB](#1---QuTiP-QOC-GRAPE-and-CRAB)
 
 [2 - Hamiltonian Library](#2---Hamiltonian-Library)
 
-## 1 - QuTiP Control GRAPE and CRAB migration
+## 1 - QuTiP QOC GRAPE and CRAB
 
-qutip-qoc is set to replace qutip-qtrl for everything quantum control in qutip.
-It has much better user interface and documentation.
-However some algorithm are still only found in qutip-qtrl and are hard to maintain there, mainly the GRAPE and CRAB algorytms.
-This project would be to migrate these algorithm, while fixing bugs adding tests and improving user interface. 
+The qutip-qoc package supersedes the qutip-qtrl for everything quantum control related in QuTiP.
+The GRAPE and CRAB algorithms were implemented in qutip-qtrl almost a decade ago.
+The qutip-qoc package has a user interface that is more closely aligned with that of the main qutip package.
+It already has two algorithms coded within it, GOAT and a reinforcement learning based method,
+and it supports the GRAPE and CRAB through a dependency on qutip-qtrl.
+The plan is to implement the GRAPE and CRAB algorithms in qutip-qoc directly,
+using qutip-qtrl for guidance and benchmarks,
+in order remove the qutip-qoc dependency on qutip-qtrl.
+The aim of the project is to improve the maintainability of QOC algorithms in QuTiP by removing this dependency
+and improvements in the code, such as utilizing qutip core functions.
+The qutip-qoc documentation and tutorial notebooks are also to be updated to include details of these implementations.
+
+Ideally the project would also include swapping of the dependency of qutip-qip from qutip-qtrl to qutip-qoc.
+This would give qutip-qip users greater flexibility in quantum circuit control pulse optimization,
+with the additional the algorithms available in the qutip-qoc package.
 
 *Project size:*
 
@@ -118,12 +129,13 @@ This project would be to migrate these algorithm, while fixing bugs adding tests
 
 - Familiar with Python
 - Familiar with Git
-- A good understanding of control theory
+- Some understanding of control theory and optimization
 - Some understanding of quantum dynamics
 
 *Mentors:*
 
 - Alex Pitchford (alex.pitchford@gmail.com)
+- Patrick Hopf (hopf.patrick@gmx.de)
 - Simon Cross (hodgestar@gmail.com)
 
 ## 2 - Hamiltonian Library
