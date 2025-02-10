@@ -122,8 +122,8 @@ with the additional the algorithms available in the qutip-qoc package.
 
 *Deliverables:*
 
-- ML optimization module(s) that can used within qutip packages
-- Integration of ML modules with the qutip-qoc package
+- Optimization algorithms that can used within the qutip-qoc package
+- Integration of qutip-qoc within the qutip-qip package
 
 *Skills:*
 
@@ -136,12 +136,15 @@ with the additional the algorithms available in the qutip-qoc package.
 
 - Alex Pitchford (alex.pitchford@gmail.com)
 - Patrick Hopf (hopf.patrick@gmx.de)
-- Simon Cross (hodgestar@gmail.com)
+- Boxi Li (etamin1201@gmail.com)
 
 ## 2 - Hamiltonian Library
 
-QuTiP has a good number of quantum operators available for use, but it lack ready to use Hamiltonian.
-Looking just as the examples in the tutorials and documentations, we see quite often the same Hamiltonian build from scratch.
+QuTiP has a wide range of quantum operators available for use, 
+with many example Hamiltonians and other dynamics generators (e.g. Lindbladians) demonstrated in the documentation and tutorials.
+(for brevity we shall refer to all such dynamics generators as 'Hamiltonians'.)
+However, there is no shared library for these, such that they can be called upon in examples or by users.
+We see quite often the same Hamiltonian built from scratch in the tutorials and documentations
 This project would be to create a library of quantum systems ready to use by providing a few physical quantities.
 Some example of such systems would be:
 - Jaynes-Cummings
@@ -150,19 +153,26 @@ Some example of such systems would be:
 - common spin-chain models
 - etc.
 
+Ideally these Hamiltonians would be defined in some language agnostic format (e.g. JSON) so that they can be used in other packages
+such as [Quantum Toolkit for Julia](https://github.com/qutip/QuantumToolbox.jl).
+It is important to understand that the Hamiltonians have time (and other) parameter dependencies,
+so these need to be supported.
+It would also be good to have method to generate LaTeX representations (and maybe pretty-print text) of the Hamiltonians so that they can be easily rendered in the documentation and tutorials.
+
 *Project size:*
 
 - 350 hours
 
 *Difficulty:*
 
-- Easy
+- Medium
 
 *Deliverables:*
 
-- a collection of quantum system to use in QuTiP.
-- an clean, intuitive user interface for them.
+- a collection of quantum system descriptions to use in QuTiP (and other packages).
+- a clean, intuitive user interface for them.
 - tutorial and documentation for each of them.
+- a language agnostic format for sharing them.
 
 *Skills:*
 
@@ -173,3 +183,4 @@ Some example of such systems would be:
 
 - Simon Cross (hodgestar@gmail.com)
 - Eric Giguère (eric.giguere@calculquebec.ca)
+- Neill Lambert (nwlambert@gmail.com)
