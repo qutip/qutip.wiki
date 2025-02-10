@@ -96,4 +96,40 @@ Here are some project ideas that have been proposed by our core development team
 
 ## 1 - QuTiP Control GRAPE and CRAB migration
 
+
+
 ## 2 - Hamiltonian Library
+
+QuTiP has a good number of quantum operators available for use, but it lack ready to use Hamiltonian.
+Looking just as the examples in the tutorials and documentations, we see quite often the same Hamiltonian build from scratch.
+This project would be to create a library of quantum systems ready to use by providing a few physical quantities.
+Some example of such systems would be:
+- Jaynes-Cummings
+- Rabi
+- Dicke
+- common spin-chain models
+- etc.
+
+*Project size:*
+
+- 350 hours
+
+*Difficulty:*
+
+- Easy
+
+*Deliverables:*
+
+- a collection of quantum system to use in QuTiP.
+- an clean, intuitive user interface for them.
+- tutorial and documentation for each of them.
+
+*Skills:*
+
+- Familiar with Python, Jupyter, git and GitHub.
+- Good knowledge of quantum mechanics
+
+*Mentors:*
+
+- Simon Cross (hodgestar@gmail.com)
+- Eric Giguère (eric.giguere@calculquebec.ca)
