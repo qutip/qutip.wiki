@@ -96,7 +96,35 @@ Here are some project ideas that have been proposed by our core development team
 
 ## 1 - QuTiP Control GRAPE and CRAB migration
 
+qutip-qoc is set to replace qutip-qtrl for everything quantum control in qutip.
+It has much better user interface and documentation.
+However some algorithm are still only found in qutip-qtrl and are hard to maintain there, mainly the GRAPE and CRAB algorytms.
+This project would be to migrate these algorithm, while fixing bugs adding tests and improving user interface. 
 
+*Project size:*
+
+- 350 hours
+
+*Difficulty:*
+
+- Hard
+
+*Deliverables:*
+
+- ML optimization module(s) that can used within qutip packages
+- Integration of ML modules with the qutip-qoc package
+
+*Skills:*
+
+- Familiar with Python
+- Familiar with Git
+- A good understanding of control theory
+- Some understanding of quantum dynamics
+
+*Mentors:*
+
+- Alex Pitchford (alex.pitchford@gmail.com)
+- Simon Cross (hodgestar@gmail.com)
 
 ## 2 - Hamiltonian Library
 
