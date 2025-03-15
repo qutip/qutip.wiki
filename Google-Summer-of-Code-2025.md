@@ -94,9 +94,9 @@ Here are some project ideas that have been proposed by our core development team
 
 [2 - Hamiltonian Library](#2---Hamiltonian-Library)
 
-[3 - QuantumToolbox in Julia: Superoperator representations](#3---QuantumToolbox-in-Julia:-Superoperator-representations)
+[3 - QuantumToolbox in Julia - Superoperator representations](#3---QuantumToolbox-in-Julia---Superoperator-representations)
 
-[4 - QuantumToolbox in Julia: Excitation number restricted state space](#4---QuantumToolbox-in-Julia:-Excitation-number-restricted-state-space)
+[4 - QuantumToolbox in Julia - Excitation number restricted space](#4---QuantumToolbox-in-Julia---Excitation-number-restricted-space)
 
 ## 1 - QuTiP QOC GRAPE and CRAB
 
@@ -189,7 +189,7 @@ It would also be good to have method to generate LaTeX representations (and mayb
 - Eric Giguère (eric.giguere@calculquebec.ca)
 - Neill Lambert (nwlambert@gmail.com)
 
-## 3 - QuantumToolbox in Julia: Superoperator representations
+## 3 - QuantumToolbox in Julia - Superoperator representations
 
 [QuantumToolbox.jl](https://github.com/qutip/QuantumToolbox.jl) is a package that has basically the similar syntax with `QuTiP` but written in [`Julia`](https://docs.julialang.org/en/v1/) programming language.
 
@@ -230,7 +230,7 @@ The plan is to implement other formalisms (representations) which are supported 
 - Alberto Mercurio (alberto.mercurio96@gmail.com)
 - Yi-Te Huang (yitehuang.tw@gmail.com)
 
-## 4 - QuantumToolbox in Julia: Excitation number restricted state space
+## 4 - QuantumToolbox in Julia - Excitation number restricted space
 
 [QuantumToolbox.jl](https://github.com/qutip/QuantumToolbox.jl) is a package that has basically the similar syntax with `QuTiP` but written in [`Julia`](https://docs.julialang.org/en/v1/) programming language.
 
