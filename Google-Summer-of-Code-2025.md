@@ -98,6 +98,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [4 - QuantumToolbox in Julia - Excitation number restricted space](#4---QuantumToolbox-in-Julia---Excitation-number-restricted-space)
 
+[5 - Large Scale HEOM solver using PetSc](#5---Large-Scale-HEOM-solver-using-PetSc)
+
 ## 1 - QuTiP QOC GRAPE and CRAB
 
 The qutip-qoc package supersedes the qutip-qtrl for everything quantum control related in QuTiP.
@@ -271,3 +273,36 @@ The plan is to implement the similar functionality within `QuTiP` (`EnrSpace` an
 
 - Alberto Mercurio (alberto.mercurio96@gmail.com)
 - Yi-Te Huang (yitehuang.tw@gmail.com)
+
+
+## 5 - Large Scale HEOM solver using PETSc
+
+The Hierarchical Equations of Motion (HEOM) method was developed to ‘’exactly’’ solve a quantum system in contact with a bosonic environment.
+It does so by evolving multiple coupled open systems and is very compute and memory intensive.
+It is therefore a good candidate to run on a cluster using PETSc which is a strong tool for large scale simulations. 
+
+
+*Project size:*
+
+- 350 hours
+
+*Difficulty:*
+
+- Hard
+
+*Deliverables:*
+
+- A version of the HEOM solver that run the ODE in a distributed manner using PETSc.
+- Documentation and tutorials for that solver.
+
+*Skills:*
+
+- Familiar with PETSc and MPI
+- Familiar with ODE
+- Familiar with Python
+- Familiar with Git
+
+*Mentors:*
+
+- Alex Pitchford (alex.pitchford@gmail.com)
+- Eric Giguère (eric.giguere@calculquebec.ca)
