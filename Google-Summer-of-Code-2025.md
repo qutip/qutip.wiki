@@ -65,7 +65,7 @@ Note that there are multiple QuTiP GitHub repositories where contributions might
 * [QuTiP core](https://github.com/qutip/qutip)
 * [QuTiP QIP](https://github.com/qutip/qutip-qip)
 * [QuTiP Tutorials](https://github.com/qutip/qutip-tutorials)
-* [QuTiP Benchmarks](https://github.com/qutip/qutip-benchmark)
+* [QuTiP Benchmark](https://github.com/qutip/qutip-benchmark)
 * [QuTiP CuPy](https://github.com/qutip/qutip-cupy)
 * [QuTiP Jax](https://github.com/qutip/qutip-jax)
 * [QuTiP VirtualLab](https://github.com/qutip/qutip-virtual-lab)
