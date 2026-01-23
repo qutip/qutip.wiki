@@ -53,7 +53,7 @@ QuTiP participates in GSoC via NumFocus, so start by reading the NumFocus guidel
 
 You will need to register on the Google Summer of Code website - https://summerofcode.withgoogle.com/ and make a final proposal before the deadline. You can add your draft and contact respective mentors so that we can provide feedback before the deadline.
 
-**Application deadline: March 24 - April 8: 18:00 UTC**
+**Application deadline: March 31: 18:00 UTC**
 
 In order to demonstrate your communication, technical skills, and or, scientific knowledge, we encourage applicants to complete one or more small tasks before applying. Suitable tasks might include making a small improvement to any part of QuTiP (documentation, tutorials, the code itself, the QuTiP web site), reviewing open pull requests, debugging issues, replying to questions on the mailing list. There is no specific task checklist, but some examples are:
 
