@@ -209,11 +209,11 @@ The plan is to implement other formalisms (representations) which are supported 
 
 *Project size:*
 
-- 350 hours
+- Large (350 hours)
 
 *Difficulty:*
 
-- Medium (175 hours)
+- Medium
 
 *Deliverables:*
 
