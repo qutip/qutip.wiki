@@ -1,6 +1,6 @@
 QuTiP has participated very successfully in Google Summer of Code for the last four years, and we are once again participating in Google Summer of Code (GSoC) 2025 under the NumFocus umbrella.
 
-# Current project ideas
+# Proposed project ideas
 **See [here](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-2025#project-ideas)**.
 
 # Past projects
