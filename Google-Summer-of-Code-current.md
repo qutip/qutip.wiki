@@ -1,6 +1,6 @@
 QuTiP has participated very successfully in Google Summer of Code since 2019, and we are once again participating in Google Summer of Code (GSoC) 2026 under the NumFocus umbrella.
 
-# Current project ideas
+# GSoC 2026 project ideas
 **See [here](https://github.com/qutip/qutip/wiki/Google-Summer-of-Code-current#project-ideas)**.
 
 # Past projects
@@ -86,6 +86,9 @@ Make sure to read the
 We encourage prospective students to email the admin team at qutip-admin@googlegroups.com and introduce themselves. 
 
 There is a template proposal from NumFOCUS for the student application at https://github.com/numfocus/gsoc/blob/master/templates/proposal.md and an archive of past projects, including QuTiP's, at https://summerofcode.withgoogle.com/archive/. You are welcome to deviate from the proposal template if you wish.
+
+# AI Tool Usage Guidance
+We have no objections to the use of AI tools to improve efficiency and enhance quality of work, either in producing proposals for the application or in code contributions. We ask only that contributors are honest about any such usage and that all outputs can be considered their own work, in that they fully understand and endorse anything that is submitted. AI use is strongly discouraged where it leads to overly verbose content, especially in (for instance) Github interactions. Contributors should expect to be challenged should they submit content that falls outside these guidelines, e.g. code that has been copied and submitted with being fully checked for suitability and quality.
 
 # Project ideas
 
