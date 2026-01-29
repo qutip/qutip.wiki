@@ -318,3 +318,39 @@ It is therefore a good candidate to run on a cluster using PETSc which is a stro
 
 - Alex Pitchford (alex.pitchford@gmail.com)
 - Eric Giguère (eric.giguere@calculquebec.ca)
+
+## 6 - GPU-enabled circuit simulation in qutip-qip
+
+In qutip-qip, circuit simulation was performed by constructing a full sparse `Qobj` representation of each gate and applying it to the state vector. This approach becomes a major performance bottleneck as system size grows due to the repeated construction and multiplication of large operators.
+
+An existing optimization avoids building the full operator by extracting the local gate matrix (typically 2×2 or 4×4) and applying it directly to the reshaped state tensor using `numpy.einsum`, significantly improving efficiency ([Pull Request](https://github.com/qutip/qutip-qip/pull/225)). Recently, QuTiP introduced its own ([`qutip.einsum`](https://github.com/qutip/qutip/pull/2545)) function.
+
+This project proposes to refactor the qutip-qip circuit simulator to use `qutip.einsum` as an alternative execution path for gate and measurement operations, while retaining the conventional sparse-operator approach for compatibility and validation. This will enable circuit simulation to run on multiple backends, including NumPy, JAX (`qutip-jax)`, and `qutip-cuquantum`, without changing the public API.
+
+*Project size:*
+
+- Large (350 hours)
+
+*Difficulty:*
+
+- Medium
+
+*Deliverables:*
+- Benchmark the current qutip-qip circuit simulator using predefined algorithms and representative circuits.
+- Support two execution modes for gate and measurement applications:
+  - conventional sparse `Qobj` operator construction and multiplication.
+  - tensor-based execution using `qutip.einsum` with local gate matrices.
+- Support two GPU backends for matrix representation:
+  - Implement and test JAX-based circuit simulation using `qutip.einsum` with jit compilation.
+  - Implement and test GPU-accelerated circuit simulation using `qutip-cuquantum` with Qobj representation.
+- Benchmark and document performance improvements across different backends and circuit sizes.
+
+*Skills:*
+- Basic understanding of quantum circuits and gate-based quantum simulation.
+- Familiarity with numerical linear algebra and tensor operations.
+- Basic understanding of JAX (functional programming), GPU computing, or CUDA-based libraries.
+
+*Mentors:*
+- Boxi Li (etamin1201@gmail.com)
+- Alex Pitchford (alex.pitchford@gmail.com)
+- Neill Lambert (nwlambert@gmail.com)
