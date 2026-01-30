@@ -113,6 +113,8 @@ Here are some project ideas that have been proposed by our core development team
 
 [5 - Large Scale HEOM solver using PetSc](#5---Large-Scale-HEOM-solver-using-PetSc)
 
+[6 - GPU-enabled circuit simulation in qutip-qip](#6---GPU-enabled-circuit-simulation-in-qutip-qip)
+
 ## 1 - Interactive Bloch Sphere
 
 The Bloch Sphere is a visualization of a qubit state. 
