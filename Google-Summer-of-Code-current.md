@@ -136,9 +136,9 @@ The vision is have a Bloch Sphere implementation that can be used for demonstrat
 
 *Project size:*
 
-- Medium (175 hours) or Large (350 hours).
+- Medium (175 hours).
 
-The project as described here is anticipated to be achievable as a Medium length project. Applicants may propose additional interactive visualization features if they wish to extend to a Large project.
+The project as described here is anticipated to be achievable as a Medium length project. Applicants may propose additional interactive visualization features if they wish to extend to a Large (350 hours) project.
 
 *Difficulty:*
 
@@ -281,7 +281,7 @@ The plan is to implement the similar functionality within `QuTiP` (`EnrSpace` an
 - Familiar with Julia
 - Familiar with Git
 - Some understanding of quantum dynamics
-- Some understanding of fock state and excitation number restricted space
+- Some understanding of Fock state and excitation number restricted space
 
 *Mentors:*
 
