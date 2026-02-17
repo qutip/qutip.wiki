@@ -209,7 +209,7 @@ Could be extended to a Large project if a very strong case was made.
 
 [QuantumToolbox.jl](https://github.com/qutip/QuantumToolbox.jl) is a package that has basically the similar syntax with `QuTiP` but written in [`Julia`](https://docs.julialang.org/en/v1/) programming language.
 
-In the current version of `QuantumToolbox.jl`, `SuperOperator`-type only supports the standard Liouvillian formalism. But there are other useful formalisms such as Choi, Kraus, Stinespring, and $\chi$, suitable for different research topics in quantum physics.
+In the current version of `QuantumToolbox.jl`, `SuperOperator`-type only supports the standard Liouvillian formalism. But there are other useful formalisms such as Choi, Kraus, Stinespring, and $\chi$ (Chi), suitable for different research topics in quantum physics.
 
 The plan is to implement other formalisms (representations) which are supported by `QuTiP` into `QuantumToolbox.jl`. Also, the corresponding functions such as `iscptp` and conversions between different representations. By using the multiple dispatch feature in `Julia`, one should be able to further improve the performance.
 
@@ -239,7 +239,7 @@ The plan is to implement other formalisms (representations) which are supported 
 - Familiar with Julia
 - Familiar with Git
 - Some understanding of quantum dynamics
-- Some understanding of Liouvillian, Choi, Kraus, Stinespring, and $\chi$ representations
+- Some understanding of Liouvillian, Choi, Kraus, Stinespring, and $\chi$ (Chi) representations
 
 *Mentors:*
 
