@@ -281,7 +281,7 @@ The plan is to implement the similar library within `QuTiP` (`Environment` and r
 - Familiar with Julia
 - Familiar with Git
 - Familiar with non-Markovian open quantum system dynamics [including hierarchial equations of motion (HEOM) and pseudomode approaches]
-- Familiar with numerical fitting algorithms
+- Familiar with numerical fitting algorithms in Julia programming language
 
 *Mentors:*
 
