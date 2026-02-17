@@ -109,7 +109,7 @@ Here are some project ideas that have been proposed by our core development team
 
 [3 - QuantumToolbox in Julia - Superoperator representations](#3---QuantumToolbox-in-Julia---Superoperator-representations)
 
-[4 - QuantumToolbox in Julia - Excitation number restricted space](#4---QuantumToolbox-in-Julia---Excitation-number-restricted-space)
+[4 - QuantumToolbox in Julia - Environments of Open Quantum Systems](#4---QuantumToolbox-in-Julia---Environments-of-Open-Quantum-Systems)
 
 [5 - Large Scale HEOM solver using PetSc](#5---Large-Scale-HEOM-solver-using-PetSc)
 
@@ -221,7 +221,7 @@ The plan is to implement other formalisms (representations) which are supported 
 
 *Project size:*
 
-- Large (350 hours)
+- Medium (175 hours)
 
 *Difficulty:*
 
@@ -246,13 +246,13 @@ The plan is to implement other formalisms (representations) which are supported 
 - Alberto Mercurio (alberto.mercurio96@gmail.com)
 - Yi-Te Huang (yitehuang.tw@gmail.com)
 
-## 4 - QuantumToolbox in Julia - Excitation number restricted space
+## 4 - QuantumToolbox in Julia - Environments of Open Quantum Systems
 
 [QuantumToolbox.jl](https://github.com/qutip/QuantumToolbox.jl) is a package that has basically the similar syntax with `QuTiP` but written in [`Julia`](https://docs.julialang.org/en/v1/) programming language.
 
-The excitation number restricted (ENR) space constructs a basis for multipartite systems which contains only states that have an overall number of excitations. This is particularly useful for systems where the model conserves excitation number. It is useful if one wants to reduce memory cost. However, one must be careful in choosing a large enough number of excitations to obtain convergence.
+The environments of open quantum systems can be passed to various solvers in [QuantumToolbox.jl](https://github.com/qutip/QuantumToolbox.jl) and [HierarchicalEOM.jl](https://github.com/qutip/HierarchicalEOM.jl), where the influence from the environment to the system of interest is taken into account exactly or approximately.
 
-The plan is to implement the similar functionality within `QuTiP` (`EnrSpace` and related functions) into `QuantumToolbox.jl`. By using the multiple dispatch feature in `Julia`, one should be able to further improve the performance.
+The plan is to implement the similar library within `QuTiP` (`Environment` and related functions) into `QuantumToolbox.jl` and `HierarchicalEOM.jl`. By using the multiple dispatch feature in `Julia`, one should be able to further improve the performance.
 
 > [!IMPORTANT]  
 > The names, arguments, keyword arguments, and outputs of the new functions must align with QuTiP.
@@ -266,13 +266,13 @@ The plan is to implement the similar functionality within `QuTiP` (`EnrSpace` an
 
 *Difficulty:*
 
-- Medium
+- Very Hard
 
 *Deliverables:*
 
-- Implement the ENR space.
-- Support some basic functions (same as `QuTiP`) to generate common quantum states and operators in ENR space.
-- Integrate these new features into some existing functions, especially the functions that could change tensor structures (such as `tensor` and `ptrace`).
+- Create a library for `Environment`, `BosonicEnvironment`, and `FermionicEnvironment`.
+- Support some basic functions (same as `QuTiP`) to generate common `Environment` (including Matsubara expansion, Pade expansion, and other fitting approaches).
+- Integrate these new features into existing package `HierarchicalEOM.jl`.
 - Add a new documentation page to describe this implementation.
 - Add a tutorial and give an example to demonstrate this feature.
 
@@ -280,14 +280,13 @@ The plan is to implement the similar functionality within `QuTiP` (`EnrSpace` an
 
 - Familiar with Julia
 - Familiar with Git
-- Some understanding of quantum dynamics
-- Some understanding of Fock state and excitation number restricted space
+- Familiar with non-Markovian open quantum system dynamics [including hierarchial equations of motion (HEOM) and pseudomode approaches]
+- Familiar with numerical fitting algorithms
 
 *Mentors:*
 
-- Alberto Mercurio (alberto.mercurio96@gmail.com)
 - Yi-Te Huang (yitehuang.tw@gmail.com)
-
+- Alberto Mercurio (alberto.mercurio96@gmail.com)
 
 ## 5 - Large Scale HEOM solver using PETSc
 
