@@ -8,9 +8,8 @@ QuTiP has participated very successfully in Google Summer of Code since 2019, an
 You can look at the contributor blogs from previous years to get an idea of the kinds of projects we've offered and the experience of working on them:
 
 * 2026
-
- - [Large Scale HEOM Solver Using PETSC](https://chinmay-tangal.github.io/gsoc-blog/project.html) by Chinmay Tangal
- - [GPU-enabled circuit simulation in qutip-qip](https://moodit.dev/blog/gsoc/final-blog) by Mudit Maheshwari 
+  - [Large Scale HEOM Solver Using PETSC](https://chinmay-tangal.github.io/gsoc-blog/project.html) by Chinmay Tangal
+  - [GPU-enabled circuit simulation in qutip-qip](https://moodit.dev/blog/gsoc/final-blog) by Mudit Maheshwari 
 
 * 2025
   - [Hamiltonian Library for QuTiP](https://vanshaj0429.github.io/qutip-gsoc-blog/), by Vanshaj Bindal
